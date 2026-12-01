@@ -88,7 +88,7 @@ classDiagram
 | `AgentToken` | - | A token of a user for the API, with a scope and an end time (spec 000075). |
 | `Subscriber` | - | One mail address in one tenant that gets mail and does not log in (spec 000008, 000087). |
 | `List` | - | A topic of a tenant that subscribers subscribe to. |
-| `Subscription` | - | The link of one subscriber to one list. It is active only after the confirm link (spec 000023). |
+| `Subscription` | - | The link of one subscriber to one list. It is active only after the confirm link (spec 000023). An ended subscription stays ended. A new signup makes a new subscription with its own consent. |
 | `Consent` | - | The proof of one subscription: time, source, list and consent text (spec 000024). |
 | `ConsentText` | - | One version of the consent text of a tenant (spec 000070). |
 | `Tag` | - | A label on a subscriber, for example an event or an interest (spec 000021). |
