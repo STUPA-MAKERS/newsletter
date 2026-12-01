@@ -2,7 +2,7 @@
 id: "000090"
 title: An unsubscribe ends the lists of its campaign
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-01
 implementation: null
