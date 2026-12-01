@@ -51,10 +51,11 @@ specs/
 | [000017](requirements/functional/access/assignment/000017_manual-tenant-role.md) | The permission members.manage gives a tenant role by hand | draft |
 | [000018](requirements/functional/access/assignment/000018_sync-keeps-manual.md) | The OIDC sync does not remove a manual assignment | draft |
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
-| [000010](requirements/functional/access/login/000010_oidc-login.md) | Every person logs in through OIDC | draft |
+| [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
+| [000087](requirements/functional/access/login/000087_contact-no-login.md) | A contact does not log in | draft |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
-| [000013](requirements/functional/access/roles/000013_member-role.md) | Every person holds the member role | draft |
+| [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
 | [000014](requirements/functional/access/roles/000014_configurable-roles.md) | A role is a set of permissions | draft |
 | [000015](requirements/functional/access/roles/000015_role-keys.md) | Role keys are fixed lower case | draft |
 | [000074](requirements/functional/api/mcp/000074_mcp-server.md) | The MCP server has no rights of its own | draft |
@@ -108,6 +109,7 @@ specs/
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A contact chooses its lists on a preference page | draft |
+| [000088](requirements/functional/onboarding/subscriber/000088_preference-link.md) | A contact opens its preference page through a personal link | draft |
 | [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |
 | [000057](requirements/functional/onboarding/tenant/000057_dns-check.md) | The setup shows SPF, DKIM and DMARC of the sender domain | draft |
 | [000070](requirements/functional/privacy/consent/000070_consent-versions.md) | A consent text has versions | draft |

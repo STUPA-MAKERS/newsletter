@@ -1,6 +1,6 @@
 ---
 id: "000010"
-title: Every person logs in through OIDC
+title: A user logs in through OIDC
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -11,10 +11,10 @@ scope:
   - frontend
 ---
 
-# Every person logs in through OIDC
+# A user logs in through OIDC
 
-Every person must log in through an OIDC provider. The platform must not store passwords of persons.
+A user is a person who works in the platform. Each user must log in through an OIDC provider. The platform must not store passwords.
 
-Reason: Each person already has an OIDC account (spec 000002).
+Reason: Each user already has an OIDC account (spec 000002).
 
-Test: Review: the database has no password column for persons.
+Test: Review: the database has no password column.

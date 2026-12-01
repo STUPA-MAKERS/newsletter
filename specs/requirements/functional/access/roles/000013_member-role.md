@@ -1,6 +1,6 @@
 ---
 id: "000013"
-title: Every person holds the member role
+title: Every user holds the member role
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -10,10 +10,10 @@ scope:
   - backend
 ---
 
-# Every person holds the member role
+# Every user holds the member role
 
-Every person must hold the global role `member`. A person must not delete the role `member`.
+Every user must hold the global role `member`. A user must not delete the role `member`.
 
-Reason: A person must log in before a tenant role exists.
+Reason: A user must log in before a tenant role exists.
 
 Test: An API test: a new login holds `member`.
