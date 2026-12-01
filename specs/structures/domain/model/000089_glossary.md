@@ -2,7 +2,7 @@
 id: "000089"
 title: The terms of the platform
 kind: structure
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-01
 diagram: class
