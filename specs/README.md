@@ -75,7 +75,7 @@ specs/
 | [000077](requirements/functional/audit/chain/000077_hash-chain.md) | Each write makes a chained audit entry | draft |
 | [000078](requirements/functional/audit/chain/000078_three-permissions.md) | Read, check and revert of the audit are separate permissions | draft |
 | [000079](requirements/functional/audit/chain/000079_no-send-revert.md) | A send cannot be reverted | draft |
-| [000091](requirements/functional/audit/chain/000091_no-subscriber-data.md) | An audit entry holds no data of a subscriber | draft |
+| [000091](requirements/functional/audit/chain/000091_no-subscriber-data.md) | An audit entry holds no data of a subscriber | approved |
 | [000033](requirements/functional/campaigns/release/000033_four-eyes.md) | A second user releases a campaign | draft |
 | [000034](requirements/functional/campaigns/release/000034_release-snapshot.md) | A release applies to the rendered snapshot | draft |
 | [000035](requirements/functional/campaigns/release/000035_change-voids-release.md) | A change after the release removes the release | draft |

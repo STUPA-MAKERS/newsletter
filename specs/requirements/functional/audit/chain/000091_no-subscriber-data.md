@@ -2,7 +2,7 @@
 id: "000091"
 title: An audit entry holds no data of a subscriber
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-01
 implementation: null
