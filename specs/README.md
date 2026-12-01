@@ -68,7 +68,7 @@ specs/
 | [000024](requirements/functional/audience/double-opt-in/000024_consent-proof.md) | The platform stores the proof of each consent | draft |
 | [000025](requirements/functional/audience/import/000025_pretix-consent-only.md) | The pretix import takes only orders with newsletter consent | draft |
 | [000026](requirements/functional/audience/import/000026_pretix-event-tag.md) | A pretix import tags the subscriber with the event | draft |
-| [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import without a full proof sends a confirm mail | draft |
+| [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import always sends a confirm mail | draft |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
 | [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
 | [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags | draft |
