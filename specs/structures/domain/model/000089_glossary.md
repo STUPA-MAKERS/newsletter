@@ -65,7 +65,7 @@ classDiagram
   Segment "*" --> "*" Tag : by
 
   Campaign "*" --> "1" Template : uses
-  Campaign "*" --> "1" List : goes to
+  Campaign "*" --> "1..*" List : goes to
   Campaign "*" --> "0..1" Segment : limited by
   Campaign "1" -- "0..1" Release : has
   Release "*" --> "1" User : given by
@@ -94,7 +94,7 @@ classDiagram
 | `ConsentText` | - | One version of the consent text of a tenant (spec 000070). |
 | `Tag` | - | A label on a subscriber, for example an event or an interest (spec 000021). |
 | `Segment` | - | The subscribers of one list that match a filter of tags (spec 000022). |
-| `Campaign` | - | One newsletter mail of a tenant to the subscribers of a list or a segment. |
+| `Campaign` | - | One newsletter mail of a tenant to the subscribers of one or more lists. A subscriber of two lists gets it one time (spec 000039). |
 | `Template` | - | The HTML layout of the mails of a tenant (spec 000028). |
 | `Release` | - | The approval of a campaign by a second user before the send (spec 000033). |
 | `MailAccount` | - | The SMTP account and the IMAP account of a tenant (spec 000040). |
