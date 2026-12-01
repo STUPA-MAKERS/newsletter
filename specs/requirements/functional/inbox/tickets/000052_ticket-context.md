@@ -15,6 +15,6 @@ scope:
 
 A ticket must link the subscriber and the campaign of the reply.
 
-Reason: The person who answers needs the context.
+Reason: The user who answers needs the context.
 
 Test: An API test.

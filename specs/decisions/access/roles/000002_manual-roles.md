@@ -20,7 +20,7 @@ STUPA-Workflow permits roles only from OIDC groups ([roles-from-oidc](https://gi
 
 ## Decision
 
-Each user logs in through OIDC (spec 000010). A group mapping gives roles. A person with the permission `members.manage` can also give a tenant role by hand.
+Each user logs in through OIDC (spec 000010). A group mapping gives roles. A user with the permission `members.manage` can also give a tenant role by hand.
 
 ## Alternatives
 

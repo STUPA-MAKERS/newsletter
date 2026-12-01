@@ -13,7 +13,7 @@ scope:
 
 # An editor sends a test mail to the own address
 
-A person with `campaign.write` must be able to send a test mail of a campaign to the own address.
+A user with `campaign.write` must be able to send a test mail of a campaign to the own address.
 
 Reason: The author must see the mail in a real client.
 

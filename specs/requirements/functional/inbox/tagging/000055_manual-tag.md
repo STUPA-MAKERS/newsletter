@@ -13,7 +13,7 @@ scope:
 
 # A ticket sets a tag on its subscriber by hand
 
-A person with `inbox.write` must be able to set a tag on the subscriber of a ticket.
+A user with `inbox.write` must be able to set a tag on the subscriber of a ticket.
 
 Reason: Not every reply matches a rule.
 

@@ -12,7 +12,7 @@ scope:
 
 # The admin role has every global permission
 
-The global role `admin` must have every global permission. A person must not edit or delete it.
+The global role `admin` must have every global permission. A user must not edit or delete it.
 
 Reason: A platform needs one role that can repair each setting.
 

@@ -13,7 +13,7 @@ scope:
 
 # The platform exports the record of processing activities
 
-A person with `tenant.settings` must be able to export the record of processing activities of the tenant.
+A user with `tenant.settings` must be able to export the record of processing activities of the tenant.
 
 Reason: The GDPR requires the record from each controller.
 

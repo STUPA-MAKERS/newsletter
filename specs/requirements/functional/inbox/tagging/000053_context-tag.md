@@ -14,6 +14,6 @@ scope:
 
 A reply must give its subscriber the tag of the campaign that it answers.
 
-Reason: A tenant sends to the people who answered.
+Reason: A tenant sends to the subscribers who answered.
 
 Test: A test with a sample reply.

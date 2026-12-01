@@ -12,7 +12,7 @@ scope:
 
 # A subscription starts after the confirm link
 
-A subscription must become active only after the person opens the confirm link of the confirm mail.
+A subscription must become active only after the subscriber opens the confirm link of the confirm mail.
 
 Reason: Only a confirmed address proves the consent of its owner.
 

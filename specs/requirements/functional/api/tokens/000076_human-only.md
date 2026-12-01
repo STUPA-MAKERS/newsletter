@@ -14,6 +14,6 @@ scope:
 
 An agent token must not get `campaign.release`, `members.manage`, `roles.manage`, `mail.account` or `tenant.delete`.
 
-Reason: A person must decide each send to all subscribers, each role and each credential.
+Reason: A user must decide each send to all subscribers, each role and each credential.
 
 Test: An API test.

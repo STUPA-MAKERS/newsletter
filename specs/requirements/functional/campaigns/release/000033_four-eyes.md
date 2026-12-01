@@ -1,6 +1,6 @@
 ---
 id: "000033"
-title: A second person releases a campaign
+title: A second user releases a campaign
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -11,10 +11,10 @@ scope:
   - frontend
 ---
 
-# A second person releases a campaign
+# A second user releases a campaign
 
-A person with `campaign.release` must release a campaign before the send. The author must not release it.
+A user with `campaign.release` must release a campaign before the send. The author must not release it.
 
-Reason: A second person finds errors before all subscribers get the mail.
+Reason: A second user finds errors before all subscribers get the mail.
 
 Test: An API test: the author gets status 403 for the release.

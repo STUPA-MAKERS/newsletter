@@ -12,7 +12,7 @@ scope:
 
 # Only the permission tenant.create creates a tenant
 
-A person must have the global permission `tenant.create` to create a tenant.
+A user must have the global permission `tenant.create` to create a tenant.
 
 Reason: A tenant sends mail with the name of an organization.
 

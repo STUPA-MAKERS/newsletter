@@ -17,7 +17,7 @@ A reply to a newsletter must become a ticket in the inbox of the platform.
 
 ## Context
 
-People reply to newsletters. A tenant must answer them and tag the subscriber. STUPA-Workflow has a ticket inbox, but the platform is standalone (spec 000001).
+Subscribers reply to newsletters. A tenant must answer them and tag the subscriber. STUPA-Workflow has a ticket inbox, but the platform is standalone (spec 000001).
 
 ## Decision
 

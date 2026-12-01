@@ -13,7 +13,7 @@ scope:
 
 # A tenant sets the languages of its mails
 
-A person with `tenant.settings` must set the languages of the tenant and one default language.
+A user with `tenant.settings` must set the languages of the tenant and one default language.
 
 Reason: Tenants write to international students.
 

@@ -13,7 +13,7 @@ scope:
 
 # The permission members.manage gives a tenant role by hand
 
-A person with `members.manage` in a tenant must be able to give and remove a tenant role of that tenant by hand.
+A user with `members.manage` in a tenant must be able to give and remove a tenant role of that tenant by hand.
 
 Reason: A tenant can add an editor without a change in the identity provider (spec 000002).
 
