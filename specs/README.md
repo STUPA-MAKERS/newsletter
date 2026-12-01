@@ -27,6 +27,8 @@ specs/
       privacy/        logs
       security/       access, credentials, inbox, templates
       usability/      ui
+  structures/
+    domain/  model
   decisions/
     access/        roles
     architecture/  platform
@@ -129,6 +131,7 @@ specs/
 | [000083](requirements/non-functional/security/inbox/000083_text-only.md) | The inbox shows a reply as text | draft |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
+| [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | draft |
 
 ## Upstream
 
