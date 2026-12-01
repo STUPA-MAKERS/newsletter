@@ -17,7 +17,7 @@ A reply to a newsletter must become a ticket in the inbox of the platform.
 
 ## Context
 
-People reply to newsletters. A tenant must answer them and tag the contact. STUPA-Workflow has a ticket inbox, but the platform is standalone (spec 000001).
+Subscribers reply to newsletters. A tenant must answer them and tag the subscriber. STUPA-Workflow has a ticket inbox, but the platform is standalone (spec 000001).
 
 ## Decision
 
@@ -28,11 +28,11 @@ The platform reads the IMAP mailbox of the tenant and makes a ticket for each re
 | Alternative | Cause to not choose it |
 | --- | --- |
 | Send replies to the tickets of STUPA-Workflow. | The platform is standalone (spec 000001). |
-| Leave replies in the mailbox of the tenant. | The platform cannot tag the contact from the reply. |
+| Leave replies in the mailbox of the tenant. | The platform cannot tag the subscriber from the reply. |
 
 ## Consequences
 
-The platform links a reply to its contact and campaign. The team must maintain a second ticket inbox.
+The platform links a reply to its subscriber and campaign. The team must maintain a second ticket inbox.
 
 Reason: The owner wants the replies in the platform.
 

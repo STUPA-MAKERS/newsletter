@@ -1,6 +1,6 @@
 ---
 id: "000055"
-title: A ticket sets a tag on its contact by hand
+title: A ticket sets a tag on its subscriber by hand
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -11,9 +11,9 @@ scope:
   - frontend
 ---
 
-# A ticket sets a tag on its contact by hand
+# A ticket sets a tag on its subscriber by hand
 
-A person with `inbox.write` must be able to set a tag on the contact of a ticket.
+A user with `inbox.write` must be able to set a tag on the subscriber of a ticket.
 
 Reason: Not every reply matches a rule.
 

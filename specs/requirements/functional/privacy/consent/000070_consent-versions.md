@@ -14,6 +14,6 @@ scope:
 
 A change of the consent text must make a new version. It must not change the proof of an older consent.
 
-Reason: Each proof must show the text that the person agreed to.
+Reason: Each proof must show the text that the subscriber agreed to.
 
 Test: A test.

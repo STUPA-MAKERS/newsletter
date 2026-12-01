@@ -15,6 +15,6 @@ scope:
 
 A person must be able to subscribe to a public list of a tenant through its signup form.
 
-Reason: Most contacts come from events and posters.
+Reason: Most subscribers come from events and posters.
 
 Test: An end-to-end test.

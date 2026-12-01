@@ -13,7 +13,7 @@ scope:
 
 # The tenant owner sets the send rate
 
-A person with `mail.account` must set the largest number of mails per hour for the SMTP account of the tenant.
+A user with `mail.account` must set the largest number of mails per hour for the SMTP account of the tenant.
 
 Reason: Each mail server has its own limit.
 

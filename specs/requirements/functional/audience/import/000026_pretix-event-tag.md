@@ -1,6 +1,6 @@
 ---
 id: "000026"
-title: A pretix import tags the contact with the event
+title: A pretix import tags the subscriber with the event
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -10,9 +10,9 @@ scope:
   - backend
 ---
 
-# A pretix import tags the contact with the event
+# A pretix import tags the subscriber with the event
 
-The pretix import must give each imported contact the tag of its pretix event.
+The pretix import must give each imported subscriber the tag of its pretix event.
 
 Reason: A tenant sends to the attendees of past events.
 

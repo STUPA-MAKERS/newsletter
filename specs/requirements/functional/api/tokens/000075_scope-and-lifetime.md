@@ -12,7 +12,7 @@ scope:
 
 # An agent token has a scope and a lifetime
 
-An agent token must have a scope and an end time. The scope limits each permission of the person.
+An agent token must have a scope and an end time. The scope limits each permission of the user.
 
 Reason: A lost token must give little access for a short time.
 

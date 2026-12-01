@@ -14,6 +14,6 @@ scope:
 
 The server must check each permission. The user interface must not be the only check.
 
-Reason: A person can call the API without the user interface.
+Reason: A user can call the API without the user interface.
 
 Test: An API test for each endpoint.

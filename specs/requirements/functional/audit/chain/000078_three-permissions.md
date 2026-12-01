@@ -14,6 +14,6 @@ scope:
 
 The audit must use the separate permissions `audit.read`, `audit.verify` and `audit.revert`.
 
-Reason: A person who reads the audit must not undo changes.
+Reason: A user who reads the audit must not undo changes.
 
 Test: An API test.

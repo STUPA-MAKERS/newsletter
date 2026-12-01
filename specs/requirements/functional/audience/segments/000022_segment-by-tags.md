@@ -1,6 +1,6 @@
 ---
 id: "000022"
-title: A segment selects contacts by tags
+title: A segment selects subscribers by tags
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -11,10 +11,10 @@ scope:
   - frontend
 ---
 
-# A segment selects contacts by tags
+# A segment selects subscribers by tags
 
-A segment must select the contacts of a list by a filter of tags.
+A segment must be a filter of tags. It must not belong to a list. A campaign with a segment must go only to the subscribers of its lists that match the filter.
 
-Reason: A tenant sends to the people of one event or one interest.
+Reason: A tenant sends to the subscribers of one event or one interest.
 
-Test: A unit test of the filter.
+Test: A unit test of the filter with a campaign to two lists.

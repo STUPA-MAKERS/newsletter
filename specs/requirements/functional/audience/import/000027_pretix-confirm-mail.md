@@ -14,6 +14,6 @@ scope:
 
 The import must send a confirm mail when the pretix order has no consent text, no time or no name of the tenant. Otherwise, it must not send one.
 
-Reason: A second confirm mail loses many contacts, but a consent without proof is not valid.
+Reason: A second confirm mail loses many subscribers, but a consent without proof is not valid.
 
 Test: A test with a full and with a partial proof.

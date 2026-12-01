@@ -15,6 +15,6 @@ scope:
 
 The platform must not show a tenant which tenant caused a global suppression.
 
-Reason: Contacts are separate per tenant (spec 000008).
+Reason: Subscribers are separate per tenant (spec 000008).
 
 Test: Review.

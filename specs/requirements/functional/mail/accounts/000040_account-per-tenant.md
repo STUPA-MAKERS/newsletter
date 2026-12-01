@@ -13,7 +13,7 @@ scope:
 
 # The tenant owner stores the mail accounts
 
-A person with `mail.account` must be able to store the SMTP account and the IMAP account of the tenant.
+A user with `mail.account` must be able to store the SMTP account and the IMAP account of the tenant.
 
 Reason: Each tenant sends through its own mail account (spec 000004).
 

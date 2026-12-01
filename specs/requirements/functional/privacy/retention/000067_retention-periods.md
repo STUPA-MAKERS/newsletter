@@ -13,7 +13,7 @@ scope:
 
 # The tenant owner sets the retention periods
 
-A person with `tenant.settings` must set the retention period of unconfirmed subscriptions, inactive contacts and tickets.
+A user with `tenant.settings` must set the retention period of unconfirmed subscriptions, inactive subscribers and tickets.
 
 Reason: Each tenant keeps data only as long as it needs it.
 

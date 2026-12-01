@@ -1,6 +1,6 @@
 ---
 id: "000065"
-title: A contact deletes its data
+title: A subscriber deletes its data
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -11,9 +11,9 @@ scope:
   - frontend
 ---
 
-# A contact deletes its data
+# A subscriber deletes its data
 
-A contact must be able to delete its data from the preference page.
+A subscriber must be able to delete its data from the preference page.
 
 Reason: The GDPR gives each person a right to deletion.
 

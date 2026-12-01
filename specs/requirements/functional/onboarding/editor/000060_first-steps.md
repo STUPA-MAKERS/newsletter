@@ -12,7 +12,7 @@ scope:
 
 # A new editor sees a list of first steps
 
-The platform must show a new member of a tenant a list of first steps until the member closes it.
+The platform must show a user who gets a first tenant role in a tenant a list of first steps until the user closes it.
 
 Reason: A new editor must find the main functions.
 

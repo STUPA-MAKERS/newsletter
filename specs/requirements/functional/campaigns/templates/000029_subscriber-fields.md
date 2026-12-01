@@ -1,6 +1,6 @@
 ---
 id: "000029"
-title: A template inserts contact fields
+title: A template inserts subscriber fields
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -10,9 +10,9 @@ scope:
   - backend
 ---
 
-# A template inserts contact fields
+# A template inserts subscriber fields
 
-A template must be able to insert the fields of the contact, for example the name.
+A template must be able to insert the fields of the subscriber, for example the name.
 
 Reason: A personal mail gets more replies.
 
