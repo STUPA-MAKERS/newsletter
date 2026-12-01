@@ -1,6 +1,6 @@
 ---
 id: "000059"
-title: A contact chooses its lists on a preference page
+title: A subscriber chooses its lists on a preference page
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -11,10 +11,10 @@ scope:
   - frontend
 ---
 
-# A contact chooses its lists on a preference page
+# A subscriber chooses its lists on a preference page
 
-A contact must be able to choose the public lists of its tenant on a preference page.
+A subscriber must be able to choose the public lists of its tenant on a preference page.
 
-Reason: A contact decides which topics it gets.
+Reason: A subscriber decides which topics it gets.
 
 Test: An end-to-end test.

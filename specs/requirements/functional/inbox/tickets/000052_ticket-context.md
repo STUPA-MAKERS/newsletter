@@ -1,6 +1,6 @@
 ---
 id: "000052"
-title: A ticket links its contact and campaign
+title: A ticket links its subscriber and campaign
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -11,9 +11,9 @@ scope:
   - frontend
 ---
 
-# A ticket links its contact and campaign
+# A ticket links its subscriber and campaign
 
-A ticket must link the contact and the campaign of the reply.
+A ticket must link the subscriber and the campaign of the reply.
 
 Reason: The person who answers needs the context.
 

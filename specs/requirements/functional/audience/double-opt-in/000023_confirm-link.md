@@ -16,4 +16,4 @@ A subscription must become active only after the person opens the confirm link o
 
 Reason: Only a confirmed address proves the consent of its owner.
 
-Test: A test: before the confirm link, the contact gets no campaign mail.
+Test: A test: before the confirm link, the subscriber gets no campaign mail.

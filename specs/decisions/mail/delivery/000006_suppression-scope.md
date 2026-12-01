@@ -16,7 +16,7 @@ An unsubscribe must apply only to its tenant. A hard bounce and a complaint must
 
 ## Context
 
-Contacts are separate per tenant (spec 000008). A person can give consent to two tenants. A dead address or a complaint hurts the sender reputation of each tenant.
+Subscribers are separate per tenant (spec 000008). A person can give consent to two tenants. A dead address or a complaint hurts the sender reputation of each tenant.
 
 ## Decision
 

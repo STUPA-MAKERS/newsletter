@@ -54,7 +54,7 @@ specs/
 | [000018](requirements/functional/access/assignment/000018_sync-keeps-manual.md) | The OIDC sync does not remove a manual assignment | draft |
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
 | [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
-| [000087](requirements/functional/access/login/000087_contact-no-login.md) | A contact does not log in | draft |
+| [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
 | [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
@@ -67,11 +67,11 @@ specs/
 | [000023](requirements/functional/audience/double-opt-in/000023_confirm-link.md) | A subscription starts after the confirm link | draft |
 | [000024](requirements/functional/audience/double-opt-in/000024_consent-proof.md) | The platform stores the proof of each consent | draft |
 | [000025](requirements/functional/audience/import/000025_pretix-consent-only.md) | The pretix import takes only orders with newsletter consent | draft |
-| [000026](requirements/functional/audience/import/000026_pretix-event-tag.md) | A pretix import tags the contact with the event | draft |
+| [000026](requirements/functional/audience/import/000026_pretix-event-tag.md) | A pretix import tags the subscriber with the event | draft |
 | [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import without a full proof sends a confirm mail | draft |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
-| [000021](requirements/functional/audience/segments/000021_tags.md) | A contact has tags | draft |
-| [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects contacts by tags | draft |
+| [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
+| [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags | draft |
 | [000077](requirements/functional/audit/chain/000077_hash-chain.md) | Each write makes a chained audit entry | draft |
 | [000078](requirements/functional/audit/chain/000078_three-permissions.md) | Read, check and revert of the audit are separate permissions | draft |
 | [000079](requirements/functional/audit/chain/000079_no-send-revert.md) | A send cannot be reverted | draft |
@@ -81,9 +81,9 @@ specs/
 | [000036](requirements/functional/campaigns/send/000036_test-send.md) | An editor sends a test mail to the own address | draft |
 | [000037](requirements/functional/campaigns/send/000037_schedule.md) | A released campaign has a send time | draft |
 | [000038](requirements/functional/campaigns/send/000038_pause.md) | A send can pause and continue | draft |
-| [000039](requirements/functional/campaigns/send/000039_once-per-recipient.md) | A contact gets each campaign one time | draft |
+| [000039](requirements/functional/campaigns/send/000039_once-per-recipient.md) | A subscriber gets each campaign one time | draft |
 | [000028](requirements/functional/campaigns/templates/000028_html-template.md) | A campaign uses an HTML template of its tenant | draft |
-| [000029](requirements/functional/campaigns/templates/000029_contact-fields.md) | A template inserts contact fields | draft |
+| [000029](requirements/functional/campaigns/templates/000029_subscriber-fields.md) | A template inserts subscriber fields | draft |
 | [000030](requirements/functional/campaigns/templates/000030_pretix-events.md) | A template inserts pretix events | draft |
 | [000031](requirements/functional/campaigns/templates/000031_plain-text-part.md) | Each mail has a plain text part | draft |
 | [000032](requirements/functional/campaigns/templates/000032_imprint-footer.md) | Each mail shows the imprint and an unsubscribe link | draft |
@@ -91,13 +91,13 @@ specs/
 | [000061](requirements/functional/forms/embed/000061_embed-code.md) | Each public list has an embed code | draft |
 | [000062](requirements/functional/forms/embed/000062_qr-code.md) | Each public list has a QR code | draft |
 | [000071](requirements/functional/i18n/languages/000071_configurable-languages.md) | A tenant sets the languages of its mails | draft |
-| [000072](requirements/functional/i18n/languages/000072_language-variant.md) | A contact gets the variant in its language | draft |
-| [000053](requirements/functional/inbox/tagging/000053_context-tag.md) | A reply tags the contact with its campaign | draft |
-| [000054](requirements/functional/inbox/tagging/000054_tag-rules.md) | A tenant rule tags a contact from a reply | draft |
-| [000055](requirements/functional/inbox/tagging/000055_manual-tag.md) | A ticket sets a tag on its contact by hand | draft |
+| [000072](requirements/functional/i18n/languages/000072_language-variant.md) | A subscriber gets the variant in its language | draft |
+| [000053](requirements/functional/inbox/tagging/000053_context-tag.md) | A reply tags the subscriber with its campaign | draft |
+| [000054](requirements/functional/inbox/tagging/000054_tag-rules.md) | A tenant rule tags a subscriber from a reply | draft |
+| [000055](requirements/functional/inbox/tagging/000055_manual-tag.md) | A ticket sets a tag on its subscriber by hand | draft |
 | [000050](requirements/functional/inbox/tickets/000050_reply-ticket.md) | A reply to a campaign becomes a ticket | draft |
 | [000051](requirements/functional/inbox/tickets/000051_classify-first.md) | A bounce or an auto reply does not become a ticket | draft |
-| [000052](requirements/functional/inbox/tickets/000052_ticket-context.md) | A ticket links its contact and campaign | draft |
+| [000052](requirements/functional/inbox/tickets/000052_ticket-context.md) | A ticket links its subscriber and campaign | draft |
 | [000040](requirements/functional/mail/accounts/000040_account-per-tenant.md) | The tenant owner stores the mail accounts | draft |
 | [000041](requirements/functional/mail/accounts/000041_host-allowlist.md) | A mail host must be on the allowlist | draft |
 | [000042](requirements/functional/mail/accounts/000042_password-again.md) | A change of a mail account needs its password | draft |
@@ -110,18 +110,18 @@ specs/
 | [000049](requirements/functional/mail/delivery/000049_bounce-detection.md) | The platform finds bounces in the IMAP mailbox | draft |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
-| [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A contact chooses its lists on a preference page | draft |
-| [000088](requirements/functional/onboarding/subscriber/000088_preference-link.md) | A contact opens its preference page through a personal link | draft |
+| [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
+| [000088](requirements/functional/onboarding/subscriber/000088_preference-link.md) | A subscriber opens its preference page through a personal link | draft |
 | [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |
 | [000057](requirements/functional/onboarding/tenant/000057_dns-check.md) | The setup shows SPF, DKIM and DMARC of the sender domain | draft |
 | [000070](requirements/functional/privacy/consent/000070_consent-versions.md) | A consent text has versions | draft |
 | [000069](requirements/functional/privacy/records/000069_processing-record.md) | The platform exports the record of processing activities | draft |
 | [000067](requirements/functional/privacy/retention/000067_retention-periods.md) | The tenant owner sets the retention periods | draft |
 | [000068](requirements/functional/privacy/retention/000068_delete-after-period.md) | The platform deletes data after its retention period | draft |
-| [000064](requirements/functional/privacy/subject-rights/000064_self-export.md) | A contact downloads its data | draft |
-| [000065](requirements/functional/privacy/subject-rights/000065_self-delete.md) | A contact deletes its data | draft |
+| [000064](requirements/functional/privacy/subject-rights/000064_self-export.md) | A subscriber downloads its data | draft |
+| [000065](requirements/functional/privacy/subject-rights/000065_self-delete.md) | A subscriber deletes its data | draft |
 | [000066](requirements/functional/privacy/subject-rights/000066_delete-keeps-suppression.md) | A deletion keeps the global suppression | draft |
-| [000008](requirements/functional/tenants/isolation/000008_contact-per-tenant.md) | A contact belongs to one tenant | draft |
+| [000008](requirements/functional/tenants/isolation/000008_subscriber-per-tenant.md) | A subscriber belongs to one tenant | draft |
 | [000009](requirements/functional/tenants/isolation/000009_no-cross-tenant-read.md) | A tenant permission reads only its own tenant | draft |
 | [000007](requirements/functional/tenants/lifecycle/000007_create-tenant.md) | Only the permission tenant.create creates a tenant | draft |
 | [000086](requirements/non-functional/accessibility/ui/000086_wcag-aa.md) | The user interface meets WCAG 2.1 AA | draft |

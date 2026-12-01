@@ -15,6 +15,6 @@ scope:
 
 A person with `campaign.release` must be able to set the send time of a released campaign.
 
-Reason: A tenant sends at the time that its contacts read mail.
+Reason: A tenant sends at the time that its subscribers read mail.
 
 Test: An API test.

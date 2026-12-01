@@ -1,6 +1,6 @@
 ---
 id: "000064"
-title: A contact downloads its data
+title: A subscriber downloads its data
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -11,9 +11,9 @@ scope:
   - frontend
 ---
 
-# A contact downloads its data
+# A subscriber downloads its data
 
-A contact must be able to download its data from the preference page.
+A subscriber must be able to download its data from the preference page.
 
 Reason: The GDPR gives each person a right to a copy of its data.
 

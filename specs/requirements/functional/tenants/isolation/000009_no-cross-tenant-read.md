@@ -16,4 +16,4 @@ A tenant permission must give access only to the data of its own tenant.
 
 Reason: Tenants are separate organizations.
 
-Test: An API test: a member of tenant A gets status 404 for a contact of tenant B.
+Test: An API test: a member of tenant A gets status 404 for a subscriber of tenant B.

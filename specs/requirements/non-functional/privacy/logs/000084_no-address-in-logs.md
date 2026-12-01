@@ -12,8 +12,8 @@ scope:
 
 # Logs and audit entries contain no mail address
 
-A log line and an audit entry must not contain a mail address of a contact.
+A log line and an audit entry must not contain a mail address of a subscriber.
 
-Reason: Logs live longer than the data of a deleted contact.
+Reason: Logs live longer than the data of a deleted subscriber.
 
 Test: A test of the log output.

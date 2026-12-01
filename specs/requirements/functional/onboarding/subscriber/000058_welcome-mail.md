@@ -14,6 +14,6 @@ scope:
 
 After the confirm link, the platform must send the welcome mail of the list, if the list has one.
 
-Reason: A new contact must know what to expect.
+Reason: A new subscriber must know what to expect.
 
 Test: A test of the confirm flow.

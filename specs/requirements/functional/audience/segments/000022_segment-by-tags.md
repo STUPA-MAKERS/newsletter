@@ -1,6 +1,6 @@
 ---
 id: "000022"
-title: A segment selects contacts by tags
+title: A segment selects subscribers by tags
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -11,9 +11,9 @@ scope:
   - frontend
 ---
 
-# A segment selects contacts by tags
+# A segment selects subscribers by tags
 
-A segment must select the contacts of a list by a filter of tags.
+A segment must select the subscribers of a list by a filter of tags.
 
 Reason: A tenant sends to the people of one event or one interest.
 

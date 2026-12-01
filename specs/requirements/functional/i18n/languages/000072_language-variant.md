@@ -1,6 +1,6 @@
 ---
 id: "000072"
-title: A contact gets the variant in its language
+title: A subscriber gets the variant in its language
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -10,10 +10,10 @@ scope:
   - backend
 ---
 
-# A contact gets the variant in its language
+# A subscriber gets the variant in its language
 
-A contact must get the variant of a campaign in its language, or the default language when no variant exists.
+A subscriber must get the variant of a campaign in its language, or the default language when no variant exists.
 
-Reason: A contact must read the mail.
+Reason: A subscriber must read the mail.
 
 Test: A test of the send queue.
