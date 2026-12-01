@@ -1,0 +1,7 @@
+# Written by spezi init, install, update, add, remove and configure (000082). Do not edit.
+
+[upstream."github.com/frederikbeimgraben/spezi"]
+ref = "v0.1.1"
+commit = "2cec518aaf8e0ba5839438d9779da485d7866089"
+include = []
+hash = "sha256-qptYKQxFBewYbZOQan/hVAcuPSalxVrZiuNsszjQdeE="
