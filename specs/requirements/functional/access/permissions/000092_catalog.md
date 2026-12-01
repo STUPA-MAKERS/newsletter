@@ -2,7 +2,7 @@
 id: "000092"
 title: The platform has a fixed set of permissions
 kind: functional
-status: approved
+status: draft
 owner: frederikbeimgraben
 updated: 2026-12-01
 implementation: null
@@ -18,7 +18,7 @@ The platform must have only the permissions in this table. A spec and the code m
 | --- | --- | --- |
 | `tenant.create` | global | Create a tenant (spec 000007). |
 | `tenant.delete` | global | Delete a tenant. |
-| `roles.manage` | global | Make, edit and delete the global roles and the templates of tenant roles (spec 000014). |
+| `roles.manage` | global | Make, edit and delete the global roles, the templates of tenant roles and each group mapping (spec 000014, 000016). |
 | `roles.manage` | tenant | Make, edit and delete the tenant roles of the tenant (spec 000014). |
 | `audit.read` | global, tenant | Read the audit of the platform or of the tenant (spec 000078). |
 | `audit.verify` | global, tenant | Check the chain of the audit of the platform or of the tenant (spec 000078). |
