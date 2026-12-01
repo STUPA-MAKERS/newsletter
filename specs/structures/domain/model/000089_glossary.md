@@ -3,7 +3,7 @@ id: "000089"
 title: The terms of the platform
 kind: structure
 status: draft
-owner: LuigiCaracho
+owner: frederikbeimgraben
 updated: 2026-12-01
 diagram: class
 implementation: null
