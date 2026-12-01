@@ -2,7 +2,7 @@
 id: "000092"
 title: The platform has a fixed set of permissions
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-01
 implementation: null
