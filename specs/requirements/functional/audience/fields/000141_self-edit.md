@@ -2,7 +2,7 @@
 id: "000141"
 title: A subscriber changes its fields on the preference page
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
