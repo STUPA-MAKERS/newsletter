@@ -1,6 +1,6 @@
 ---
 id: "000129"
-title: A mail account logs in with a password
+title: An SMTP or IMAP account logs in with a password
 kind: decision
 status: draft
 owner: frederikbeimgraben
@@ -10,9 +10,9 @@ scope:
   - backend
 ---
 
-# A mail account logs in with a password
+# An SMTP or IMAP account logs in with a password
 
-A mail account must log in with a user and a password. The platform must not support the OAuth login of Microsoft 365 or Google.
+An SMTP account and an IMAP account must log in with a user and a password. The platform must not support the OAuth login of Microsoft 365 or Google.
 
 ## Context
 
