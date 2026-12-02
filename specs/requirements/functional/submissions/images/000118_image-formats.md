@@ -2,7 +2,7 @@
 id: "000118"
 title: A submission accepts JPEG, PNG, WebP and HEIC
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
