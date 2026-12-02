@@ -2,7 +2,7 @@
 id: "000125"
 title: A user imports subscribers from a CSV file
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
