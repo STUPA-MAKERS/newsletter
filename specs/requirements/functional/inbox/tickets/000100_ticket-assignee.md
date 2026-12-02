@@ -2,7 +2,7 @@
 id: "000100"
 title: A ticket has at most one assigned user
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
