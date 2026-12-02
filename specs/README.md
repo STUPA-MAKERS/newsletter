@@ -12,7 +12,7 @@ specs/
     functional/
       access/       assignment, login, permissions, roles
       api/          mcp, rest, tokens
-      audience/     double-opt-in, import, lists, segments
+      audience/     double-opt-in, fields, import, lists, segments
       audit/        chain
       automations/  activation, steps, triggers
       campaigns/    editor, release, send, templates
@@ -69,7 +69,7 @@ specs/
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
 | [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
 | [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
-| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | approved |
+| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | draft |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
 | [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
@@ -81,13 +81,21 @@ specs/
 | [000076](requirements/functional/api/tokens/000076_human-only.md) | The configuration limits the permissions of agent tokens | draft |
 | [000023](requirements/functional/audience/double-opt-in/000023_confirm-link.md) | A subscription starts after the confirm link | draft |
 | [000024](requirements/functional/audience/double-opt-in/000024_consent-proof.md) | The platform stores the proof of each consent | draft |
+| [000137](requirements/functional/audience/fields/000137_fixed-fields.md) | A subscriber has a mail address, a name and a language | draft |
+| [000138](requirements/functional/audience/fields/000138_tenant-fields.md) | A tenant defines its own subscriber fields | draft |
+| [000139](requirements/functional/audience/fields/000139_form-fields.md) | Each public list chooses the fields of its signup form | draft |
+| [000140](requirements/functional/audience/fields/000140_form-language.md) | The signup form sets the language of the subscriber | draft |
+| [000141](requirements/functional/audience/fields/000141_self-edit.md) | A subscriber changes its fields on the preference page | draft |
+| [000142](requirements/functional/audience/fields/000142_user-edit.md) | A user changes the fields of a subscriber | draft |
+| [000143](requirements/functional/audience/fields/000143_delete-unused.md) | A user deletes only a field that nothing uses | draft |
 | [000025](requirements/functional/audience/import/000025_pretix-consent-only.md) | The pretix import takes only orders with newsletter consent | draft |
 | [000026](requirements/functional/audience/import/000026_pretix-event-tag.md) | A pretix import tags the subscriber with the event | draft |
 | [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import always sends a confirm mail | draft |
 | [000125](requirements/functional/audience/import/000125_csv-import.md) | A user imports subscribers from a CSV file | approved |
+| [000144](requirements/functional/audience/import/000144_csv-columns.md) | The CSV import maps columns to fields | draft |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
 | [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
-| [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags | draft |
+| [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags and select fields | draft |
 | [000077](requirements/functional/audit/chain/000077_hash-chain.md) | Each write makes a chained audit entry | draft |
 | [000078](requirements/functional/audit/chain/000078_three-permissions.md) | Read, check and revert of the audit are separate permissions | draft |
 | [000079](requirements/functional/audit/chain/000079_no-send-revert.md) | A send cannot be reverted | draft |
@@ -187,6 +195,7 @@ specs/
 | [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
 | [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
 | [000130](structures/domain/model/000130_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
+| [000145](structures/domain/model/000145_subscriber-data.md) | The data of a subscriber | draft |
 
 ## Upstream
 
