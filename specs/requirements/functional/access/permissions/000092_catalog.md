@@ -24,18 +24,22 @@ The platform must have only the permissions in this table. A spec and the code m
 | `audit.verify` | global, tenant | Check the chain of the audit of the platform or of the tenant (spec 000078). |
 | `audit.revert` | global, tenant | Revert a change from the audit of the platform or of the tenant (spec 000078). |
 | `members.manage` | tenant | Give a tenant role to a user and take it back, by hand (spec 000017). |
-| `tenant.settings` | tenant | Set the languages, the retention periods and the consent texts, and export the record of processing activities (spec 000067, 000069, 000071). |
+| `tenant.settings` | tenant | Set the languages, the retention periods and the consent texts (spec 000067, 000069). Set the number of images of a submission and the permissions of agent tokens (spec 000116, 000076). Export the record of processing activities (spec 000071). |
 | `mail.account` | tenant | Store the mail accounts and set the send rate (spec 000040, 000048). |
 | `subscribers.read` | tenant | Read the subscribers and their subscriptions. |
 | `subscribers.write` | tenant | Set the tags of a subscriber and take them off (spec 000021). |
-| `lists.write` | tenant | Make, edit and delete a list. |
+| `subscribers.import` | tenant | Import subscribers from pretix and from a CSV file (spec 000125). |
+| `lists.write` | tenant | Make, edit and delete a list, and switch the archive of a list on and off (spec 000108). |
 | `templates.write` | tenant | Make, edit and delete a template. |
-| `campaign.read` | tenant | Read the campaigns. |
-| `campaign.write` | tenant | Write a campaign and its segment, and send a test mail (spec 000036). |
+| `campaign.read` | tenant | Read the campaigns and their statistics (spec 000112). |
+| `campaign.write` | tenant | Write a campaign and its segment, send a test mail, and set up the feeds and the automatic newsletter (spec 000036, 000105, 000106). |
+| `automations.write` | tenant | Make, edit, activate and stop an automation (spec 000104). |
 | `campaign.release` | tenant | Release, schedule and pause a campaign (spec 000033, 000037, 000038). |
 | `inbox.read` | tenant | Read the tickets. |
-| `inbox.write` | tenant | Set a tag on the subscriber of a ticket (spec 000055). |
-| `inbox.rules` | tenant | Make a tag rule (spec 000054). |
+| `inbox.write` | tenant | Set a tag on the subscriber of a ticket (spec 000055). Set the status, the assigned user and the notes of a ticket (spec 000099, 000100, 000101). |
+| `inbox.reply` | tenant | Answer a ticket and insert a canned response (spec 000097, 000098). |
+| `inbox.rules` | tenant | Make a tag rule, and make, edit and delete a canned response (spec 000054, 000098). |
+| `submissions.review` | tenant | Read, accept and reject a submission (spec 000120). |
 
 Reason: Many specs used permission keys that no spec defined. Without one list, two specs can use two keys for the same right.
 
