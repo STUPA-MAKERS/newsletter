@@ -2,7 +2,7 @@
 id: "000137"
 title: A subscriber has a mail address, a name and a language
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null

@@ -81,7 +81,7 @@ specs/
 | [000076](requirements/functional/api/tokens/000076_human-only.md) | The configuration limits the permissions of agent tokens | draft |
 | [000023](requirements/functional/audience/double-opt-in/000023_confirm-link.md) | A subscription starts after the confirm link | draft |
 | [000024](requirements/functional/audience/double-opt-in/000024_consent-proof.md) | The platform stores the proof of each consent | draft |
-| [000137](requirements/functional/audience/fields/000137_fixed-fields.md) | A subscriber has a mail address, a name and a language | draft |
+| [000137](requirements/functional/audience/fields/000137_fixed-fields.md) | A subscriber has a mail address, a name and a language | approved |
 | [000138](requirements/functional/audience/fields/000138_tenant-fields.md) | A tenant defines its own subscriber fields | draft |
 | [000139](requirements/functional/audience/fields/000139_form-fields.md) | Each public list chooses the fields of its signup form | draft |
 | [000140](requirements/functional/audience/fields/000140_form-language.md) | The signup form sets the language of the subscriber | draft |
