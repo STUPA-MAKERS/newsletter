@@ -4,7 +4,7 @@ title: The tenant owner sets the retention periods
 kind: functional
 status: draft
 owner: LuigiCaracho
-updated: 2026-12-01
+updated: 2026-12-02
 implementation: null
 scope:
   - backend
@@ -13,7 +13,7 @@ scope:
 
 # The tenant owner sets the retention periods
 
-A user with `tenant.settings` must set the retention period of unconfirmed subscriptions, inactive subscribers and tickets.
+A user with `tenant.settings` must set the retention period of unconfirmed subscriptions, inactive subscribers, tickets and rejected submissions.
 
 Reason: Each tenant keeps data only as long as it needs it.
 

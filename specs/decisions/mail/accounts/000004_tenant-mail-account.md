@@ -4,7 +4,7 @@ title: Each tenant sends and receives through its own mail account
 kind: decision
 status: draft
 owner: LuigiCaracho
-updated: 2026-12-01
+updated: 2026-12-02
 implementation: null
 scope:
   - backend
@@ -27,7 +27,7 @@ The tenant owner stores one SMTP account and one IMAP account in the platform.
 | Alternative | Cause to not choose it |
 | --- | --- |
 | One central relay for all tenants. | The tenants have different domains and senders. |
-| A mail API provider such as Postmark or SES. | The owner chose SMTP and IMAP. |
+| Only a mail API provider such as Postmark or SES. | The owner chose SMTP and IMAP. A tenant can use SES in addition (spec 000123). |
 
 ## Consequences
 

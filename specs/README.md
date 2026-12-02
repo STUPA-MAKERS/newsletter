@@ -10,22 +10,26 @@ A new spec starts with `spezi new <kind> <area>/<topic> <name> "<title>" --scope
 specs/
   requirements/
     functional/
-      access/      assignment, login, permissions, roles
-      api/         mcp, rest, tokens
-      audience/    double-opt-in, import, lists, segments
-      audit/       chain
-      campaigns/   release, send, templates
-      forms/       abuse, embed
-      i18n/        languages
-      inbox/       tagging, tickets
-      mail/        accounts, delivery
-      onboarding/  editor, subscriber, tenant
-      privacy/     consent, records, retention, subject-rights
-      tenants/     isolation, lifecycle
+      access/       assignment, login, permissions, roles
+      api/          mcp, rest, tokens
+      audience/     double-opt-in, import, lists, segments
+      audit/        chain
+      automations/  activation, steps, triggers
+      campaigns/    editor, release, send, templates
+      feeds/        archive, automatic, sources
+      forms/        abuse, embed
+      i18n/         languages
+      inbox/        replies, tagging, tickets
+      mail/         accounts, delivery
+      onboarding/   editor, subscriber, tenant
+      privacy/      consent, records, retention, subject-rights
+      submissions/  form, images, review
+      tenants/      isolation, lifecycle
+      tracking/     events, statistics
     non-functional/
       accessibility/  ui
       privacy/        logs
-      security/       access, credentials, inbox, templates
+      security/       access, credentials, inbox, submissions, templates
       usability/      ui
   structures/
     campaigns/  lifecycle
@@ -36,6 +40,7 @@ specs/
     deployment/    hosting
     inbox/         tickets
     mail/          accounts, delivery
+    tenants/       lifecycle
   .upstream/
     github.com/frederikbeimgraben/spezi/
     github.com/frederikbeimgraben/spezi-functional/
@@ -54,14 +59,17 @@ specs/
 | [000005](decisions/deployment/hosting/000005_nixos-module-and-image.md) | The platform ships as a NixOS module and as an OCI image | draft |
 | [000003](decisions/inbox/tickets/000003_own-inbox.md) | Replies go to an inbox of the platform | draft |
 | [000004](decisions/mail/accounts/000004_tenant-mail-account.md) | Each tenant sends and receives through its own mail account | draft |
+| [000123](decisions/mail/accounts/000123_amazon-ses.md) | A tenant can send through Amazon SES | draft |
+| [000129](decisions/mail/accounts/000129_no-oauth.md) | A mail account logs in with a password | draft |
 | [000006](decisions/mail/delivery/000006_suppression-scope.md) | An unsubscribe applies to one tenant, a hard bounce to all tenants | draft |
+| [000128](decisions/tenants/lifecycle/000128_no-self-registration.md) | An organization does not create its own tenant | draft |
 | [000016](requirements/functional/access/assignment/000016_group-mapping.md) | A group mapping links an OIDC group to one role | draft |
 | [000017](requirements/functional/access/assignment/000017_manual-tenant-role.md) | The permission members.manage gives a tenant role by hand | draft |
 | [000018](requirements/functional/access/assignment/000018_sync-keeps-manual.md) | The OIDC sync does not remove a manual assignment | draft |
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
 | [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
 | [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
-| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | approved |
+| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | draft |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
 | [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
@@ -70,12 +78,13 @@ specs/
 | [000074](requirements/functional/api/mcp/000074_mcp-server.md) | The MCP server has no rights of its own | draft |
 | [000073](requirements/functional/api/rest/000073_rest-api.md) | Each function of the user interface has an API endpoint | draft |
 | [000075](requirements/functional/api/tokens/000075_scope-and-lifetime.md) | An agent token has a scope and a lifetime | draft |
-| [000076](requirements/functional/api/tokens/000076_human-only.md) | No agent token gets a human-only permission | draft |
+| [000076](requirements/functional/api/tokens/000076_human-only.md) | The configuration limits the permissions of agent tokens | draft |
 | [000023](requirements/functional/audience/double-opt-in/000023_confirm-link.md) | A subscription starts after the confirm link | draft |
 | [000024](requirements/functional/audience/double-opt-in/000024_consent-proof.md) | The platform stores the proof of each consent | draft |
 | [000025](requirements/functional/audience/import/000025_pretix-consent-only.md) | The pretix import takes only orders with newsletter consent | draft |
 | [000026](requirements/functional/audience/import/000026_pretix-event-tag.md) | A pretix import tags the subscriber with the event | draft |
 | [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import always sends a confirm mail | draft |
+| [000125](requirements/functional/audience/import/000125_csv-import.md) | A user imports subscribers from a CSV file | draft |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
 | [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
 | [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags | draft |
@@ -83,6 +92,11 @@ specs/
 | [000078](requirements/functional/audit/chain/000078_three-permissions.md) | Read, check and revert of the audit are separate permissions | draft |
 | [000079](requirements/functional/audit/chain/000079_no-send-revert.md) | A send cannot be reverted | draft |
 | [000091](requirements/functional/audit/chain/000091_no-subscriber-data.md) | An audit entry holds no data of a subscriber | approved |
+| [000104](requirements/functional/automations/activation/000104_no-release.md) | An automation starts without a release | draft |
+| [000103](requirements/functional/automations/steps/000103_step-kinds.md) | An automation has a fixed set of steps | draft |
+| [000102](requirements/functional/automations/triggers/000102_start-triggers.md) | An automation starts on a subscription, a tag or a pretix event date | draft |
+| [000126](requirements/functional/campaigns/editor/000126_block-editor.md) | A user writes a campaign in a block editor | draft |
+| [000127](requirements/functional/campaigns/editor/000127_no-attachments.md) | A campaign mail has no attachment | draft |
 | [000033](requirements/functional/campaigns/release/000033_four-eyes.md) | A second user releases a campaign | draft |
 | [000034](requirements/functional/campaigns/release/000034_release-snapshot.md) | A release applies to the rendered snapshot | draft |
 | [000035](requirements/functional/campaigns/release/000035_change-voids-release.md) | A change after the release removes the release | draft |
@@ -95,21 +109,32 @@ specs/
 | [000030](requirements/functional/campaigns/templates/000030_pretix-events.md) | A template inserts pretix events | draft |
 | [000031](requirements/functional/campaigns/templates/000031_plain-text-part.md) | Each mail has a plain text part | draft |
 | [000032](requirements/functional/campaigns/templates/000032_imprint-footer.md) | Each mail shows the imprint and an unsubscribe link | draft |
+| [000108](requirements/functional/feeds/archive/000108_public-archive.md) | A public list can have a public archive | draft |
+| [000109](requirements/functional/feeds/archive/000109_fallback-text.md) | The archive shows a fallback text for each subscriber field | draft |
+| [000106](requirements/functional/feeds/automatic/000106_automatic-newsletter.md) | The platform makes a newsletter from feeds at a fixed time | draft |
+| [000107](requirements/functional/feeds/automatic/000107_release-each-issue.md) | Each automatic newsletter needs a release | draft |
+| [000105](requirements/functional/feeds/sources/000105_feed-source.md) | A feed is a content source | draft |
 | [000063](requirements/functional/forms/abuse/000063_signup-limit.md) | The signup form limits requests | draft |
 | [000061](requirements/functional/forms/embed/000061_embed-code.md) | Each public list has an embed code | draft |
 | [000062](requirements/functional/forms/embed/000062_qr-code.md) | Each public list has a QR code | draft |
 | [000071](requirements/functional/i18n/languages/000071_configurable-languages.md) | A tenant sets the languages of its mails | draft |
 | [000072](requirements/functional/i18n/languages/000072_language-variant.md) | A subscriber gets the variant in its language | draft |
+| [000097](requirements/functional/inbox/replies/000097_answer-in-platform.md) | A user answers a ticket in the platform | draft |
+| [000098](requirements/functional/inbox/replies/000098_canned-responses.md) | A user inserts a canned response into an answer | draft |
 | [000053](requirements/functional/inbox/tagging/000053_context-tag.md) | A reply tags the subscriber with its campaign | draft |
 | [000054](requirements/functional/inbox/tagging/000054_tag-rules.md) | A tenant rule tags a subscriber from a reply | draft |
 | [000055](requirements/functional/inbox/tagging/000055_manual-tag.md) | A ticket sets a tag on its subscriber by hand | draft |
 | [000050](requirements/functional/inbox/tickets/000050_reply-ticket.md) | A reply to a campaign becomes a ticket | draft |
 | [000051](requirements/functional/inbox/tickets/000051_classify-first.md) | A bounce or an auto reply does not become a ticket | draft |
 | [000052](requirements/functional/inbox/tickets/000052_ticket-context.md) | A ticket links its subscriber and campaign | draft |
+| [000099](requirements/functional/inbox/tickets/000099_ticket-status.md) | A ticket is open or done | draft |
+| [000100](requirements/functional/inbox/tickets/000100_ticket-assignee.md) | A ticket has at most one assigned user | draft |
+| [000101](requirements/functional/inbox/tickets/000101_ticket-notes.md) | A ticket has internal notes | draft |
 | [000040](requirements/functional/mail/accounts/000040_account-per-tenant.md) | The tenant owner stores the mail accounts | draft |
 | [000041](requirements/functional/mail/accounts/000041_host-allowlist.md) | A mail host must be on the allowlist | draft |
 | [000042](requirements/functional/mail/accounts/000042_password-again.md) | A change of a mail account needs its password | draft |
 | [000043](requirements/functional/mail/accounts/000043_connection-test.md) | The platform tests a mail account before it saves it | draft |
+| [000124](requirements/functional/mail/accounts/000124_ses-bounces.md) | The platform gets the bounces of SES from a webhook | draft |
 | [000044](requirements/functional/mail/delivery/000044_one-click-unsubscribe.md) | Each mail has a one-click unsubscribe | draft |
 | [000045](requirements/functional/mail/delivery/000045_unsubscribe-one-tenant.md) | An unsubscribe does not change a different tenant | draft |
 | [000046](requirements/functional/mail/delivery/000046_global-suppression.md) | A hard bounce or a complaint blocks the address for all tenants | draft |
@@ -130,18 +155,32 @@ specs/
 | [000064](requirements/functional/privacy/subject-rights/000064_self-export.md) | A subscriber downloads its data | draft |
 | [000065](requirements/functional/privacy/subject-rights/000065_self-delete.md) | A subscriber deletes its data | draft |
 | [000066](requirements/functional/privacy/subject-rights/000066_delete-keeps-suppression.md) | A deletion keeps the global suppression | draft |
+| [000113](requirements/functional/submissions/form/000113_submission-form.md) | Each tenant has a public submission form | draft |
+| [000114](requirements/functional/submissions/form/000114_captcha.md) | The submission form uses a self-hosted captcha | draft |
+| [000115](requirements/functional/submissions/form/000115_fields.md) | A submission has a title, a text, a link, a contact address and images | draft |
+| [000116](requirements/functional/submissions/images/000116_image-count.md) | The tenant sets the number of images of a submission | draft |
+| [000117](requirements/functional/submissions/images/000117_image-size.md) | An image of a submission is at most 10 MB | draft |
+| [000118](requirements/functional/submissions/images/000118_image-formats.md) | A submission accepts JPEG, PNG, WebP and HEIC | draft |
+| [000120](requirements/functional/submissions/review/000120_review.md) | A user accepts or rejects a submission | draft |
+| [000121](requirements/functional/submissions/review/000121_accepted-content.md) | An accepted submission is a content block | draft |
+| [000122](requirements/functional/submissions/review/000122_notify-submitter.md) | The submitter gets a mail about the decision | draft |
 | [000008](requirements/functional/tenants/isolation/000008_subscriber-per-tenant.md) | A subscriber belongs to one tenant | draft |
 | [000009](requirements/functional/tenants/isolation/000009_no-cross-tenant-read.md) | A tenant permission reads only its own tenant | draft |
 | [000007](requirements/functional/tenants/lifecycle/000007_create-tenant.md) | Only the permission tenant.create creates a tenant | draft |
+| [000110](requirements/functional/tracking/events/000110_opens-and-clicks.md) | The platform counts the opens and the clicks of a campaign | draft |
+| [000111](requirements/functional/tracking/events/000111_anonymous-events.md) | A tracking event has no link to the subscriber | draft |
+| [000112](requirements/functional/tracking/statistics/000112_campaign-statistics.md) | A user reads the statistics of a campaign | draft |
 | [000086](requirements/non-functional/accessibility/ui/000086_wcag-aa.md) | The user interface meets WCAG 2.1 AA | draft |
 | [000084](requirements/non-functional/privacy/logs/000084_no-address-in-logs.md) | Logs and audit entries contain no mail address | draft |
 | [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
 | [000081](requirements/non-functional/security/credentials/000081_encrypted-credentials.md) | Mail passwords are encrypted in the database | draft |
 | [000083](requirements/non-functional/security/inbox/000083_text-only.md) | The inbox shows a reply as text | draft |
+| [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | draft |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
 | [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
 | [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
+| [000130](structures/domain/model/000130_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | draft |
 
 ## Upstream
 
