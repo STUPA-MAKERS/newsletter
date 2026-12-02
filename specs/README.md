@@ -144,7 +144,7 @@ specs/
 | [000090](requirements/functional/mail/delivery/000090_unsubscribe-campaign-lists.md) | An unsubscribe ends the lists of its campaign | approved |
 | [000131](requirements/functional/mail/kinds/000131_newsletter-rules.md) | Automation mails and welcome mails follow the rules of campaign mails | approved |
 | [000132](requirements/functional/mail/kinds/000132_system-suppression.md) | A global suppression blocks each system mail except an answer to a ticket | approved |
-| [000133](requirements/functional/mail/kinds/000133_system-priority.md) | A system mail goes before each newsletter mail | draft |
+| [000133](requirements/functional/mail/kinds/000133_system-priority.md) | A system mail goes before each newsletter mail | approved |
 | [000134](requirements/functional/mail/kinds/000134_system-imprint.md) | Each system mail shows the imprint of the tenant | draft |
 | [000135](requirements/functional/mail/kinds/000135_system-no-tracking.md) | A system mail has no tracking | draft |
 | [000136](requirements/functional/mail/kinds/000136_system-no-unsubscribe.md) | A system mail has no unsubscribe link | draft |

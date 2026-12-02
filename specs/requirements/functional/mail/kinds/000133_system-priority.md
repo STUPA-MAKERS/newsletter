@@ -2,7 +2,7 @@
 id: "000133"
 title: A system mail goes before each newsletter mail
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
