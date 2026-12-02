@@ -2,7 +2,7 @@
 id: "000132"
 title: A global suppression blocks each system mail except an answer to a ticket
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
