@@ -2,7 +2,7 @@
 id: "000116"
 title: The tenant sets the number of images of a submission
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
