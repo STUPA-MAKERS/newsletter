@@ -2,7 +2,7 @@
 id: "000123"
 title: A tenant can send through Amazon SES
 kind: decision
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
