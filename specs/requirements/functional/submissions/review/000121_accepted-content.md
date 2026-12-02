@@ -2,7 +2,7 @@
 id: "000121"
 title: An accepted submission is a content block
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
