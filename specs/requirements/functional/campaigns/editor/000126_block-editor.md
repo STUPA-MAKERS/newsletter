@@ -2,7 +2,7 @@
 id: "000126"
 title: A user writes a campaign in a block editor
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
