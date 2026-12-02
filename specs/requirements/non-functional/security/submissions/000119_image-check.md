@@ -2,7 +2,7 @@
 id: "000119"
 title: The platform checks each image of a submission
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
