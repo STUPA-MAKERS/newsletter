@@ -2,7 +2,7 @@
 id: "000107"
 title: Each automatic newsletter needs a release
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
