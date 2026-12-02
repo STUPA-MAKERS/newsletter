@@ -2,7 +2,7 @@
 id: "000127"
 title: A campaign mail has no attachment
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
