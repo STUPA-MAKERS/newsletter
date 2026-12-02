@@ -84,7 +84,7 @@ specs/
 | [000137](requirements/functional/audience/fields/000137_fixed-fields.md) | A subscriber has a mail address, a name and a language | approved |
 | [000138](requirements/functional/audience/fields/000138_tenant-fields.md) | A tenant defines its own subscriber fields | approved |
 | [000139](requirements/functional/audience/fields/000139_form-fields.md) | Each public list chooses the fields of its signup form | approved |
-| [000140](requirements/functional/audience/fields/000140_form-language.md) | The signup form sets the language of the subscriber | draft |
+| [000140](requirements/functional/audience/fields/000140_form-language.md) | The signup form sets the language of the subscriber | approved |
 | [000141](requirements/functional/audience/fields/000141_self-edit.md) | A subscriber changes its fields on the preference page | draft |
 | [000142](requirements/functional/audience/fields/000142_user-edit.md) | A user changes the fields of a subscriber | draft |
 | [000143](requirements/functional/audience/fields/000143_delete-unused.md) | A user deletes only a field that nothing uses | draft |

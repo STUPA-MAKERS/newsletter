@@ -2,7 +2,7 @@
 id: "000140"
 title: The signup form sets the language of the subscriber
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
