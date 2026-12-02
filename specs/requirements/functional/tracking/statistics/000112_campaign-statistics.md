@@ -2,7 +2,7 @@
 id: "000112"
 title: A user reads the statistics of a campaign
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
