@@ -1,0 +1,307 @@
+# Specs
+
+The binding rules of this project. The kind folders of `specs/` hold the rules of the project, `specs/.upstream/` the rules of different repositories and `specs/.templates/` the templates. The command `spezi install` writes this file. Do not change it by hand (spec github.com/frederikbeimgraben/spezi:000007).
+
+A new spec starts with `spezi new <kind> <area>/<topic> <name> "<title>" --scope <path>` (spec github.com/frederikbeimgraben/spezi:000008).
+
+## Tree
+
+```
+specs/
+  requirements/
+    functional/
+      access/      assignment, login, permissions, roles
+      api/         mcp, rest, tokens
+      audience/    double-opt-in, import, lists, segments
+      audit/       chain
+      campaigns/   release, send, templates
+      forms/       abuse, embed
+      i18n/        languages
+      inbox/       tagging, tickets
+      mail/        accounts, delivery
+      onboarding/  editor, subscriber, tenant
+      privacy/     consent, records, retention, subject-rights
+      tenants/     isolation, lifecycle
+    non-functional/
+      accessibility/  ui
+      privacy/        logs
+      security/       access, credentials, inbox, templates
+      usability/      ui
+  structures/
+    campaigns/  lifecycle
+    domain/     model
+  decisions/
+    access/        roles
+    architecture/  platform
+    deployment/    hosting
+    inbox/         tickets
+    mail/          accounts, delivery
+  .upstream/
+    github.com/frederikbeimgraben/spezi/
+```
+
+## Index
+
+| ID | Title | Status |
+| --- | --- | --- |
+| [000002](decisions/access/roles/000002_manual-roles.md) | Roles come from OIDC groups and from a manual assignment | draft |
+| [000001](decisions/architecture/platform/000001_standalone-app.md) | The newsletter platform is a standalone application | draft |
+| [000005](decisions/deployment/hosting/000005_nixos-module-and-image.md) | The platform ships as a NixOS module and as an OCI image | draft |
+| [000003](decisions/inbox/tickets/000003_own-inbox.md) | Replies go to an inbox of the platform | draft |
+| [000004](decisions/mail/accounts/000004_tenant-mail-account.md) | Each tenant sends and receives through its own mail account | draft |
+| [000006](decisions/mail/delivery/000006_suppression-scope.md) | An unsubscribe applies to one tenant, a hard bounce to all tenants | draft |
+| [000016](requirements/functional/access/assignment/000016_group-mapping.md) | A group mapping links an OIDC group to one role | draft |
+| [000017](requirements/functional/access/assignment/000017_manual-tenant-role.md) | The permission members.manage gives a tenant role by hand | draft |
+| [000018](requirements/functional/access/assignment/000018_sync-keeps-manual.md) | The OIDC sync does not remove a manual assignment | draft |
+| [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
+| [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
+| [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
+| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | approved |
+| [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
+| [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
+| [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
+| [000014](requirements/functional/access/roles/000014_configurable-roles.md) | A role is a set of permissions | draft |
+| [000015](requirements/functional/access/roles/000015_role-keys.md) | Role keys are fixed lower case | draft |
+| [000074](requirements/functional/api/mcp/000074_mcp-server.md) | The MCP server has no rights of its own | draft |
+| [000073](requirements/functional/api/rest/000073_rest-api.md) | Each function of the user interface has an API endpoint | draft |
+| [000075](requirements/functional/api/tokens/000075_scope-and-lifetime.md) | An agent token has a scope and a lifetime | draft |
+| [000076](requirements/functional/api/tokens/000076_human-only.md) | No agent token gets a human-only permission | draft |
+| [000023](requirements/functional/audience/double-opt-in/000023_confirm-link.md) | A subscription starts after the confirm link | draft |
+| [000024](requirements/functional/audience/double-opt-in/000024_consent-proof.md) | The platform stores the proof of each consent | draft |
+| [000025](requirements/functional/audience/import/000025_pretix-consent-only.md) | The pretix import takes only orders with newsletter consent | draft |
+| [000026](requirements/functional/audience/import/000026_pretix-event-tag.md) | A pretix import tags the subscriber with the event | draft |
+| [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import always sends a confirm mail | draft |
+| [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
+| [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
+| [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags | draft |
+| [000077](requirements/functional/audit/chain/000077_hash-chain.md) | Each write makes a chained audit entry | draft |
+| [000078](requirements/functional/audit/chain/000078_three-permissions.md) | Read, check and revert of the audit are separate permissions | draft |
+| [000079](requirements/functional/audit/chain/000079_no-send-revert.md) | A send cannot be reverted | draft |
+| [000091](requirements/functional/audit/chain/000091_no-subscriber-data.md) | An audit entry holds no data of a subscriber | approved |
+| [000033](requirements/functional/campaigns/release/000033_four-eyes.md) | A second user releases a campaign | draft |
+| [000034](requirements/functional/campaigns/release/000034_release-snapshot.md) | A release applies to the rendered snapshot | draft |
+| [000035](requirements/functional/campaigns/release/000035_change-voids-release.md) | A change after the release removes the release | draft |
+| [000036](requirements/functional/campaigns/send/000036_test-send.md) | An editor sends a test mail to the own address | draft |
+| [000037](requirements/functional/campaigns/send/000037_schedule.md) | A released campaign has a send time | draft |
+| [000038](requirements/functional/campaigns/send/000038_pause.md) | A send can pause and continue | draft |
+| [000039](requirements/functional/campaigns/send/000039_once-per-recipient.md) | A subscriber gets each campaign one time | draft |
+| [000028](requirements/functional/campaigns/templates/000028_html-template.md) | A campaign uses an HTML template of its tenant | draft |
+| [000029](requirements/functional/campaigns/templates/000029_subscriber-fields.md) | A template inserts subscriber fields | draft |
+| [000030](requirements/functional/campaigns/templates/000030_pretix-events.md) | A template inserts pretix events | draft |
+| [000031](requirements/functional/campaigns/templates/000031_plain-text-part.md) | Each mail has a plain text part | draft |
+| [000032](requirements/functional/campaigns/templates/000032_imprint-footer.md) | Each mail shows the imprint and an unsubscribe link | draft |
+| [000063](requirements/functional/forms/abuse/000063_signup-limit.md) | The signup form limits requests | draft |
+| [000061](requirements/functional/forms/embed/000061_embed-code.md) | Each public list has an embed code | draft |
+| [000062](requirements/functional/forms/embed/000062_qr-code.md) | Each public list has a QR code | draft |
+| [000071](requirements/functional/i18n/languages/000071_configurable-languages.md) | A tenant sets the languages of its mails | draft |
+| [000072](requirements/functional/i18n/languages/000072_language-variant.md) | A subscriber gets the variant in its language | draft |
+| [000053](requirements/functional/inbox/tagging/000053_context-tag.md) | A reply tags the subscriber with its campaign | draft |
+| [000054](requirements/functional/inbox/tagging/000054_tag-rules.md) | A tenant rule tags a subscriber from a reply | draft |
+| [000055](requirements/functional/inbox/tagging/000055_manual-tag.md) | A ticket sets a tag on its subscriber by hand | draft |
+| [000050](requirements/functional/inbox/tickets/000050_reply-ticket.md) | A reply to a campaign becomes a ticket | draft |
+| [000051](requirements/functional/inbox/tickets/000051_classify-first.md) | A bounce or an auto reply does not become a ticket | draft |
+| [000052](requirements/functional/inbox/tickets/000052_ticket-context.md) | A ticket links its subscriber and campaign | draft |
+| [000040](requirements/functional/mail/accounts/000040_account-per-tenant.md) | The tenant owner stores the mail accounts | draft |
+| [000041](requirements/functional/mail/accounts/000041_host-allowlist.md) | A mail host must be on the allowlist | draft |
+| [000042](requirements/functional/mail/accounts/000042_password-again.md) | A change of a mail account needs its password | draft |
+| [000043](requirements/functional/mail/accounts/000043_connection-test.md) | The platform tests a mail account before it saves it | draft |
+| [000044](requirements/functional/mail/delivery/000044_one-click-unsubscribe.md) | Each mail has a one-click unsubscribe | draft |
+| [000045](requirements/functional/mail/delivery/000045_unsubscribe-one-tenant.md) | An unsubscribe does not change a different tenant | draft |
+| [000046](requirements/functional/mail/delivery/000046_global-suppression.md) | A hard bounce or a complaint blocks the address for all tenants | draft |
+| [000047](requirements/functional/mail/delivery/000047_suppression-source-hidden.md) | A tenant does not see the source of a global suppression | draft |
+| [000048](requirements/functional/mail/delivery/000048_rate-limit.md) | The tenant owner sets the send rate | draft |
+| [000049](requirements/functional/mail/delivery/000049_bounce-detection.md) | The platform finds bounces in the IMAP mailbox | draft |
+| [000090](requirements/functional/mail/delivery/000090_unsubscribe-campaign-lists.md) | An unsubscribe ends the lists of its campaign | approved |
+| [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
+| [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
+| [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
+| [000088](requirements/functional/onboarding/subscriber/000088_preference-link.md) | A subscriber opens its preference page through a personal link | draft |
+| [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |
+| [000057](requirements/functional/onboarding/tenant/000057_dns-check.md) | The setup shows SPF, DKIM and DMARC of the sender domain | draft |
+| [000070](requirements/functional/privacy/consent/000070_consent-versions.md) | A consent text has versions | draft |
+| [000069](requirements/functional/privacy/records/000069_processing-record.md) | The platform exports the record of processing activities | draft |
+| [000067](requirements/functional/privacy/retention/000067_retention-periods.md) | The tenant owner sets the retention periods | draft |
+| [000068](requirements/functional/privacy/retention/000068_delete-after-period.md) | The platform deletes data after its retention period | draft |
+| [000064](requirements/functional/privacy/subject-rights/000064_self-export.md) | A subscriber downloads its data | draft |
+| [000065](requirements/functional/privacy/subject-rights/000065_self-delete.md) | A subscriber deletes its data | draft |
+| [000066](requirements/functional/privacy/subject-rights/000066_delete-keeps-suppression.md) | A deletion keeps the global suppression | draft |
+| [000008](requirements/functional/tenants/isolation/000008_subscriber-per-tenant.md) | A subscriber belongs to one tenant | draft |
+| [000009](requirements/functional/tenants/isolation/000009_no-cross-tenant-read.md) | A tenant permission reads only its own tenant | draft |
+| [000007](requirements/functional/tenants/lifecycle/000007_create-tenant.md) | Only the permission tenant.create creates a tenant | draft |
+| [000086](requirements/non-functional/accessibility/ui/000086_wcag-aa.md) | The user interface meets WCAG 2.1 AA | draft |
+| [000084](requirements/non-functional/privacy/logs/000084_no-address-in-logs.md) | Logs and audit entries contain no mail address | draft |
+| [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
+| [000081](requirements/non-functional/security/credentials/000081_encrypted-credentials.md) | Mail passwords are encrypted in the database | draft |
+| [000083](requirements/non-functional/security/inbox/000083_text-only.md) | The inbox shows a reply as text | draft |
+| [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
+| [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
+| [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
+| [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
+
+## Upstream
+
+The rules of different repositories that apply to this project (spec github.com/frederikbeimgraben/spezi:000049).
+
+| ID | Title | Status |
+| --- | --- | --- |
+| [github.com/frederikbeimgraben/spezi:000045](.upstream/github.com/frederikbeimgraben/spezi/agents/work/approval/000045_one-spec-per-question.md) | An agent asks for the approval of one spec in one question | approved |
+| [github.com/frederikbeimgraben/spezi:000046](.upstream/github.com/frederikbeimgraben/spezi/agents/work/approval/000046_show-the-whole-spec.md) | An agent shows the whole spec for its approval | approved |
+| [github.com/frederikbeimgraben/spezi:000043](.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000043_ask-each-detail.md) | An agent asks the user about each open detail | approved |
+| [github.com/frederikbeimgraben/spezi:000044](.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000044_follow-the-spec.md) | To follow a spec is not an assumption | approved |
+| [github.com/frederikbeimgraben/spezi:000345](.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000345_one-detail-per-question.md) | An agent asks about one detail in one question | approved |
+| [github.com/frederikbeimgraben/spezi:000018](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000018_only-the-rule.md) | A spec contains only the rule | approved |
+| [github.com/frederikbeimgraben/spezi:000019](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000019_one-thing.md) | One rule controls one thing | approved |
+| [github.com/frederikbeimgraben/spezi:000020](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000020_examinable.md) | A rule can be examined | approved |
+| [github.com/frederikbeimgraben/spezi:000021](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000021_must-and-must-not.md) | The rule text uses must and must not | approved |
+| [github.com/frederikbeimgraben/spezi:000022](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000022_reason.md) | A rule gives its reason | approved |
+| [github.com/frederikbeimgraben/spezi:000023](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000023_test.md) | A rule names its test | approved |
+| [github.com/frederikbeimgraben/spezi:000024](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000024_current-rule.md) | A spec states the current rule | approved |
+| [github.com/frederikbeimgraben/spezi:000025](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000025_ste.md) | A spec is written in ASD-STE100 | approved |
+| [github.com/frederikbeimgraben/spezi:000026](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000026_product-terms.md) | Product terms stay as the product shows them | approved |
+| [github.com/frederikbeimgraben/spezi:000097](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000097_present-tense-facts.md) | A fact in a rule is in the present tense | approved |
+| [github.com/frederikbeimgraben/spezi:000098](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000098_short-keeps-reason.md) | A shorter version of a rule keeps the cause | approved |
+| [github.com/frederikbeimgraben/spezi:000099](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000099_unit-tests-key.md) | The unit tests of a rule are in tests | approved |
+| [github.com/frederikbeimgraben/spezi:000100](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000100_dates.md) | A spec shows a date only when the rule depends on it | approved |
+| [github.com/frederikbeimgraben/spezi:000101](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000101_no-tickets.md) | A spec does not refer to tickets, pull requests or threads | approved |
+| [github.com/frederikbeimgraben/spezi:000102](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000102_english.md) | A spec is in English | approved |
+| [github.com/frederikbeimgraben/spezi:000103](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000103_instruction-length.md) | An instruction has at most 20 words | approved |
+| [github.com/frederikbeimgraben/spezi:000104](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000104_description-length.md) | A description has at most 25 words | approved |
+| [github.com/frederikbeimgraben/spezi:000105](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000105_active-voice.md) | A spec uses the active voice | approved |
+| [github.com/frederikbeimgraben/spezi:000106](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000106_one-instruction.md) | One sentence holds one instruction | approved |
+| [github.com/frederikbeimgraben/spezi:000107](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000107_one-word.md) | A spec uses one word for one thing | approved |
+| [github.com/frederikbeimgraben/spezi:000108](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000108_no-ing.md) | A spec uses no -ing form as a noun or an adjective | approved |
+| [github.com/frederikbeimgraben/spezi:000346](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000346_measurable-words.md) | A rule gives a value for a quality word | approved |
+| [github.com/frederikbeimgraben/spezi:000042](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/decisions/000042_whole-decision.md) | A decision spec has fixed sections | approved |
+| [github.com/frederikbeimgraben/spezi:000109](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/decisions/000109_one-decision.md) | A decision spec records one decision | approved |
+| [github.com/frederikbeimgraben/spezi:000008](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000008_copy-the-template.md) | A new spec starts as a copy of the template | approved |
+| [github.com/frederikbeimgraben/spezi:000009](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000009_front-matter.md) | A spec starts with a YAML front matter | approved |
+| [github.com/frederikbeimgraben/spezi:000010](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000010_status.md) | The status shows the approval | approved |
+| [github.com/frederikbeimgraben/spezi:000011](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000011_one-rule-per-file.md) | One file holds one rule | approved |
+| [github.com/frederikbeimgraben/spezi:000012](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000012_rule-id.md) | The rule ID has kind, path and number | approved |
+| [github.com/frederikbeimgraben/spezi:000013](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000013_unique-number.md) | The number is the identity of a rule | approved |
+| [github.com/frederikbeimgraben/spezi:000014](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000014_moved-rule.md) | A moved rule keeps its number | approved |
+| [github.com/frederikbeimgraben/spezi:000015](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000015_labels.md) | Labels in a rule are fixed | approved |
+| [github.com/frederikbeimgraben/spezi:000016](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000016_file-name.md) | The file name is number and name | approved |
+| [github.com/frederikbeimgraben/spezi:000017](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000017_spec-reference.md) | Code refers to a rule with (spec <number>) | approved |
+| [github.com/frederikbeimgraben/spezi:000110](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000110_copy-with-new.md) | spezi new makes the copy of the template | approved |
+| [github.com/frederikbeimgraben/spezi:000111](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000111_front-matter-block.md) | A spec starts with a front matter block | approved |
+| [github.com/frederikbeimgraben/spezi:000112](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000112_valid-yaml.md) | The front matter is valid YAML | approved |
+| [github.com/frederikbeimgraben/spezi:000113](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000113_no-other-keys.md) | The front matter has no other keys | approved |
+| [github.com/frederikbeimgraben/spezi:000114](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000114_paths-exist.md) | Each path of the front matter exists | approved |
+| [github.com/frederikbeimgraben/spezi:000115](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000115_no-body-metadata.md) | The body holds no metadata | approved |
+| [github.com/frederikbeimgraben/spezi:000116](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000116_approval-in-words.md) | An agent sets approved only after the approval in words | approved |
+| [github.com/frederikbeimgraben/spezi:000117](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000117_replaced-is-named.md) | A replaced rule is in replaces of a rule in force | approved |
+| [github.com/frederikbeimgraben/spezi:000118](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000118_replaced-by-list.md) | replaced_by lists each rule that replaces the rule | approved |
+| [github.com/frederikbeimgraben/spezi:000119](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000119_body-order.md) | The body has the title, the rule text and the labels | approved |
+| [github.com/frederikbeimgraben/spezi:000120](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000120_no-other-headings.md) | A spec uses no other headings | approved |
+| [github.com/frederikbeimgraben/spezi:000121](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000121_id-from-path.md) | The file does not hold the rule ID | approved |
+| [github.com/frederikbeimgraben/spezi:000122](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000122_next-number.md) | A new rule gets the highest number plus one | approved |
+| [github.com/frederikbeimgraben/spezi:000123](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000123_renumber-on-conflict.md) | The later pull request gives its specs new numbers | approved |
+| [github.com/frederikbeimgraben/spezi:000124](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000124_never-reuse.md) | A number is never used again | approved |
+| [github.com/frederikbeimgraben/spezi:000126](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000126_label-paragraph.md) | A label starts its own paragraph | approved |
+| [github.com/frederikbeimgraben/spezi:000127](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000127_labels-last.md) | The labels come after the rule text and the sections | approved |
+| [github.com/frederikbeimgraben/spezi:000128](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000128_reference-list.md) | One reference can hold a list of rules | approved |
+| [github.com/frederikbeimgraben/spezi:000129](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000129_no-range.md) | A reference holds no range of numbers | approved |
+| [github.com/frederikbeimgraben/spezi:000130](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000130_no-bare-number.md) | A Markdown file has no rule number outside a reference | approved |
+| [github.com/frederikbeimgraben/spezi:000199](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000199_new-key-same-pr.md) | A new key of the front matter changes the model in the same pull request | approved |
+| [github.com/frederikbeimgraben/spezi:000200](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000200_no-way-back.md) | A replaced or removed spec stays out of force | approved |
+| [github.com/frederikbeimgraben/spezi:000201](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000201_comeback-new-spec.md) | A rule that comes back gets a new spec | approved |
+| [github.com/frederikbeimgraben/spezi:000405](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000405_no-break-in-sentence.md) | A sentence in Markdown has no line break | approved |
+| [github.com/frederikbeimgraben/spezi:000004](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000004_tree.md) | The tree sorts by kind, then by area and topic | approved |
+| [github.com/frederikbeimgraben/spezi:000005](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000005_folder-names.md) | Folder names are lower case kebab case | approved |
+| [github.com/frederikbeimgraben/spezi:000006](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000006_one-place.md) | A rule is written in one place | approved |
+| [github.com/frederikbeimgraben/spezi:000007](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000007_index.md) | The index lists every rule | approved |
+| [github.com/frederikbeimgraben/spezi:000051](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000051_project-rules-only.md) | specs/ holds the rules of the project and the files of the kit | approved |
+| [github.com/frederikbeimgraben/spezi:000131](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000131_kind-order.md) | A rule goes to the first kind that applies | approved |
+| [github.com/frederikbeimgraben/spezi:000132](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000132_area-topic.md) | Below the kind folder are the area and the topic | approved |
+| [github.com/frederikbeimgraben/spezi:000133](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000133_topic-folder.md) | A rule is in the topic folder that it controls | approved |
+| [github.com/frederikbeimgraben/spezi:000134](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000134_owning-area.md) | A rule for two areas is in the area that owns the code | approved |
+| [github.com/frederikbeimgraben/spezi:000135](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000135_index-copies.md) | The index lists the rules of the copies | approved |
+| [github.com/frederikbeimgraben/spezi:000136](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000136_index-not-by-hand.md) | Nobody changes the index by hand | approved |
+| [github.com/frederikbeimgraben/spezi:000137](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000137_index-in-pr.md) | A pull request with a new rule updates the index | approved |
+| [github.com/frederikbeimgraben/spezi:000027](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000027_whole-format.md) | A protocol spec has fixed sections | approved |
+| [github.com/frederikbeimgraben/spezi:000028](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000028_schema-file.md) | A JSON format has a JSON Schema file beside its spec | approved |
+| [github.com/frederikbeimgraben/spezi:000029](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000029_checked-example.md) | A protocol has a complete example | approved |
+| [github.com/frederikbeimgraben/spezi:000030](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000030_breaking-change.md) | A change that breaks a format is a new protocol spec | approved |
+| [github.com/frederikbeimgraben/spezi:000031](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000031_code-against-schema.md) | A test checks the output of the code against the schema | approved |
+| [github.com/frederikbeimgraben/spezi:000032](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000032_protocols-key.md) | A rule names the formats that it uses | approved |
+| [github.com/frederikbeimgraben/spezi:000138](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000138_one-format.md) | A protocol spec describes one format | approved |
+| [github.com/frederikbeimgraben/spezi:000139](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000139_format-in-one-spec.md) | One format is in one protocol spec | approved |
+| [github.com/frederikbeimgraben/spezi:000140](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000140_schema-dialect.md) | A schema uses JSON Schema 2020-12 | approved |
+| [github.com/frederikbeimgraben/spezi:000141](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000141_schema-by-hand.md) | A person writes the schema file | approved |
+| [github.com/frederikbeimgraben/spezi:000142](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000142_no-schema-for-other.md) | A format that is not JSON has no schema file | approved |
+| [github.com/frederikbeimgraben/spezi:000143](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000143_schema-table.md) | A format that is not JSON has a table in Schema | approved |
+| [github.com/frederikbeimgraben/spezi:000144](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000144_json-is-schema.md) | Each JSON file below protocols is a schema file | approved |
+| [github.com/frederikbeimgraben/spezi:000145](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000145_example-matches-schema.md) | A JSON example matches its schema | approved |
+| [github.com/frederikbeimgraben/spezi:000146](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000146_version-number.md) | The version of a format is a whole number from 1 | approved |
+| [github.com/frederikbeimgraben/spezi:000147](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000147_compatible-in-place.md) | A compatible change keeps the spec and its version | approved |
+| [github.com/frederikbeimgraben/spezi:000148](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000148_old-format-replaced.md) | The old format is replaced when the product drops it | approved |
+| [github.com/frederikbeimgraben/spezi:000149](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000149_compatible-changes.md) | Only two changes of a format are compatible | approved |
+| [github.com/frederikbeimgraben/spezi:000150](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000150_test-makes-format.md) | The test makes the format with the code | approved |
+| [github.com/frederikbeimgraben/spezi:000151](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000151_test-reads-fixture.md) | The test of a read format validates its fixture | approved |
+| [github.com/frederikbeimgraben/spezi:000152](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000152_no-empty-protocols.md) | A spec without a format has no key protocols | approved |
+| [github.com/frederikbeimgraben/spezi:000153](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/protocols/000153_protocols-in-force.md) | Each entry of protocols is in force | approved |
+| [github.com/frederikbeimgraben/spezi:000047](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000047_foreign-reference.md) | A reference to a rule of a different repository names the repository | approved |
+| [github.com/frederikbeimgraben/spezi:000048](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000048_upstream-copy.md) | The rules of a different repository are an unchanged copy | approved |
+| [github.com/frederikbeimgraben/spezi:000049](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000049_upstream-applies.md) | Each rule of a different repository applies unless a project rule replaces it | approved |
+| [github.com/frederikbeimgraben/spezi:000050](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000050_no-contradiction.md) | A rule of the project does not contradict a rule of a different repository | approved |
+| [github.com/frederikbeimgraben/spezi:000082](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000082_lock-file.md) | spezi.lock holds the commit and the hash of each copy | approved |
+| [github.com/frederikbeimgraben/spezi:000092](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000092_transitive-copy.md) | A copy brings the upstreams of its repository | approved |
+| [github.com/frederikbeimgraben/spezi:000154](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000154_same-repo-number.md) | A reference to a rule of the same repository is the number | approved |
+| [github.com/frederikbeimgraben/spezi:000155](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000155_short-form.md) | Code, front matter and spec text use the short form | approved |
+| [github.com/frederikbeimgraben/spezi:000156](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000156_reference-in-force.md) | A reference names a rule in force | approved |
+| [github.com/frederikbeimgraben/spezi:000157](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000157_include-limits.md) | include limits the copy to its folders | approved |
+| [github.com/frederikbeimgraben/spezi:000158](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000158_include-folder-form.md) | A folder of include is a path of kebab-case folders | approved |
+| [github.com/frederikbeimgraben/spezi:000159](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000159_own-left-out.md) | A copy leaves out the own folders of its repository | approved |
+| [github.com/frederikbeimgraben/spezi:000160](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000160_include-wins.md) | include wins over own | approved |
+| [github.com/frederikbeimgraben/spezi:000161](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000161_no-hidden-folders.md) | A copy leaves out the hidden folders | approved |
+| [github.com/frederikbeimgraben/spezi:000162](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000162_migrated-copy.md) | A copy of an older kit holds the migrated rules | approved |
+| [github.com/frederikbeimgraben/spezi:000163](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000163_copy-not-by-hand.md) | Nobody changes a file of a copy by hand | approved |
+| [github.com/frederikbeimgraben/spezi:000164](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000164_copy-commands.md) | Only these commands change a copy | approved |
+| [github.com/frederikbeimgraben/spezi:000165](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000165_gitattributes-line.md) | gitattributes keeps the line ends of the copies | approved |
+| [github.com/frederikbeimgraben/spezi:000166](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000166_install-adds-line.md) | spezi install adds the line to gitattributes | approved |
+| [github.com/frederikbeimgraben/spezi:000167](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000167_keep-line.md) | No command removes the line of gitattributes | approved |
+| [github.com/frederikbeimgraben/spezi:000168](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000168_replace-upstream-rule.md) | A project rule replaces a rule of a copy that must not apply | approved |
+| [github.com/frederikbeimgraben/spezi:000169](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000169_drop-with-decision.md) | A decision spec drops a rule of a copy | approved |
+| [github.com/frederikbeimgraben/spezi:000170](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000170_no-reference-to-replaced.md) | A reference does not point to a replaced rule | approved |
+| [github.com/frederikbeimgraben/spezi:000171](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000171_report-contradiction.md) | An agent reports a contradiction to the owner | approved |
+| [github.com/frederikbeimgraben/spezi:000172](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000172_ref-form.md) | ref names a tag, a branch or a commit | approved |
+| [github.com/frederikbeimgraben/spezi:000173](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000173_lock-writers.md) | Only six commands write spezi.lock | approved |
+| [github.com/frederikbeimgraben/spezi:000174](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000174_lock-not-by-hand.md) | Nobody changes spezi.lock by hand | approved |
+| [github.com/frederikbeimgraben/spezi:000175](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000175_lock-check.md) | spezi check finds a lock that does not agree | approved |
+| [github.com/frederikbeimgraben/spezi:000176](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000176_transitive-cases.md) | Each repository of transitive gets a copy or a skip | approved |
+| [github.com/frederikbeimgraben/spezi:000177](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000177_direct-copy-lock.md) | The copy of a direct upstream holds its spezi.lock | approved |
+| [github.com/frederikbeimgraben/spezi:000178](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000178_transitive-no-lock.md) | The copy of a transitive upstream holds no spezi.lock | approved |
+| [github.com/frederikbeimgraben/spezi:000179](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000179_include-union.md) | One commit of a transitive upstream gives the union of include | approved |
+| [github.com/frederikbeimgraben/spezi:000180](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000180_commit-conflict.md) | Two commits of a transitive upstream are an error | approved |
+| [github.com/frederikbeimgraben/spezi:000181](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000181_direct-table-wins.md) | A direct table removes the conflict of two commits | approved |
+| [github.com/frederikbeimgraben/spezi:000182](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000182_transitive-same-rules.md) | A copy of a transitive upstream follows the copy rules | approved |
+| [github.com/frederikbeimgraben/spezi:000183](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/references/000183_transitive-commands.md) | Only init, add and update change transitive | approved |
+| [github.com/frederikbeimgraben/spezi:000033](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000033_whole-structure.md) | A structure spec has fixed sections | approved |
+| [github.com/frederikbeimgraben/spezi:000034](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000034_mermaid-diagram.md) | The diagram is one Mermaid block of a fixed type | approved |
+| [github.com/frederikbeimgraben/spezi:000035](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000035_elements-table.md) | Each element of the diagram has a row in the element table | approved |
+| [github.com/frederikbeimgraben/spezi:000036](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000036_element-path.md) | An element names the code that holds it | approved |
+| [github.com/frederikbeimgraben/spezi:000037](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000037_diagram-size.md) | A diagram has at most 25 elements | approved |
+| [github.com/frederikbeimgraben/spezi:000038](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000038_diagram-follows-code.md) | A change of the structure changes the diagram | approved |
+| [github.com/frederikbeimgraben/spezi:000039](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000039_structures-key.md) | A rule names the structures that it uses | approved |
+| [github.com/frederikbeimgraben/spezi:000184](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000184_one-structure.md) | A structure spec shows one structure | approved |
+| [github.com/frederikbeimgraben/spezi:000185](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000185_structure-in-one-spec.md) | One structure is in one structure spec | approved |
+| [github.com/frederikbeimgraben/spezi:000186](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000186_binding-property.md) | A structure spec names the property that binds the code | approved |
+| [github.com/frederikbeimgraben/spezi:000187](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000187_diagram-type.md) | The first line of the diagram names its type | approved |
+| [github.com/frederikbeimgraben/spezi:000188](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000188_no-styles.md) | The diagram holds no styles | approved |
+| [github.com/frederikbeimgraben/spezi:000189](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000189_row-name.md) | A row names one element with its name in the diagram | approved |
+| [github.com/frederikbeimgraben/spezi:000190](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000190_row-for-each-element.md) | Each element of the diagram has a row | approved |
+| [github.com/frederikbeimgraben/spezi:000191](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000191_meaning-sentence.md) | Meaning tells in one sentence what the element is | approved |
+| [github.com/frederikbeimgraben/spezi:000192](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000192_path-exists.md) | The path of an element exists | approved |
+| [github.com/frederikbeimgraben/spezi:000193](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000193_path-dash.md) | An element without code has the path - | approved |
+| [github.com/frederikbeimgraben/spezi:000194](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000194_paths-in-implementation.md) | A structure spec lists its element paths in implementation | approved |
+| [github.com/frederikbeimgraben/spezi:000195](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000195_diagram-shows-code.md) | A diagram shows the code as it is | approved |
+| [github.com/frederikbeimgraben/spezi:000196](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000196_planned-structure.md) | A planned structure is a draft without implementation | approved |
+| [github.com/frederikbeimgraben/spezi:000197](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000197_no-empty-structures.md) | A spec without a structure has no key structures | approved |
+| [github.com/frederikbeimgraben/spezi:000198](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000198_structures-in-force.md) | Each entry of structures is in force | approved |
+| [github.com/frederikbeimgraben/spezi:000041](.upstream/github.com/frederikbeimgraben/spezi/structures/specs/lifecycle/000041_status-life-cycle.md) | The status of a spec moves from draft to approved, replaced or removed | approved |
+| [github.com/frederikbeimgraben/spezi:000040](.upstream/github.com/frederikbeimgraben/spezi/structures/specs/model/000040_spec-model.md) | A spec has a front matter, a body and links to other specs | approved |
+| [github.com/frederikbeimgraben/spezi:000001](.upstream/github.com/frederikbeimgraben/spezi/workflow/specs/process/000001_precedence.md) | A spec wins over other guidance | approved |
+| [github.com/frederikbeimgraben/spezi:000002](.upstream/github.com/frederikbeimgraben/spezi/workflow/specs/process/000002_spec-first.md) | A change request starts as a spec | approved |
+| [github.com/frederikbeimgraben/spezi:000003](.upstream/github.com/frederikbeimgraben/spezi/workflow/specs/process/000003_change-process.md) | A change goes through a pull request | approved |
+| [github.com/frederikbeimgraben/spezi:000202](.upstream/github.com/frederikbeimgraben/spezi/workflow/specs/process/000202_tell-the-owner.md) | An agent tells the owner when code and a spec do not agree | approved |
