@@ -2,7 +2,7 @@
 id: "000103"
 title: An automation has a fixed set of steps
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
