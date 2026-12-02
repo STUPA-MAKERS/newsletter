@@ -2,7 +2,7 @@
 id: "000101"
 title: A ticket has internal notes
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
