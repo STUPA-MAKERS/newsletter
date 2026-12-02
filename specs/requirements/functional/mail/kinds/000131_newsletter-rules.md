@@ -2,7 +2,7 @@
 id: "000131"
 title: Automation mails and welcome mails follow the rules of campaign mails
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null

@@ -142,7 +142,7 @@ specs/
 | [000048](requirements/functional/mail/delivery/000048_rate-limit.md) | The tenant owner sets the send rate | draft |
 | [000049](requirements/functional/mail/delivery/000049_bounce-detection.md) | The platform finds bounces in the IMAP mailbox | draft |
 | [000090](requirements/functional/mail/delivery/000090_unsubscribe-campaign-lists.md) | An unsubscribe ends the lists of its campaign | approved |
-| [000131](requirements/functional/mail/kinds/000131_newsletter-rules.md) | Automation mails and welcome mails follow the rules of campaign mails | draft |
+| [000131](requirements/functional/mail/kinds/000131_newsletter-rules.md) | Automation mails and welcome mails follow the rules of campaign mails | approved |
 | [000132](requirements/functional/mail/kinds/000132_system-suppression.md) | A global suppression blocks each system mail except an answer to a ticket | draft |
 | [000133](requirements/functional/mail/kinds/000133_system-priority.md) | A system mail goes before each newsletter mail | draft |
 | [000134](requirements/functional/mail/kinds/000134_system-imprint.md) | Each system mail shows the imprint of the tenant | draft |
