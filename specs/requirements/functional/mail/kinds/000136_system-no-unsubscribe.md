@@ -2,7 +2,7 @@
 id: "000136"
 title: A system mail has no unsubscribe link
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
