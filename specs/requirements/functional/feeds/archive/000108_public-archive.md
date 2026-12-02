@@ -2,7 +2,7 @@
 id: "000108"
 title: A public list can have a public archive
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
