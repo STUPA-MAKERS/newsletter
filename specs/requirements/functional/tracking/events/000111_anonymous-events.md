@@ -2,7 +2,7 @@
 id: "000111"
 title: A tracking event has no link to the subscriber
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
