@@ -2,7 +2,7 @@
 id: "000124"
 title: The platform gets the bounces of SES from a webhook
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
