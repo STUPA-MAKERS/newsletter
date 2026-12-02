@@ -2,7 +2,7 @@
 id: "000094"
 title: The backend uses Python and FastAPI
 kind: decision
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null

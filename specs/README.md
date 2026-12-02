@@ -47,7 +47,7 @@ specs/
 | [000002](decisions/access/roles/000002_manual-roles.md) | Roles come from OIDC groups and from a manual assignment | draft |
 | [000096](decisions/architecture/layout/000096_monorepo.md) | Specs, backend, frontend and deploy share one repository | draft |
 | [000001](decisions/architecture/platform/000001_standalone-app.md) | The newsletter platform is a standalone application | draft |
-| [000094](decisions/architecture/stack/000094_python-fastapi.md) | The backend uses Python and FastAPI | draft |
+| [000094](decisions/architecture/stack/000094_python-fastapi.md) | The backend uses Python and FastAPI | approved |
 | [000095](decisions/architecture/stack/000095_postgresql.md) | The platform stores its data in PostgreSQL | draft |
 | [000005](decisions/deployment/hosting/000005_nixos-module-and-image.md) | The platform ships as a NixOS module and as an OCI image | draft |
 | [000003](decisions/inbox/tickets/000003_own-inbox.md) | Replies go to an inbox of the platform | draft |
