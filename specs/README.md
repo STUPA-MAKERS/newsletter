@@ -146,7 +146,7 @@ specs/
 | [000132](requirements/functional/mail/kinds/000132_system-suppression.md) | A global suppression blocks each system mail except an answer to a ticket | approved |
 | [000133](requirements/functional/mail/kinds/000133_system-priority.md) | A system mail goes before each newsletter mail | approved |
 | [000134](requirements/functional/mail/kinds/000134_system-imprint.md) | Each system mail shows the imprint of the tenant | approved |
-| [000135](requirements/functional/mail/kinds/000135_system-no-tracking.md) | A system mail has no tracking | draft |
+| [000135](requirements/functional/mail/kinds/000135_system-no-tracking.md) | A system mail has no tracking | approved |
 | [000136](requirements/functional/mail/kinds/000136_system-no-unsubscribe.md) | A system mail has no unsubscribe link | draft |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |

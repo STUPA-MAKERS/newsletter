@@ -2,7 +2,7 @@
 id: "000135"
 title: A system mail has no tracking
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
