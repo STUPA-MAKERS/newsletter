@@ -12,7 +12,7 @@ scope:
 
 # Each tenant sends and receives through its own mail account
 
-Each tenant must send through its own SMTP account and receive through its own IMAP account.
+Each tenant must send through its own SMTP account or its own Amazon SES account (spec 000123). Each tenant must receive through its own IMAP account.
 
 ## Context
 
