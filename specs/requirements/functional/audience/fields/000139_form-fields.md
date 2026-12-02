@@ -2,7 +2,7 @@
 id: "000139"
 title: Each public list chooses the fields of its signup form
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
