@@ -10,7 +10,7 @@ A new spec starts with `spezi new <kind> <area>/<topic> <name> "<title>" --scope
 specs/
   requirements/
     functional/
-      access/      assignment, login, roles
+      access/      assignment, login, permissions, roles
       api/         mcp, rest, tokens
       audience/    double-opt-in, import, lists, segments
       audit/       chain
@@ -55,6 +55,7 @@ specs/
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
 | [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
 | [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
+| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | approved |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
 | [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
@@ -68,13 +69,14 @@ specs/
 | [000024](requirements/functional/audience/double-opt-in/000024_consent-proof.md) | The platform stores the proof of each consent | draft |
 | [000025](requirements/functional/audience/import/000025_pretix-consent-only.md) | The pretix import takes only orders with newsletter consent | draft |
 | [000026](requirements/functional/audience/import/000026_pretix-event-tag.md) | A pretix import tags the subscriber with the event | draft |
-| [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import without a full proof sends a confirm mail | draft |
+| [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import always sends a confirm mail | draft |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
 | [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
 | [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags | draft |
 | [000077](requirements/functional/audit/chain/000077_hash-chain.md) | Each write makes a chained audit entry | draft |
 | [000078](requirements/functional/audit/chain/000078_three-permissions.md) | Read, check and revert of the audit are separate permissions | draft |
 | [000079](requirements/functional/audit/chain/000079_no-send-revert.md) | A send cannot be reverted | draft |
+| [000091](requirements/functional/audit/chain/000091_no-subscriber-data.md) | An audit entry holds no data of a subscriber | approved |
 | [000033](requirements/functional/campaigns/release/000033_four-eyes.md) | A second user releases a campaign | draft |
 | [000034](requirements/functional/campaigns/release/000034_release-snapshot.md) | A release applies to the rendered snapshot | draft |
 | [000035](requirements/functional/campaigns/release/000035_change-voids-release.md) | A change after the release removes the release | draft |
@@ -108,6 +110,7 @@ specs/
 | [000047](requirements/functional/mail/delivery/000047_suppression-source-hidden.md) | A tenant does not see the source of a global suppression | draft |
 | [000048](requirements/functional/mail/delivery/000048_rate-limit.md) | The tenant owner sets the send rate | draft |
 | [000049](requirements/functional/mail/delivery/000049_bounce-detection.md) | The platform finds bounces in the IMAP mailbox | draft |
+| [000090](requirements/functional/mail/delivery/000090_unsubscribe-campaign-lists.md) | An unsubscribe ends the lists of its campaign | approved |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |

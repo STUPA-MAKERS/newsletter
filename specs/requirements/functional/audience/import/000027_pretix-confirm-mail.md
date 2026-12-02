@@ -1,6 +1,6 @@
 ---
 id: "000027"
-title: A pretix import without a full proof sends a confirm mail
+title: A pretix import always sends a confirm mail
 kind: functional
 status: draft
 owner: LuigiCaracho
@@ -10,10 +10,10 @@ scope:
   - backend
 ---
 
-# A pretix import without a full proof sends a confirm mail
+# A pretix import always sends a confirm mail
 
-The import must send a confirm mail when the pretix order has no consent text, no time or no name of the tenant. Otherwise, it must not send one.
+The pretix import must send a confirm mail to each imported subscriber. The subscription must become active only after the confirm link (spec 000023).
 
-Reason: A second confirm mail loses many subscribers, but a consent without proof is not valid.
+Reason: Only the confirm link proves that the address belongs to the person who gave the consent in pretix.
 
-Test: A test with a full and with a partial proof.
+Test: A test: an imported subscriber gets no campaign mail before the confirm link.

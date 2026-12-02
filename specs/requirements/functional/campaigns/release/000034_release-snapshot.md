@@ -12,7 +12,7 @@ scope:
 
 # A release applies to the rendered snapshot
 
-A release must apply to the rendered mail and the recipient count at the time of the release.
+A release must apply to the mail of each language variant, rendered with sample data for the subscriber fields. It must also apply to the lists and the segment at the time of the release. It must not apply to the recipient count or to the fields of a real subscriber.
 
 Reason: Data in the template can change after the review.
 
