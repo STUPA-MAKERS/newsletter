@@ -2,7 +2,7 @@
 id: "000117"
 title: An image of a submission is at most 10 MB
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
