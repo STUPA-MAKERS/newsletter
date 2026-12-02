@@ -2,7 +2,7 @@
 id: "000102"
 title: An automation starts on a subscription, a tag or a pretix event date
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
