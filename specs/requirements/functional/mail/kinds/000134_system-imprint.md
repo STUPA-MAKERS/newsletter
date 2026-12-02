@@ -2,7 +2,7 @@
 id: "000134"
 title: Each system mail shows the imprint of the tenant
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
