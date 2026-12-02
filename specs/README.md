@@ -32,12 +32,14 @@ specs/
     domain/     model
   decisions/
     access/        roles
-    architecture/  platform
+    architecture/  layout, platform, stack
     deployment/    hosting
     inbox/         tickets
     mail/          accounts, delivery
   .upstream/
     github.com/frederikbeimgraben/spezi/
+    github.com/frederikbeimgraben/spezi-functional/
+    github.com/frederikbeimgraben/spezi-python/
 ```
 
 ## Index
@@ -45,7 +47,10 @@ specs/
 | ID | Title | Status |
 | --- | --- | --- |
 | [000002](decisions/access/roles/000002_manual-roles.md) | Roles come from OIDC groups and from a manual assignment | draft |
+| [000096](decisions/architecture/layout/000096_monorepo.md) | Specs, backend, frontend and deploy share one repository | approved |
 | [000001](decisions/architecture/platform/000001_standalone-app.md) | The newsletter platform is a standalone application | draft |
+| [000094](decisions/architecture/stack/000094_python-fastapi.md) | The backend uses Python and FastAPI | approved |
+| [000095](decisions/architecture/stack/000095_postgresql.md) | The platform stores its data in PostgreSQL | approved |
 | [000005](decisions/deployment/hosting/000005_nixos-module-and-image.md) | The platform ships as a NixOS module and as an OCI image | draft |
 | [000003](decisions/inbox/tickets/000003_own-inbox.md) | Replies go to an inbox of the platform | draft |
 | [000004](decisions/mail/accounts/000004_tenant-mail-account.md) | Each tenant sends and receives through its own mail account | draft |
@@ -144,6 +149,51 @@ The rules of different repositories that apply to this project (spec github.com/
 
 | ID | Title | Status |
 | --- | --- | --- |
+| [github.com/frederikbeimgraben/spezi-functional:000001](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000001_body-shape.md) | A function body has one shape | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000002](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000002_readability-limit.md) | An expression is at most three levels deep | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000003](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000003_bind-once.md) | A local is bound once | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000004](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000004_no-mutation.md) | A value is not mutated | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000005](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000005_comprehensions.md) | Comprehensions instead of loops | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000006](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000006_exhaustive-match.md) | A match is exhaustive | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000007](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000007_frozen-data.md) | A data type is immutable | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000008](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000008_exceptions.md) | The exceptions of the functional style are named | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000009](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000009_readability-length.md) | An expression has at most 8 lines | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000010](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000010_effect-loop.md) | A loop that only causes effects is a for statement | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000011](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000011_match-from-three.md) | A branch with three or more outcomes is a match | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000012](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000012_two-outcomes.md) | A branch with two values is a conditional expression | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000013](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000013_flat-conditional.md) | A conditional expression is nested at most one level | approved |
+| [github.com/frederikbeimgraben/spezi-functional:000014](.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000014_frozen-fields.md) | The collection fields of a data type are immutable | approved |
+| [github.com/frederikbeimgraben/spezi-python:000003](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/docs/000003_docstrings.md) | Each module, class and function has a docstring | approved |
+| [github.com/frederikbeimgraben/spezi-python:000022](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/docs/000022_no-body-comments.md) | A function body holds no comment | approved |
+| [github.com/frederikbeimgraben/spezi-python:000011](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/errors/000011_base-exception.md) | A Python package has one base exception class | approved |
+| [github.com/frederikbeimgraben/spezi-python:000012](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/errors/000012_entry-point-catch.md) | The entry point catches only three exceptions | approved |
+| [github.com/frederikbeimgraben/spezi-python:000034](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/errors/000034_exception-subclass.md) | Each exception class of a package is a subclass of its base exception | approved |
+| [github.com/frederikbeimgraben/spezi-python:000004](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/functional/000004_python-means.md) | Python code binds a local once | approved |
+| [github.com/frederikbeimgraben/spezi-python:000023](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/functional/000023_no-mutation-means.md) | Python code changes no value in place | approved |
+| [github.com/frederikbeimgraben/spezi-python:000024](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/functional/000024_comprehension-means.md) | Python code builds a value with a comprehension | approved |
+| [github.com/frederikbeimgraben/spezi-python:000025](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/functional/000025_assert-never.md) | A match that the type checker cannot see as exhaustive ends with assert_never | approved |
+| [github.com/frederikbeimgraben/spezi-python:000026](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/functional/000026_frozen-dataclass.md) | A Python data type is a frozen dataclass with slots | approved |
+| [github.com/frederikbeimgraben/spezi-python:000027](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/functional/000027_immutable-field-types.md) | A collection field has the type tuple, frozenset or Mapping | approved |
+| [github.com/frederikbeimgraben/spezi-python:000005](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
+| [github.com/frederikbeimgraben/spezi-python:000006](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
+| [github.com/frederikbeimgraben/spezi-python:000028](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/lint/000028_ruff-rules.md) | The rule selection of ruff holds these rules | approved |
+| [github.com/frederikbeimgraben/spezi-python:000029](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/lint/000029_explicit-selection.md) | The rule selection of ruff is an explicit list | approved |
+| [github.com/frederikbeimgraben/spezi-python:000030](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/lint/000030_noqa.md) | Code turns off a ruff rule only when it cannot obey it | approved |
+| [github.com/frederikbeimgraben/spezi-python:000017](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/naming/000017_private-names.md) | A name that a module does not export starts with _ | approved |
+| [github.com/frederikbeimgraben/spezi-python:000007](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/testing/000007_tests-folder.md) | Python tests are in tests/ | approved |
+| [github.com/frederikbeimgraben/spezi-python:000008](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/testing/000008_mirror-package.md) | tests/ mirrors the folders of a package with subpackages | approved |
+| [github.com/frederikbeimgraben/spezi-python:000009](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/testing/000009_test-functions.md) | A Python test is a function test_<behavior> | approved |
+| [github.com/frederikbeimgraben/spezi-python:000010](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/testing/000010_checked-tests.md) | The code checks also apply to the tests | approved |
+| [github.com/frederikbeimgraben/spezi-python:000031](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/testing/000031_test-file-names.md) | A Python test file has the name test_<topic>.py | approved |
+| [github.com/frederikbeimgraben/spezi-python:000032](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/testing/000032_assert-checks.md) | A Python test checks its result with assert | approved |
+| [github.com/frederikbeimgraben/spezi-python:000033](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/testing/000033_no-test-classes.md) | A Python test is not in a class | approved |
+| [github.com/frederikbeimgraben/spezi-python:000002](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/typing/000002_strict-types.md) | basedpyright reports no error | approved |
+| [github.com/frederikbeimgraben/spezi-python:000020](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/typing/000020_no-explicit-any.md) | Python code uses no explicit Any | approved |
+| [github.com/frederikbeimgraben/spezi-python:000021](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/typing/000021_closed-sets.md) | A closed set of values is an Enum or a Literal | approved |
+| [github.com/frederikbeimgraben/spezi-python:000035](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/typing/000035_strict-mode.md) | basedpyright checks in the strict mode | approved |
+| [github.com/frederikbeimgraben/spezi-python:000001](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/version/000001_python-313.md) | Python code needs Python 3.13 or later | approved |
+| [github.com/frederikbeimgraben/spezi-python:000018](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/version/000018_ruff-target.md) | The target version of ruff is Python 3.13 | approved |
+| [github.com/frederikbeimgraben/spezi-python:000019](.upstream/github.com/frederikbeimgraben/spezi-python/style/python/version/000019_basedpyright-target.md) | The Python version of basedpyright is 3.13 | approved |
 | [github.com/frederikbeimgraben/spezi:000045](.upstream/github.com/frederikbeimgraben/spezi/agents/work/approval/000045_one-spec-per-question.md) | An agent asks for the approval of one spec in one question | approved |
 | [github.com/frederikbeimgraben/spezi:000046](.upstream/github.com/frederikbeimgraben/spezi/agents/work/approval/000046_show-the-whole-spec.md) | An agent shows the whole spec for its approval | approved |
 | [github.com/frederikbeimgraben/spezi:000043](.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000043_ask-each-detail.md) | An agent asks the user about each open detail | approved |
