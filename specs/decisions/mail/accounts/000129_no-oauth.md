@@ -2,7 +2,7 @@
 id: "000129"
 title: An SMTP or IMAP account logs in with a password
 kind: decision
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null

@@ -60,7 +60,7 @@ specs/
 | [000003](decisions/inbox/tickets/000003_own-inbox.md) | Replies go to an inbox of the platform | draft |
 | [000004](decisions/mail/accounts/000004_tenant-mail-account.md) | Each tenant sends and receives through its own mail account | draft |
 | [000123](decisions/mail/accounts/000123_amazon-ses.md) | A tenant can send through Amazon SES | approved |
-| [000129](decisions/mail/accounts/000129_no-oauth.md) | An SMTP or IMAP account logs in with a password | draft |
+| [000129](decisions/mail/accounts/000129_no-oauth.md) | An SMTP or IMAP account logs in with a password | approved |
 | [000006](decisions/mail/delivery/000006_suppression-scope.md) | An unsubscribe applies to one tenant, a hard bounce to all tenants | draft |
 | [000128](decisions/tenants/lifecycle/000128_no-self-registration.md) | An organization does not create its own tenant | approved |
 | [000016](requirements/functional/access/assignment/000016_group-mapping.md) | A group mapping links an OIDC group to one role | draft |
