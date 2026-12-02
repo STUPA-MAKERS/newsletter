@@ -2,7 +2,7 @@
 id: "000110"
 title: The platform counts the opens and the clicks of a campaign
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
