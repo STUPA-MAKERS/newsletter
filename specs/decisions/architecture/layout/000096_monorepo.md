@@ -2,7 +2,7 @@
 id: "000096"
 title: Specs, backend, frontend and deploy share one repository
 kind: decision
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
