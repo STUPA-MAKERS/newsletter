@@ -86,7 +86,7 @@ specs/
 | [000139](requirements/functional/audience/fields/000139_form-fields.md) | Each public list chooses the fields of its signup form | approved |
 | [000140](requirements/functional/audience/fields/000140_form-language.md) | The signup form sets the language of the subscriber | approved |
 | [000141](requirements/functional/audience/fields/000141_self-edit.md) | A subscriber changes its fields on the preference page | approved |
-| [000142](requirements/functional/audience/fields/000142_user-edit.md) | A user changes the fields of a subscriber | draft |
+| [000142](requirements/functional/audience/fields/000142_user-edit.md) | A user changes the fields of a subscriber | approved |
 | [000143](requirements/functional/audience/fields/000143_delete-unused.md) | A user deletes only a field that nothing uses | draft |
 | [000025](requirements/functional/audience/import/000025_pretix-consent-only.md) | The pretix import takes only orders with newsletter consent | draft |
 | [000026](requirements/functional/audience/import/000026_pretix-event-tag.md) | A pretix import tags the subscriber with the event | draft |

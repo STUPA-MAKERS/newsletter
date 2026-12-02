@@ -2,7 +2,7 @@
 id: "000142"
 title: A user changes the fields of a subscriber
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
