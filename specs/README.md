@@ -62,7 +62,7 @@ specs/
 | [000123](decisions/mail/accounts/000123_amazon-ses.md) | A tenant can send through Amazon SES | approved |
 | [000129](decisions/mail/accounts/000129_no-oauth.md) | A mail account logs in with a password | draft |
 | [000006](decisions/mail/delivery/000006_suppression-scope.md) | An unsubscribe applies to one tenant, a hard bounce to all tenants | draft |
-| [000128](decisions/tenants/lifecycle/000128_no-self-registration.md) | An organization does not create its own tenant | draft |
+| [000128](decisions/tenants/lifecycle/000128_no-self-registration.md) | An organization does not create its own tenant | approved |
 | [000016](requirements/functional/access/assignment/000016_group-mapping.md) | A group mapping links an OIDC group to one role | draft |
 | [000017](requirements/functional/access/assignment/000017_manual-tenant-role.md) | The permission members.manage gives a tenant role by hand | draft |
 | [000018](requirements/functional/access/assignment/000018_sync-keeps-manual.md) | The OIDC sync does not remove a manual assignment | draft |

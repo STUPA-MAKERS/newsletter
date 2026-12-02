@@ -2,7 +2,7 @@
 id: "000128"
 title: An organization does not create its own tenant
 kind: decision
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
