@@ -2,7 +2,7 @@
 id: "000095"
 title: The platform stores its data in PostgreSQL
 kind: decision
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
