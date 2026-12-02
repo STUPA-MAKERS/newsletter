@@ -2,7 +2,7 @@
 id: "000104"
 title: An automation starts without a release
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
