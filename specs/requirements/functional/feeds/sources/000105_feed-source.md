@@ -2,7 +2,7 @@
 id: "000105"
 title: A feed is a content source
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
