@@ -16,3 +16,7 @@ skills = true
 
 [upstream."github.com/frederikbeimgraben/spezi"]
 ref = "v0.1.1"
+
+[upstream."github.com/frederikbeimgraben/spezi-python"]
+ref = "main"
+transitive = ["github.com/frederikbeimgraben/spezi-functional"]
