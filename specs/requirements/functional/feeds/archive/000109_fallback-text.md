@@ -2,7 +2,7 @@
 id: "000109"
 title: The archive shows a fallback text for each subscriber field
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
