@@ -20,7 +20,7 @@ specs/
       forms/        abuse, embed
       i18n/         languages
       inbox/        replies, tagging, tickets
-      mail/         accounts, delivery
+      mail/         accounts, delivery, kinds
       onboarding/   editor, subscriber, tenant
       privacy/      consent, records, retention, subject-rights
       submissions/  form, images, review
@@ -142,6 +142,12 @@ specs/
 | [000048](requirements/functional/mail/delivery/000048_rate-limit.md) | The tenant owner sets the send rate | draft |
 | [000049](requirements/functional/mail/delivery/000049_bounce-detection.md) | The platform finds bounces in the IMAP mailbox | draft |
 | [000090](requirements/functional/mail/delivery/000090_unsubscribe-campaign-lists.md) | An unsubscribe ends the lists of its campaign | approved |
+| [000131](requirements/functional/mail/kinds/000131_newsletter-rules.md) | Automation mails and welcome mails follow the rules of campaign mails | draft |
+| [000132](requirements/functional/mail/kinds/000132_system-suppression.md) | A global suppression blocks each system mail except an answer to a ticket | draft |
+| [000133](requirements/functional/mail/kinds/000133_system-priority.md) | A system mail goes before each newsletter mail | draft |
+| [000134](requirements/functional/mail/kinds/000134_system-imprint.md) | Each system mail shows the imprint of the tenant | draft |
+| [000135](requirements/functional/mail/kinds/000135_system-no-tracking.md) | A system mail has no tracking | draft |
+| [000136](requirements/functional/mail/kinds/000136_system-no-unsubscribe.md) | A system mail has no unsubscribe link | draft |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
@@ -180,7 +186,7 @@ specs/
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
 | [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
 | [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
-| [000130](structures/domain/model/000130_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
+| [000130](structures/domain/model/000130_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | draft |
 
 ## Upstream
 
