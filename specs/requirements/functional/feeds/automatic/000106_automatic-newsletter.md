@@ -2,7 +2,7 @@
 id: "000106"
 title: The platform makes a newsletter from feeds at a fixed time
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
