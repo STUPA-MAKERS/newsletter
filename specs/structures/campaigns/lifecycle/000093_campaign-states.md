@@ -43,7 +43,7 @@ stateDiagram-v2
 | `scheduled` | - | The campaign has a release and a send time (spec 000037). |
 | `sending` | - | The send queue sends the campaign (spec 000039). |
 | `paused` | - | A user stopped the send for a time (spec 000038). |
-| `sent` | - | Each subscriber got the campaign. The campaign does not change again. |
+| `sent` | - | Each subscriber of the lists got the campaign (spec 000039). |
 | `change` | - | A change of the rendered mail, the lists or the segment removes the release (spec 000035). |
 | `cancel` | - | The campaign goes back to draft. After a new release, it goes only to the subscribers who did not get it (spec 000039). |
 
