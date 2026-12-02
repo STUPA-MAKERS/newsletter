@@ -2,7 +2,7 @@
 id: "000099"
 title: A ticket is open or done
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
