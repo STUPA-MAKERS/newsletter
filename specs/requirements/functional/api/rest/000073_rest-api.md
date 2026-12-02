@@ -14,6 +14,6 @@ scope:
 
 Each function of the user interface must have a REST endpoint with the same permission check.
 
-Reason: Agents and scripts use the same functions as persons.
+Reason: Agents and scripts use the same functions as users.
 
 Test: Review.

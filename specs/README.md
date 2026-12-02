@@ -28,7 +28,8 @@ specs/
       security/       access, credentials, inbox, templates
       usability/      ui
   structures/
-    domain/  model
+    campaigns/  lifecycle
+    domain/     model
   decisions/
     access/        roles
     architecture/  platform
@@ -134,6 +135,7 @@ specs/
 | [000083](requirements/non-functional/security/inbox/000083_text-only.md) | The inbox shows a reply as text | draft |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
+| [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
 | [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
 
 ## Upstream
