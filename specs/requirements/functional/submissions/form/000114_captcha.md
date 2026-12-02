@@ -2,7 +2,7 @@
 id: "000114"
 title: The submission form uses a self-hosted captcha
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
