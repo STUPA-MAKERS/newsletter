@@ -2,7 +2,7 @@
 id: "000113"
 title: Each tenant has a public submission form
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
