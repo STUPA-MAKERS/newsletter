@@ -92,7 +92,7 @@ specs/
 | [000026](requirements/functional/audience/import/000026_pretix-event-tag.md) | A pretix import tags the subscriber with the event | draft |
 | [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import always sends a confirm mail | draft |
 | [000125](requirements/functional/audience/import/000125_csv-import.md) | A user imports subscribers from a CSV file | approved |
-| [000144](requirements/functional/audience/import/000144_csv-columns.md) | The CSV import maps columns to fields | draft |
+| [000144](requirements/functional/audience/import/000144_csv-columns.md) | The CSV import maps columns to fields | approved |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
 | [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
 | [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags and select fields | draft |

@@ -2,7 +2,7 @@
 id: "000144"
 title: The CSV import maps columns to fields
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 implementation: null
