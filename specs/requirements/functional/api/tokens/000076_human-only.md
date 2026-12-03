@@ -12,7 +12,7 @@ scope:
 
 # The configuration limits the permissions of agent tokens
 
-An agent token must get only a permission that the configuration of the deployment allows. A user with `tenant.settings` must be able to remove permissions from this list for the tenant. When the configuration has no list, an agent token must not get `campaign.release`, `members.manage`, `roles.manage`, `mail.account`, `pretix.connect`, `tenant.delete`, `automations.write`, `inbox.reply` or `submissions.review`.
+An agent token must get only a permission that the configuration of the deployment allows. A user with `tenant.settings` must be able to remove permissions from this list for the tenant. When the configuration has no list, an agent token must not get `campaign.release`, `members.manage`, `roles.manage`, `mail.account`, `pretix.connect`, `subscribers.delete`, `subscribers.export`, `tenant.delete`, `automations.write`, `inbox.reply` or `submissions.review`.
 
 Reason: The operator decides which functions an agent can do. A careful tenant can allow less.
 

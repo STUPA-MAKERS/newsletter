@@ -12,7 +12,7 @@ specs/
     functional/
       access/       assignment, login, permissions, roles
       api/          mcp, rest, tokens
-      audience/     double-opt-in, fields, import, lists, segments
+      audience/     double-opt-in, fields, import, lists, manage, segments
       audit/        chain
       automations/  activation, steps, triggers
       campaigns/    editor, release, send, templates
@@ -102,6 +102,10 @@ specs/
 | [000147](requirements/functional/audience/lists/000147_delete-blocked.md) | An active campaign blocks the deletion of its list | approved |
 | [000148](requirements/functional/audience/lists/000148_public-switch.md) | A list switches between public and non-public | approved |
 | [000149](requirements/functional/audience/lists/000149_list-texts.md) | A list has a name and a description in each language | approved |
+| [000164](requirements/functional/audience/manage/000164_add-by-hand.md) | A user adds a subscriber by hand | approved |
+| [000165](requirements/functional/audience/manage/000165_user-unsubscribe.md) | A user ends a subscription | approved |
+| [000166](requirements/functional/audience/manage/000166_user-delete.md) | A user deletes the data of a subscriber | approved |
+| [000167](requirements/functional/audience/manage/000167_list-export.md) | A user exports the subscribers of a list | approved |
 | [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
 | [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags and select fields | draft |
 | [000077](requirements/functional/audit/chain/000077_hash-chain.md) | Each write makes a chained audit entry | draft |
