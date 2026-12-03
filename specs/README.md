@@ -175,7 +175,7 @@ specs/
 | [000158](requirements/functional/mail/sender/000158_reply-to.md) | Replies go to the mail account | approved |
 | [000168](requirements/functional/notifications/channels/000168_app-and-mail.md) | A user gets notifications in the app and by mail | approved |
 | [000170](requirements/functional/notifications/channels/000170_platform-account.md) | The platform account sends the notification mails | draft |
-| [000169](requirements/functional/notifications/kinds/000169_kinds.md) | Six events notify the users who can act | draft |
+| [000169](requirements/functional/notifications/kinds/000169_kinds.md) | Six events notify the users who can act | approved |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
