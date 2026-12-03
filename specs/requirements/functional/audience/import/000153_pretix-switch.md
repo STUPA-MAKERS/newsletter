@@ -2,7 +2,7 @@
 id: "000153"
 title: A user switches on the import of a pretix event
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
