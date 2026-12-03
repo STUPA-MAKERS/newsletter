@@ -2,7 +2,7 @@
 id: "000167"
 title: A user exports the subscribers of a list
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
