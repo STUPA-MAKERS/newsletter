@@ -164,7 +164,7 @@ specs/
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
 | [000088](requirements/functional/onboarding/subscriber/000088_preference-link.md) | A subscriber opens its preference page through a personal link | draft |
-| [000150](requirements/functional/onboarding/subscriber/000150_welcome-editor.md) | A user writes the welcome mail in the block editor | draft |
+| [000150](requirements/functional/onboarding/subscriber/000150_welcome-editor.md) | A user writes the welcome mail in the block editor | approved |
 | [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |
 | [000057](requirements/functional/onboarding/tenant/000057_dns-check.md) | The setup shows SPF, DKIM and DMARC of the sender domain | draft |
 | [000070](requirements/functional/privacy/consent/000070_consent-versions.md) | A consent text has versions | draft |
