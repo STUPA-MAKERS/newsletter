@@ -2,7 +2,7 @@
 id: "000147"
 title: An active campaign blocks the deletion of its list
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
