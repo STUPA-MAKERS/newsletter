@@ -35,7 +35,7 @@ The platform must have only the permissions in this table. A spec and the code m
 | `campaign.read` | tenant | Read the campaigns and their statistics (spec 000112). |
 | `campaign.write` | tenant | Write a campaign and its segment, send a test mail, and set up the feeds and the automatic newsletter (spec 000036, 000105, 000106). |
 | `automations.write` | tenant | Make, edit, activate and stop an automation (spec 000104). |
-| `campaign.release` | tenant | Release, schedule and pause a campaign (spec 000033, 000037, 000038). |
+| `campaign.release` | tenant | Release, schedule, pause and continue a campaign (spec 000033, 000037, 000038, 000162). |
 | `inbox.read` | tenant | Read the tickets. |
 | `inbox.write` | tenant | Set a tag on the subscriber of a ticket (spec 000055). Set the status, the assigned user and the notes of a ticket (spec 000099, 000100, 000101). |
 | `inbox.reply` | tenant | Answer a ticket and insert a canned response (spec 000097, 000098). |
