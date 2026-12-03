@@ -173,7 +173,7 @@ specs/
 | [000136](requirements/functional/mail/kinds/000136_system-no-unsubscribe.md) | A system mail has no unsubscribe link | approved |
 | [000157](requirements/functional/mail/sender/000157_sender-name.md) | A list can set its own sender name | approved |
 | [000158](requirements/functional/mail/sender/000158_reply-to.md) | Replies go to the mail account | approved |
-| [000168](requirements/functional/notifications/channels/000168_app-and-mail.md) | A user gets notifications in the app and by mail | draft |
+| [000168](requirements/functional/notifications/channels/000168_app-and-mail.md) | A user gets notifications in the app and by mail | approved |
 | [000170](requirements/functional/notifications/channels/000170_platform-account.md) | The platform account sends the notification mails | draft |
 | [000169](requirements/functional/notifications/kinds/000169_kinds.md) | Six events notify the users who can act | draft |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
