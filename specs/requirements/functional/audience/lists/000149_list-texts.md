@@ -2,7 +2,7 @@
 id: "000149"
 title: A list has a name and a description in each language
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null

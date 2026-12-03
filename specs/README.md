@@ -97,7 +97,7 @@ specs/
 | [000146](requirements/functional/audience/lists/000146_delete-ends-subscriptions.md) | A deletion of a list ends its subscriptions | approved |
 | [000147](requirements/functional/audience/lists/000147_delete-blocked.md) | An active campaign blocks the deletion of its list | approved |
 | [000148](requirements/functional/audience/lists/000148_public-switch.md) | A list switches between public and non-public | approved |
-| [000149](requirements/functional/audience/lists/000149_list-texts.md) | A list has a name and a description in each language | draft |
+| [000149](requirements/functional/audience/lists/000149_list-texts.md) | A list has a name and a description in each language | approved |
 | [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
 | [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags and select fields | draft |
 | [000077](requirements/functional/audit/chain/000077_hash-chain.md) | Each write makes a chained audit entry | draft |
