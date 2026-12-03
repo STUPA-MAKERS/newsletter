@@ -94,7 +94,7 @@ specs/
 | [000125](requirements/functional/audience/import/000125_csv-import.md) | A user imports subscribers from a CSV file | approved |
 | [000144](requirements/functional/audience/import/000144_csv-columns.md) | The CSV import maps columns to fields | approved |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
-| [000146](requirements/functional/audience/lists/000146_delete-ends-subscriptions.md) | A deletion of a list ends its subscriptions | draft |
+| [000146](requirements/functional/audience/lists/000146_delete-ends-subscriptions.md) | A deletion of a list ends its subscriptions | approved |
 | [000147](requirements/functional/audience/lists/000147_delete-blocked.md) | An active campaign blocks the deletion of its list | draft |
 | [000148](requirements/functional/audience/lists/000148_public-switch.md) | A list switches between public and non-public | draft |
 | [000149](requirements/functional/audience/lists/000149_list-texts.md) | A list has a name and a description in each language | draft |

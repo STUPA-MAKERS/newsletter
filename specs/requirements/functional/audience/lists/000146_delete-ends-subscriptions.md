@@ -2,7 +2,7 @@
 id: "000146"
 title: A deletion of a list ends its subscriptions
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
