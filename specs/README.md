@@ -104,7 +104,7 @@ specs/
 | [000149](requirements/functional/audience/lists/000149_list-texts.md) | A list has a name and a description in each language | approved |
 | [000164](requirements/functional/audience/manage/000164_add-by-hand.md) | A user adds a subscriber by hand | approved |
 | [000165](requirements/functional/audience/manage/000165_user-unsubscribe.md) | A user ends a subscription | approved |
-| [000166](requirements/functional/audience/manage/000166_user-delete.md) | A user deletes the data of a subscriber | draft |
+| [000166](requirements/functional/audience/manage/000166_user-delete.md) | A user deletes the data of a subscriber | approved |
 | [000167](requirements/functional/audience/manage/000167_list-export.md) | A user exports the subscribers of a list | draft |
 | [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
 | [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags and select fields | draft |

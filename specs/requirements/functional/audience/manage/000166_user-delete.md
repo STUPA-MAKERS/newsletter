@@ -2,7 +2,7 @@
 id: "000166"
 title: A user deletes the data of a subscriber
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
