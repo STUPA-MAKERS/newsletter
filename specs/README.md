@@ -166,7 +166,7 @@ specs/
 | [000135](requirements/functional/mail/kinds/000135_system-no-tracking.md) | A system mail has no tracking | approved |
 | [000136](requirements/functional/mail/kinds/000136_system-no-unsubscribe.md) | A system mail has no unsubscribe link | approved |
 | [000157](requirements/functional/mail/sender/000157_sender-name.md) | A list can set its own sender name | approved |
-| [000158](requirements/functional/mail/sender/000158_reply-to.md) | Replies go to the mail account | draft |
+| [000158](requirements/functional/mail/sender/000158_reply-to.md) | Replies go to the mail account | approved |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |

@@ -2,7 +2,7 @@
 id: "000158"
 title: Replies go to the mail account
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
