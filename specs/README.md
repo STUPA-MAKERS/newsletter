@@ -10,23 +10,24 @@ A new spec starts with `spezi new <kind> <area>/<topic> <name> "<title>" --scope
 specs/
   requirements/
     functional/
-      access/       assignment, login, permissions, roles
-      api/          mcp, rest, tokens
-      audience/     double-opt-in, fields, import, lists, manage, segments
-      audit/        chain
-      automations/  activation, steps, triggers
-      campaigns/    editor, release, send, templates
-      feeds/        archive, automatic, sources
-      forms/        abuse, embed
-      i18n/         languages
-      inbox/        replies, tagging, tickets
-      mail/         accounts, delivery, kinds, sender
-      onboarding/   editor, subscriber, tenant
-      pretix/       connection
-      privacy/      consent, records, retention, subject-rights
-      submissions/  form, images, review
-      tenants/      imprint, isolation, lifecycle
-      tracking/     events, statistics
+      access/         assignment, login, permissions, roles
+      api/            mcp, rest, tokens
+      audience/       double-opt-in, fields, import, lists, manage, segments
+      audit/          chain
+      automations/    activation, steps, triggers
+      campaigns/      editor, release, send, templates
+      feeds/          archive, automatic, sources
+      forms/          abuse, embed
+      i18n/           interface, languages
+      inbox/          replies, tagging, tickets
+      mail/           accounts, delivery, kinds, sender
+      notifications/  channels, kinds
+      onboarding/     editor, subscriber, tenant
+      pretix/         connection
+      privacy/        consent, records, retention, subject-rights
+      submissions/    form, images, review
+      tenants/        imprint, isolation, lifecycle
+      tracking/       events, statistics
     non-functional/
       accessibility/  ui
       privacy/        logs
@@ -138,6 +139,7 @@ specs/
 | [000063](requirements/functional/forms/abuse/000063_signup-limit.md) | The signup form limits requests | draft |
 | [000061](requirements/functional/forms/embed/000061_embed-code.md) | Each public list has an embed code | draft |
 | [000062](requirements/functional/forms/embed/000062_qr-code.md) | Each public list has a QR code | draft |
+| [000171](requirements/functional/i18n/interface/000171_interface-language.md) | A user chooses the language of the interface | draft |
 | [000071](requirements/functional/i18n/languages/000071_configurable-languages.md) | A tenant sets the languages of its mails | draft |
 | [000072](requirements/functional/i18n/languages/000072_language-variant.md) | A subscriber gets the variant in its language | draft |
 | [000097](requirements/functional/inbox/replies/000097_answer-in-platform.md) | A user answers a ticket in the platform | approved |
@@ -171,6 +173,9 @@ specs/
 | [000136](requirements/functional/mail/kinds/000136_system-no-unsubscribe.md) | A system mail has no unsubscribe link | approved |
 | [000157](requirements/functional/mail/sender/000157_sender-name.md) | A list can set its own sender name | approved |
 | [000158](requirements/functional/mail/sender/000158_reply-to.md) | Replies go to the mail account | approved |
+| [000168](requirements/functional/notifications/channels/000168_app-and-mail.md) | A user gets notifications in the app and by mail | draft |
+| [000170](requirements/functional/notifications/channels/000170_platform-account.md) | The platform account sends the notification mails | draft |
+| [000169](requirements/functional/notifications/kinds/000169_kinds.md) | Six events notify the users who can act | draft |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
