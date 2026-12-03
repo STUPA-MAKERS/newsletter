@@ -96,7 +96,7 @@ specs/
 | [000144](requirements/functional/audience/import/000144_csv-columns.md) | The CSV import maps columns to fields | approved |
 | [000153](requirements/functional/audience/import/000153_pretix-switch.md) | A user switches on the import of a pretix event | approved |
 | [000154](requirements/functional/audience/import/000154_pretix-interval.md) | The pretix import runs every 15 minutes | approved |
-| [000155](requirements/functional/audience/import/000155_pretix-data.md) | The pretix import takes the name and the language | draft |
+| [000155](requirements/functional/audience/import/000155_pretix-data.md) | The pretix import takes the name and the language | approved |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
 | [000146](requirements/functional/audience/lists/000146_delete-ends-subscriptions.md) | A deletion of a list ends its subscriptions | approved |
 | [000147](requirements/functional/audience/lists/000147_delete-blocked.md) | An active campaign blocks the deletion of its list | approved |

@@ -2,7 +2,7 @@
 id: "000155"
 title: The pretix import takes the name and the language
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
