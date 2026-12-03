@@ -139,7 +139,7 @@ specs/
 | [000063](requirements/functional/forms/abuse/000063_signup-limit.md) | The signup form limits requests | draft |
 | [000061](requirements/functional/forms/embed/000061_embed-code.md) | Each public list has an embed code | draft |
 | [000062](requirements/functional/forms/embed/000062_qr-code.md) | Each public list has a QR code | draft |
-| [000171](requirements/functional/i18n/interface/000171_interface-language.md) | A user chooses the language of the interface | draft |
+| [000171](requirements/functional/i18n/interface/000171_interface-language.md) | A user chooses the language of the interface | approved |
 | [000071](requirements/functional/i18n/languages/000071_configurable-languages.md) | A tenant sets the languages of its mails | draft |
 | [000072](requirements/functional/i18n/languages/000072_language-variant.md) | A subscriber gets the variant in its language | draft |
 | [000097](requirements/functional/inbox/replies/000097_answer-in-platform.md) | A user answers a ticket in the platform | approved |
