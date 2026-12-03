@@ -4,7 +4,7 @@ title: The states of a campaign
 kind: structure
 status: approved
 owner: frederikbeimgraben
-updated: 2026-12-02
+updated: 2026-12-03
 diagram: state
 implementation: null
 scope:
@@ -28,6 +28,8 @@ stateDiagram-v2
   released --> sending : send now
   scheduled --> sending : send time reached
   sending --> paused : pause
+  sending --> paused : lock
+  scheduled --> paused : lock
   paused --> sending : continue
   paused --> draft : cancel
   sending --> sent : last mail sent
@@ -42,9 +44,10 @@ stateDiagram-v2
 | `released` | - | A second user released the campaign (spec 000033). It has no send time. |
 | `scheduled` | - | The campaign has a release and a send time (spec 000037). |
 | `sending` | - | The send queue sends the campaign (spec 000039). |
-| `paused` | - | A user stopped the send for a time (spec 000038). |
+| `paused` | - | A user or the lock of the tenant stopped the send for a time (spec 000038, 000162). |
 | `sent` | - | Each subscriber of the lists got the campaign (spec 000039). |
 | `change` | - | A change of the rendered mail, the lists or the segment removes the release (spec 000035). |
+| `lock` | - | The lock of the tenant pauses the campaign (spec 000162). |
 | `cancel` | - | The campaign goes back to draft. After a new release, it goes only to the subscribers who did not get it (spec 000039). |
 
 Reason: The specs of the release and the send name states, but no spec showed all states and transitions together.

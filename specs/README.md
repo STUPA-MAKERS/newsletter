@@ -20,12 +20,12 @@ specs/
       forms/        abuse, embed
       i18n/         languages
       inbox/        replies, tagging, tickets
-      mail/         accounts, delivery, kinds
+      mail/         accounts, delivery, kinds, sender
       onboarding/   editor, subscriber, tenant
       pretix/       connection
       privacy/      consent, records, retention, subject-rights
       submissions/  form, images, review
-      tenants/      isolation, lifecycle
+      tenants/      imprint, isolation, lifecycle
       tracking/     events, statistics
     non-functional/
       accessibility/  ui
@@ -108,6 +108,7 @@ specs/
 | [000078](requirements/functional/audit/chain/000078_three-permissions.md) | Read, check and revert of the audit are separate permissions | draft |
 | [000079](requirements/functional/audit/chain/000079_no-send-revert.md) | A send cannot be reverted | draft |
 | [000091](requirements/functional/audit/chain/000091_no-subscriber-data.md) | An audit entry holds no data of a subscriber | approved |
+| [000163](requirements/functional/audit/chain/000163_tenant-audit-delete.md) | The final delete removes the audit of the tenant | approved |
 | [000104](requirements/functional/automations/activation/000104_no-release.md) | An automation starts without a release | approved |
 | [000103](requirements/functional/automations/steps/000103_step-kinds.md) | An automation has a fixed set of steps | approved |
 | [000102](requirements/functional/automations/triggers/000102_start-triggers.md) | An automation starts on a subscription, a tag or a pretix event date | approved |
@@ -164,6 +165,8 @@ specs/
 | [000134](requirements/functional/mail/kinds/000134_system-imprint.md) | Each system mail shows the imprint of the tenant | approved |
 | [000135](requirements/functional/mail/kinds/000135_system-no-tracking.md) | A system mail has no tracking | approved |
 | [000136](requirements/functional/mail/kinds/000136_system-no-unsubscribe.md) | A system mail has no unsubscribe link | approved |
+| [000157](requirements/functional/mail/sender/000157_sender-name.md) | A list can set its own sender name | approved |
+| [000158](requirements/functional/mail/sender/000158_reply-to.md) | Replies go to the mail account | approved |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
@@ -188,9 +191,14 @@ specs/
 | [000120](requirements/functional/submissions/review/000120_review.md) | A user accepts or rejects a submission | approved |
 | [000121](requirements/functional/submissions/review/000121_accepted-content.md) | An accepted submission is a content block | approved |
 | [000122](requirements/functional/submissions/review/000122_notify-submitter.md) | The submitter gets a mail about the decision | approved |
+| [000156](requirements/functional/tenants/imprint/000156_imprint-fields.md) | The imprint has fixed fields | approved |
 | [000008](requirements/functional/tenants/isolation/000008_subscriber-per-tenant.md) | A subscriber belongs to one tenant | draft |
 | [000009](requirements/functional/tenants/isolation/000009_no-cross-tenant-read.md) | A tenant permission reads only its own tenant | draft |
 | [000007](requirements/functional/tenants/lifecycle/000007_create-tenant.md) | Only the permission tenant.create creates a tenant | draft |
+| [000159](requirements/functional/tenants/lifecycle/000159_delete-lock.md) | A delete locks the tenant for 30 days | approved |
+| [000160](requirements/functional/tenants/lifecycle/000160_locked-pages.md) | A locked tenant keeps only the unsubscribe pages | approved |
+| [000161](requirements/functional/tenants/lifecycle/000161_undo-delete.md) | An admin can undo the delete of a tenant | approved |
+| [000162](requirements/functional/tenants/lifecycle/000162_lock-pauses.md) | The lock pauses the campaigns of the tenant | approved |
 | [000110](requirements/functional/tracking/events/000110_opens-and-clicks.md) | The platform counts the opens and the clicks of a campaign | approved |
 | [000111](requirements/functional/tracking/events/000111_anonymous-events.md) | A tracking event has no link to the subscriber | approved |
 | [000112](requirements/functional/tracking/statistics/000112_campaign-statistics.md) | A user reads the statistics of a campaign | approved |
