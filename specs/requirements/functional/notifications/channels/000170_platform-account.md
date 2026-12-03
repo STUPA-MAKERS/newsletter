@@ -2,7 +2,7 @@
 id: "000170"
 title: The platform account sends the notification mails
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
