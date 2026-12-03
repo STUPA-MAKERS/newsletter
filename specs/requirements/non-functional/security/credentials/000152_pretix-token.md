@@ -2,7 +2,7 @@
 id: "000152"
 title: The pretix connection is protected like a mail account
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null

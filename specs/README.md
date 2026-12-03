@@ -198,7 +198,7 @@ specs/
 | [000084](requirements/non-functional/privacy/logs/000084_no-address-in-logs.md) | Logs and audit entries contain no mail address | draft |
 | [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
 | [000081](requirements/non-functional/security/credentials/000081_encrypted-credentials.md) | Mail passwords are encrypted in the database | draft |
-| [000152](requirements/non-functional/security/credentials/000152_pretix-token.md) | The pretix connection is protected like a mail account | draft |
+| [000152](requirements/non-functional/security/credentials/000152_pretix-token.md) | The pretix connection is protected like a mail account | approved |
 | [000083](requirements/non-functional/security/inbox/000083_text-only.md) | The inbox shows a reply as text | draft |
 | [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | approved |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
