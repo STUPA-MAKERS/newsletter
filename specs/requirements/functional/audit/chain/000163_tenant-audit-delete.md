@@ -2,7 +2,7 @@
 id: "000163"
 title: The final delete removes the audit of the tenant
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null

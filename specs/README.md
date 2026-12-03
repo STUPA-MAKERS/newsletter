@@ -108,7 +108,7 @@ specs/
 | [000078](requirements/functional/audit/chain/000078_three-permissions.md) | Read, check and revert of the audit are separate permissions | draft |
 | [000079](requirements/functional/audit/chain/000079_no-send-revert.md) | A send cannot be reverted | draft |
 | [000091](requirements/functional/audit/chain/000091_no-subscriber-data.md) | An audit entry holds no data of a subscriber | approved |
-| [000163](requirements/functional/audit/chain/000163_tenant-audit-delete.md) | The final delete removes the audit of the tenant | draft |
+| [000163](requirements/functional/audit/chain/000163_tenant-audit-delete.md) | The final delete removes the audit of the tenant | approved |
 | [000104](requirements/functional/automations/activation/000104_no-release.md) | An automation starts without a release | approved |
 | [000103](requirements/functional/automations/steps/000103_step-kinds.md) | An automation has a fixed set of steps | approved |
 | [000102](requirements/functional/automations/triggers/000102_start-triggers.md) | An automation starts on a subscription, a tag or a pretix event date | approved |
