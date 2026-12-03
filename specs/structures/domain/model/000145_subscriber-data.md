@@ -2,7 +2,7 @@
 id: "000145"
 title: The data of a subscriber
 kind: structure
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-02
 diagram: class
