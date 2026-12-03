@@ -196,7 +196,7 @@ specs/
 | [000009](requirements/functional/tenants/isolation/000009_no-cross-tenant-read.md) | A tenant permission reads only its own tenant | draft |
 | [000007](requirements/functional/tenants/lifecycle/000007_create-tenant.md) | Only the permission tenant.create creates a tenant | draft |
 | [000159](requirements/functional/tenants/lifecycle/000159_delete-lock.md) | A delete locks the tenant for 30 days | approved |
-| [000160](requirements/functional/tenants/lifecycle/000160_locked-pages.md) | A locked tenant keeps only the unsubscribe pages | draft |
+| [000160](requirements/functional/tenants/lifecycle/000160_locked-pages.md) | A locked tenant keeps only the unsubscribe pages | approved |
 | [000161](requirements/functional/tenants/lifecycle/000161_undo-delete.md) | An admin can undo the delete of a tenant | draft |
 | [000162](requirements/functional/tenants/lifecycle/000162_lock-pauses.md) | The lock pauses the campaigns of the tenant | draft |
 | [000110](requirements/functional/tracking/events/000110_opens-and-clicks.md) | The platform counts the opens and the clicks of a campaign | approved |

@@ -2,7 +2,7 @@
 id: "000160"
 title: A locked tenant keeps only the unsubscribe pages
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
