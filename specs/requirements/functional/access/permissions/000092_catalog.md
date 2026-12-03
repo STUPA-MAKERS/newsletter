@@ -2,7 +2,7 @@
 id: "000092"
 title: The platform has a fixed set of permissions
 kind: functional
-status: approved
+status: draft
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
@@ -28,7 +28,7 @@ The platform must have only the permissions in this table. A spec and the code m
 | `mail.account` | tenant | Store the mail accounts and set the send rate (spec 000040, 000048). Set the default sender name (spec 000157). |
 | `pretix.connect` | tenant | Store the pretix connection of the tenant (spec 000151). |
 | `subscribers.read` | tenant | Read the subscribers and their subscriptions. |
-| `subscribers.write` | tenant | Set the tags of a subscriber and take them off (spec 000021). Change the name, the language and the field values of a subscriber (spec 000142). End a subscription (spec 000165). |
+| `subscribers.write` | tenant | Set the tags of a subscriber and take them off (spec 000021). Change the name, the language and the field values of a subscriber (spec 000142). End a subscription (spec 000165). Release an address that soft bounces blocked (spec 000173). |
 | `subscribers.delete` | tenant | Delete all data of a subscriber (spec 000166). |
 | `subscribers.export` | tenant | Export the subscribers of a list as a CSV file (spec 000167). |
 | `subscribers.import` | tenant | Import subscribers from pretix and from a CSV file (spec 000125). Switch on the import of a pretix event (spec 000153). Add a subscriber by hand (spec 000164). |

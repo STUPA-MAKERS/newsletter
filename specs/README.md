@@ -71,7 +71,7 @@ specs/
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
 | [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
 | [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
-| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | approved |
+| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | draft |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
 | [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
@@ -165,6 +165,9 @@ specs/
 | [000048](requirements/functional/mail/delivery/000048_rate-limit.md) | The tenant owner sets the send rate | draft |
 | [000049](requirements/functional/mail/delivery/000049_bounce-detection.md) | The platform finds bounces in the IMAP mailbox | draft |
 | [000090](requirements/functional/mail/delivery/000090_unsubscribe-campaign-lists.md) | An unsubscribe ends the lists of its campaign | approved |
+| [000172](requirements/functional/mail/delivery/000172_temporary-error.md) | A temporary SMTP error retries the mail for 24 hours | draft |
+| [000173](requirements/functional/mail/delivery/000173_soft-bounces.md) | Three soft bounces block the address in the tenant | draft |
+| [000174](requirements/functional/mail/delivery/000174_account-outage.md) | A failed mail account pauses the campaigns | draft |
 | [000131](requirements/functional/mail/kinds/000131_newsletter-rules.md) | Automation mails and welcome mails follow the rules of campaign mails | approved |
 | [000132](requirements/functional/mail/kinds/000132_system-suppression.md) | A global suppression blocks each system mail except an answer to a ticket | approved |
 | [000133](requirements/functional/mail/kinds/000133_system-priority.md) | A system mail goes before each newsletter mail | approved |
@@ -220,7 +223,7 @@ specs/
 | [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | approved |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
-| [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
+| [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | draft |
 | [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
 | [000130](structures/domain/model/000130_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
 | [000145](structures/domain/model/000145_subscriber-data.md) | The data of a subscriber | approved |
