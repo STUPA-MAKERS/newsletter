@@ -2,7 +2,7 @@
 id: "000151"
 title: A tenant stores one pretix connection
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
