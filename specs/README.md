@@ -211,7 +211,7 @@ specs/
 | [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | approved |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
-| [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | draft |
+| [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
 | [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
 | [000130](structures/domain/model/000130_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
 | [000145](structures/domain/model/000145_subscriber-data.md) | The data of a subscriber | approved |
