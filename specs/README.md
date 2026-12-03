@@ -20,12 +20,12 @@ specs/
       forms/        abuse, embed
       i18n/         languages
       inbox/        replies, tagging, tickets
-      mail/         accounts, delivery, kinds
+      mail/         accounts, delivery, kinds, sender
       onboarding/   editor, subscriber, tenant
       pretix/       connection
       privacy/      consent, records, retention, subject-rights
       submissions/  form, images, review
-      tenants/      isolation, lifecycle
+      tenants/      imprint, isolation, lifecycle
       tracking/     events, statistics
     non-functional/
       accessibility/  ui
@@ -70,7 +70,7 @@ specs/
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
 | [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
 | [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
-| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | approved |
+| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | draft |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
 | [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
@@ -108,6 +108,7 @@ specs/
 | [000078](requirements/functional/audit/chain/000078_three-permissions.md) | Read, check and revert of the audit are separate permissions | draft |
 | [000079](requirements/functional/audit/chain/000079_no-send-revert.md) | A send cannot be reverted | draft |
 | [000091](requirements/functional/audit/chain/000091_no-subscriber-data.md) | An audit entry holds no data of a subscriber | approved |
+| [000163](requirements/functional/audit/chain/000163_tenant-audit-delete.md) | The final delete removes the audit of the tenant | draft |
 | [000104](requirements/functional/automations/activation/000104_no-release.md) | An automation starts without a release | approved |
 | [000103](requirements/functional/automations/steps/000103_step-kinds.md) | An automation has a fixed set of steps | approved |
 | [000102](requirements/functional/automations/triggers/000102_start-triggers.md) | An automation starts on a subscription, a tag or a pretix event date | approved |
@@ -164,6 +165,8 @@ specs/
 | [000134](requirements/functional/mail/kinds/000134_system-imprint.md) | Each system mail shows the imprint of the tenant | approved |
 | [000135](requirements/functional/mail/kinds/000135_system-no-tracking.md) | A system mail has no tracking | approved |
 | [000136](requirements/functional/mail/kinds/000136_system-no-unsubscribe.md) | A system mail has no unsubscribe link | approved |
+| [000157](requirements/functional/mail/sender/000157_sender-name.md) | A list can set its own sender name | draft |
+| [000158](requirements/functional/mail/sender/000158_reply-to.md) | Replies go to the mail account | draft |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
@@ -188,9 +191,14 @@ specs/
 | [000120](requirements/functional/submissions/review/000120_review.md) | A user accepts or rejects a submission | approved |
 | [000121](requirements/functional/submissions/review/000121_accepted-content.md) | An accepted submission is a content block | approved |
 | [000122](requirements/functional/submissions/review/000122_notify-submitter.md) | The submitter gets a mail about the decision | approved |
+| [000156](requirements/functional/tenants/imprint/000156_imprint-fields.md) | The imprint has fixed fields | draft |
 | [000008](requirements/functional/tenants/isolation/000008_subscriber-per-tenant.md) | A subscriber belongs to one tenant | draft |
 | [000009](requirements/functional/tenants/isolation/000009_no-cross-tenant-read.md) | A tenant permission reads only its own tenant | draft |
 | [000007](requirements/functional/tenants/lifecycle/000007_create-tenant.md) | Only the permission tenant.create creates a tenant | draft |
+| [000159](requirements/functional/tenants/lifecycle/000159_delete-lock.md) | A delete locks the tenant for 30 days | draft |
+| [000160](requirements/functional/tenants/lifecycle/000160_locked-pages.md) | A locked tenant keeps only the unsubscribe pages | draft |
+| [000161](requirements/functional/tenants/lifecycle/000161_undo-delete.md) | An admin can undo the delete of a tenant | draft |
+| [000162](requirements/functional/tenants/lifecycle/000162_lock-pauses.md) | The lock pauses the campaigns of the tenant | draft |
 | [000110](requirements/functional/tracking/events/000110_opens-and-clicks.md) | The platform counts the opens and the clicks of a campaign | approved |
 | [000111](requirements/functional/tracking/events/000111_anonymous-events.md) | A tracking event has no link to the subscriber | approved |
 | [000112](requirements/functional/tracking/statistics/000112_campaign-statistics.md) | A user reads the statistics of a campaign | approved |
@@ -203,7 +211,7 @@ specs/
 | [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | approved |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
-| [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
+| [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | draft |
 | [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
 | [000130](structures/domain/model/000130_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
 | [000145](structures/domain/model/000145_subscriber-data.md) | The data of a subscriber | approved |
