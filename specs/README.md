@@ -22,6 +22,7 @@ specs/
       inbox/        replies, tagging, tickets
       mail/         accounts, delivery, kinds
       onboarding/   editor, subscriber, tenant
+      pretix/       connection
       privacy/      consent, records, retention, subject-rights
       submissions/  form, images, review
       tenants/      isolation, lifecycle
@@ -93,6 +94,9 @@ specs/
 | [000027](requirements/functional/audience/import/000027_pretix-confirm-mail.md) | A pretix import always sends a confirm mail | draft |
 | [000125](requirements/functional/audience/import/000125_csv-import.md) | A user imports subscribers from a CSV file | approved |
 | [000144](requirements/functional/audience/import/000144_csv-columns.md) | The CSV import maps columns to fields | approved |
+| [000153](requirements/functional/audience/import/000153_pretix-switch.md) | A user switches on the import of a pretix event | approved |
+| [000154](requirements/functional/audience/import/000154_pretix-interval.md) | The pretix import runs every 15 minutes | approved |
+| [000155](requirements/functional/audience/import/000155_pretix-data.md) | The pretix import takes the name and the language | approved |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
 | [000146](requirements/functional/audience/lists/000146_delete-ends-subscriptions.md) | A deletion of a list ends its subscriptions | approved |
 | [000147](requirements/functional/audience/lists/000147_delete-blocked.md) | An active campaign blocks the deletion of its list | approved |
@@ -167,6 +171,7 @@ specs/
 | [000150](requirements/functional/onboarding/subscriber/000150_welcome-editor.md) | A user writes the welcome mail in the block editor | approved |
 | [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |
 | [000057](requirements/functional/onboarding/tenant/000057_dns-check.md) | The setup shows SPF, DKIM and DMARC of the sender domain | draft |
+| [000151](requirements/functional/pretix/connection/000151_connection.md) | A tenant stores one pretix connection | approved |
 | [000070](requirements/functional/privacy/consent/000070_consent-versions.md) | A consent text has versions | draft |
 | [000069](requirements/functional/privacy/records/000069_processing-record.md) | The platform exports the record of processing activities | draft |
 | [000067](requirements/functional/privacy/retention/000067_retention-periods.md) | The tenant owner sets the retention periods | draft |
@@ -193,6 +198,7 @@ specs/
 | [000084](requirements/non-functional/privacy/logs/000084_no-address-in-logs.md) | Logs and audit entries contain no mail address | draft |
 | [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
 | [000081](requirements/non-functional/security/credentials/000081_encrypted-credentials.md) | Mail passwords are encrypted in the database | draft |
+| [000152](requirements/non-functional/security/credentials/000152_pretix-token.md) | The pretix connection is protected like a mail account | approved |
 | [000083](requirements/non-functional/security/inbox/000083_text-only.md) | The inbox shows a reply as text | draft |
 | [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | approved |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
