@@ -2,7 +2,7 @@
 id: "000159"
 title: A delete locks the tenant for 30 days
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
