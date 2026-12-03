@@ -2,7 +2,7 @@
 id: "000165"
 title: A user ends a subscription
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
