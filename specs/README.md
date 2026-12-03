@@ -69,7 +69,7 @@ specs/
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
 | [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
 | [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
-| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | draft |
+| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | approved |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
 | [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
