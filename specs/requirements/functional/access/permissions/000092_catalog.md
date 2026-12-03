@@ -2,9 +2,9 @@
 id: "000092"
 title: The platform has a fixed set of permissions
 kind: functional
-status: approved
+status: draft
 owner: frederikbeimgraben
-updated: 2026-12-02
+updated: 2026-12-03
 implementation: null
 scope:
   - backend
@@ -29,7 +29,7 @@ The platform must have only the permissions in this table. A spec and the code m
 | `subscribers.read` | tenant | Read the subscribers and their subscriptions. |
 | `subscribers.write` | tenant | Set the tags of a subscriber and take them off (spec 000021). Change the name, the language and the field values of a subscriber (spec 000142). |
 | `subscribers.import` | tenant | Import subscribers from pretix and from a CSV file (spec 000125). |
-| `lists.write` | tenant | Make, edit and delete a list. Switch the archive of a list on and off (spec 000108). Choose the fields of its signup form (spec 000139). |
+| `lists.write` | tenant | Make, edit and delete a list (spec 000146). Make a list public or non-public (spec 000148). Switch the archive of a list on and off (spec 000108). Choose the fields of its signup form (spec 000139). Write its welcome mail (spec 000150). |
 | `templates.write` | tenant | Make, edit and delete a template. |
 | `campaign.read` | tenant | Read the campaigns and their statistics (spec 000112). |
 | `campaign.write` | tenant | Write a campaign and its segment, send a test mail, and set up the feeds and the automatic newsletter (spec 000036, 000105, 000106). |

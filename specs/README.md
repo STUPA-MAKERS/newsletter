@@ -69,7 +69,7 @@ specs/
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
 | [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
 | [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
-| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | approved |
+| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | draft |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
 | [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
@@ -94,6 +94,10 @@ specs/
 | [000125](requirements/functional/audience/import/000125_csv-import.md) | A user imports subscribers from a CSV file | approved |
 | [000144](requirements/functional/audience/import/000144_csv-columns.md) | The CSV import maps columns to fields | approved |
 | [000020](requirements/functional/audience/lists/000020_self-subscribe.md) | A person subscribes to a public list through a signup form | draft |
+| [000146](requirements/functional/audience/lists/000146_delete-ends-subscriptions.md) | A deletion of a list ends its subscriptions | draft |
+| [000147](requirements/functional/audience/lists/000147_delete-blocked.md) | An active campaign blocks the deletion of its list | draft |
+| [000148](requirements/functional/audience/lists/000148_public-switch.md) | A list switches between public and non-public | draft |
+| [000149](requirements/functional/audience/lists/000149_list-texts.md) | A list has a name and a description in each language | draft |
 | [000021](requirements/functional/audience/segments/000021_tags.md) | A subscriber has tags | draft |
 | [000022](requirements/functional/audience/segments/000022_segment-by-tags.md) | A segment selects subscribers by tags and select fields | draft |
 | [000077](requirements/functional/audit/chain/000077_hash-chain.md) | Each write makes a chained audit entry | draft |
@@ -160,6 +164,7 @@ specs/
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
 | [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
 | [000088](requirements/functional/onboarding/subscriber/000088_preference-link.md) | A subscriber opens its preference page through a personal link | draft |
+| [000150](requirements/functional/onboarding/subscriber/000150_welcome-editor.md) | A user writes the welcome mail in the block editor | draft |
 | [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |
 | [000057](requirements/functional/onboarding/tenant/000057_dns-check.md) | The setup shows SPF, DKIM and DMARC of the sender domain | draft |
 | [000070](requirements/functional/privacy/consent/000070_consent-versions.md) | A consent text has versions | draft |
