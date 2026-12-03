@@ -165,7 +165,7 @@ specs/
 | [000134](requirements/functional/mail/kinds/000134_system-imprint.md) | Each system mail shows the imprint of the tenant | approved |
 | [000135](requirements/functional/mail/kinds/000135_system-no-tracking.md) | A system mail has no tracking | approved |
 | [000136](requirements/functional/mail/kinds/000136_system-no-unsubscribe.md) | A system mail has no unsubscribe link | approved |
-| [000157](requirements/functional/mail/sender/000157_sender-name.md) | A list can set its own sender name | draft |
+| [000157](requirements/functional/mail/sender/000157_sender-name.md) | A list can set its own sender name | approved |
 | [000158](requirements/functional/mail/sender/000158_reply-to.md) | Replies go to the mail account | draft |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |

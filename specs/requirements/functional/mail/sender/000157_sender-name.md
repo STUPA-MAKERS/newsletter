@@ -2,7 +2,7 @@
 id: "000157"
 title: A list can set its own sender name
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
