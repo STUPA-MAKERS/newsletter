@@ -2,7 +2,7 @@
 id: "000148"
 title: A list switches between public and non-public
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
