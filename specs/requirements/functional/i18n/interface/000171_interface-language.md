@@ -8,6 +8,7 @@ updated: 2026-12-03
 implementation: null
 scope:
   - backend
+  - frontend
 ---
 
 # A user chooses the language of the interface
