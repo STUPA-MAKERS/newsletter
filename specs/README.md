@@ -230,7 +230,7 @@ specs/
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
 | [000175](terms/domain/core/000175_user.md) | User | approved |
-| [000176](terms/domain/core/000176_tenant.md) | Tenant | draft |
+| [000176](terms/domain/core/000176_tenant.md) | Tenant | approved |
 | [000177](terms/domain/core/000177_role.md) | Role | draft |
 | [000178](terms/domain/core/000178_permission.md) | Permission | draft |
 | [000179](terms/domain/core/000179_role-assignment.md) | Role assignment | draft |
