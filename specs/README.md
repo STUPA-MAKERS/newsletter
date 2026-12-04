@@ -8,6 +8,10 @@ A new spec starts with `spezi new <kind> <area>/<topic> <name> "<title>" --scope
 
 ```
 specs/
+  glossaries/
+    domain/  core, engagement
+  terms/
+    domain/  core, engagement
   requirements/
     functional/
       access/         assignment, login, permissions, roles
@@ -196,13 +200,13 @@ specs/
 | [000066](requirements/functional/privacy/subject-rights/000066_delete-keeps-suppression.md) | A deletion keeps the global suppression | draft |
 | [000113](requirements/functional/submissions/form/000113_submission-form.md) | Each tenant has a public submission form | approved |
 | [000114](requirements/functional/submissions/form/000114_captcha.md) | The submission form uses a self-hosted captcha | approved |
-| [000115](requirements/functional/submissions/form/000115_fields.md) | A submission has a title, a text, a link, a contact address and images | approved |
+| [000115](requirements/functional/submissions/form/000115_fields.md) | A submission has a title, a text, a link, a mail address and images | draft |
 | [000116](requirements/functional/submissions/images/000116_image-count.md) | The tenant sets the number of images of a submission | approved |
 | [000117](requirements/functional/submissions/images/000117_image-size.md) | An image of a submission is at most 10 MB | approved |
 | [000118](requirements/functional/submissions/images/000118_image-formats.md) | A submission accepts JPEG, PNG, WebP and HEIC | approved |
 | [000120](requirements/functional/submissions/review/000120_review.md) | A user accepts or rejects a submission | approved |
 | [000121](requirements/functional/submissions/review/000121_accepted-content.md) | An accepted submission is a content block | approved |
-| [000122](requirements/functional/submissions/review/000122_notify-submitter.md) | The submitter gets a mail about the decision | approved |
+| [000122](requirements/functional/submissions/review/000122_notify-submitter.md) | The submitter gets a mail about the decision | draft |
 | [000156](requirements/functional/tenants/imprint/000156_imprint-fields.md) | The imprint has fixed fields | approved |
 | [000008](requirements/functional/tenants/isolation/000008_subscriber-per-tenant.md) | A subscriber belongs to one tenant | draft |
 | [000009](requirements/functional/tenants/isolation/000009_no-cross-tenant-read.md) | A tenant permission reads only its own tenant | draft |
@@ -214,6 +218,8 @@ specs/
 | [000110](requirements/functional/tracking/events/000110_opens-and-clicks.md) | The platform counts the opens and the clicks of a campaign | approved |
 | [000111](requirements/functional/tracking/events/000111_anonymous-events.md) | A tracking event has no link to the subscriber | approved |
 | [000112](requirements/functional/tracking/statistics/000112_campaign-statistics.md) | A user reads the statistics of a campaign | approved |
+| [000206](glossaries/domain/core/000206_platform-terms.md) | The terms of the platform | draft |
+| [000207](glossaries/domain/engagement/000207_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | draft |
 | [000086](requirements/non-functional/accessibility/ui/000086_wcag-aa.md) | The user interface meets WCAG 2.1 AA | draft |
 | [000084](requirements/non-functional/privacy/logs/000084_no-address-in-logs.md) | Logs and audit entries contain no mail address | draft |
 | [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
@@ -223,10 +229,44 @@ specs/
 | [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | approved |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
+| [000175](terms/domain/core/000175_user.md) | User | draft |
+| [000176](terms/domain/core/000176_tenant.md) | Tenant | draft |
+| [000177](terms/domain/core/000177_role.md) | Role | draft |
+| [000178](terms/domain/core/000178_permission.md) | Permission | draft |
+| [000179](terms/domain/core/000179_role-assignment.md) | Role assignment | draft |
+| [000180](terms/domain/core/000180_group-mapping.md) | Group mapping | draft |
+| [000181](terms/domain/core/000181_agent-token.md) | Agent token | draft |
+| [000182](terms/domain/core/000182_subscriber.md) | Subscriber | draft |
+| [000183](terms/domain/core/000183_list.md) | List | draft |
+| [000184](terms/domain/core/000184_subscription.md) | Subscription | draft |
+| [000185](terms/domain/core/000185_consent.md) | Consent | draft |
+| [000186](terms/domain/core/000186_consent-text.md) | Consent text | draft |
+| [000187](terms/domain/core/000187_tag.md) | Tag | draft |
+| [000188](terms/domain/core/000188_segment.md) | Segment | draft |
+| [000189](terms/domain/core/000189_campaign.md) | Campaign | draft |
+| [000190](terms/domain/core/000190_template.md) | Template | draft |
+| [000191](terms/domain/core/000191_release.md) | Release | draft |
+| [000192](terms/domain/core/000192_mail-account.md) | Mail account | draft |
+| [000193](terms/domain/core/000193_suppression.md) | Suppression | draft |
+| [000194](terms/domain/core/000194_ticket.md) | Ticket | draft |
+| [000195](terms/domain/core/000195_tag-rule.md) | Tag rule | draft |
+| [000208](terms/domain/core/000208_subscriber-field.md) | Subscriber field | draft |
+| [000209](terms/domain/core/000209_field-value.md) | Field value | draft |
+| [000210](terms/domain/core/000210_form-field.md) | Form field | draft |
+| [000196](terms/domain/engagement/000196_note.md) | Note | draft |
+| [000197](terms/domain/engagement/000197_canned-response.md) | Canned response | draft |
+| [000198](terms/domain/engagement/000198_automation.md) | Automation | draft |
+| [000199](terms/domain/engagement/000199_feed.md) | Feed | draft |
+| [000200](terms/domain/engagement/000200_automatic-newsletter.md) | Automatic newsletter | draft |
+| [000201](terms/domain/engagement/000201_tracking-event.md) | Tracking event | draft |
+| [000202](terms/domain/engagement/000202_submission.md) | Submission | draft |
+| [000203](terms/domain/engagement/000203_submitter.md) | Submitter | draft |
+| [000204](terms/domain/engagement/000204_newsletter-mail.md) | Newsletter mail | draft |
+| [000205](terms/domain/engagement/000205_system-mail.md) | System mail | draft |
 | [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
-| [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
-| [000130](structures/domain/model/000130_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
-| [000145](structures/domain/model/000145_subscriber-data.md) | The data of a subscriber | approved |
+| [000089](structures/domain/model/000089_platform-model.md) | The data model of the platform | draft |
+| [000130](structures/domain/model/000130_engagement-model.md) | The data model of the inbox, the automations, the feeds and the submissions | draft |
+| [000145](structures/domain/model/000145_subscriber-data.md) | The data of a subscriber | draft |
 
 ## Upstream
 
