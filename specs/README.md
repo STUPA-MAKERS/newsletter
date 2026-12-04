@@ -233,7 +233,7 @@ specs/
 | [000176](terms/domain/core/000176_tenant.md) | Tenant | approved |
 | [000177](terms/domain/core/000177_role.md) | Role | approved |
 | [000178](terms/domain/core/000178_permission.md) | Permission | approved |
-| [000179](terms/domain/core/000179_role-assignment.md) | Role assignment | draft |
+| [000179](terms/domain/core/000179_role-assignment.md) | Role assignment | approved |
 | [000180](terms/domain/core/000180_group-mapping.md) | Group mapping | draft |
 | [000181](terms/domain/core/000181_agent-token.md) | Agent token | draft |
 | [000182](terms/domain/core/000182_subscriber.md) | Subscriber | draft |
