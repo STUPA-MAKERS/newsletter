@@ -2,7 +2,7 @@
 id: "000093"
 title: The states of a campaign
 kind: structure
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 diagram: state
