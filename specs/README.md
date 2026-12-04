@@ -166,7 +166,7 @@ specs/
 | [000049](requirements/functional/mail/delivery/000049_bounce-detection.md) | The platform finds bounces in the IMAP mailbox | draft |
 | [000090](requirements/functional/mail/delivery/000090_unsubscribe-campaign-lists.md) | An unsubscribe ends the lists of its campaign | approved |
 | [000172](requirements/functional/mail/delivery/000172_temporary-error.md) | A temporary SMTP error retries the mail for 24 hours | approved |
-| [000173](requirements/functional/mail/delivery/000173_soft-bounces.md) | Three soft bounces block the address in the tenant | draft |
+| [000173](requirements/functional/mail/delivery/000173_soft-bounces.md) | Three soft bounces block the address in the tenant | approved |
 | [000174](requirements/functional/mail/delivery/000174_account-outage.md) | A failed mail account pauses the campaigns | draft |
 | [000131](requirements/functional/mail/kinds/000131_newsletter-rules.md) | Automation mails and welcome mails follow the rules of campaign mails | approved |
 | [000132](requirements/functional/mail/kinds/000132_system-suppression.md) | A global suppression blocks each system mail except an answer to a ticket | approved |

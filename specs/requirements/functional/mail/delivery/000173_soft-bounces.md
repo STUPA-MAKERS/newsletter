@@ -2,7 +2,7 @@
 id: "000173"
 title: Three soft bounces block the address in the tenant
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
