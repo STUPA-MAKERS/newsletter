@@ -237,7 +237,7 @@ specs/
 | [000180](terms/domain/core/000180_group-mapping.md) | Group mapping | approved |
 | [000181](terms/domain/core/000181_agent-token.md) | Agent token | approved |
 | [000182](terms/domain/core/000182_subscriber.md) | Subscriber | approved |
-| [000183](terms/domain/core/000183_list.md) | List | draft |
+| [000183](terms/domain/core/000183_list.md) | List | approved |
 | [000184](terms/domain/core/000184_subscription.md) | Subscription | draft |
 | [000185](terms/domain/core/000185_consent.md) | Consent | draft |
 | [000186](terms/domain/core/000186_consent-text.md) | Consent text | draft |
