@@ -1,6 +1,6 @@
 ---
 name: spezi-write
-description: Write a new spec or change a spec in specs/ (functional, non-functional, protocol, style, convention, workflow, agent or decision). Use for every change request before code, and when a rule must change.
+description: Write a new spec or change a spec in specs/ (glossary, term, functional, non-functional, protocol, style, convention, workflow, agent or decision). Use for every change request before code, and when a rule must change.
 ---
 
 # Write a spec
@@ -33,6 +33,14 @@ The rules are in `specs/conventions/specs/` and `specs/workflow/specs/`, in a pr
 - Each `json` block in `## Example` must match the schema (spec github.com/frederikbeimgraben/spezi:000029).
 - A breaking change is a new spec with `version` plus one (spec github.com/frederikbeimgraben/spezi:000030).
 - Add the number to `protocols` of each rule that uses the format (spec github.com/frederikbeimgraben/spezi:000032).
+
+## Term spec and glossary spec
+
+- A term spec defines one word of the project. Its title is the term, its rule text tells what the term means (spec github.com/frederikbeimgraben/spezi:000410).
+- Keep the sections `## Synonyms` and `## Example` (spec github.com/frederikbeimgraben/spezi:000409). `## Synonyms` is a list with one word in backticks in each item, or `- None` (spec github.com/frederikbeimgraben/spezi:000411).
+- Each term spec must have a row in a glossary spec (spec github.com/frederikbeimgraben/spezi:000412). A synonym in a different spec gives a warning (spec github.com/frederikbeimgraben/spezi:000413).
+- A glossary spec has `## Diagram` with one Mermaid `flowchart` and `## Terms` with the columns `Term` and `Spec` (spec github.com/frederikbeimgraben/spezi:000414, github.com/frederikbeimgraben/spezi:000415, github.com/frederikbeimgraben/spezi:000417).
+- Each arrow has a label, for example `Customer -- places --> Order` (spec github.com/frederikbeimgraben/spezi:000416). Each node has a row with its label, and each row has a node (spec github.com/frederikbeimgraben/spezi:000418). At most 25 terms in one glossary spec (spec github.com/frederikbeimgraben/spezi:000037).
 
 ## Change an approved spec
 

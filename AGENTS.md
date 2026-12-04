@@ -10,6 +10,7 @@ The rules for agents (A) and the workflow rules (W) that apply to this project. 
 | [github.com/frederikbeimgraben/spezi:000043](specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000043_ask-each-detail.md) | An agent asks the user about each open detail | approved |
 | [github.com/frederikbeimgraben/spezi:000044](specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000044_follow-the-spec.md) | To follow a spec is not an assumption | approved |
 | [github.com/frederikbeimgraben/spezi:000345](specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000345_one-detail-per-question.md) | An agent asks about one detail in one question | approved |
+| [github.com/frederikbeimgraben/spezi:000419](specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/start/000419_glossary-first.md) | An agent writes the glossary first in a new project | approved |
 | [github.com/frederikbeimgraben/spezi:000001](specs/.upstream/github.com/frederikbeimgraben/spezi/workflow/specs/process/000001_precedence.md) | A spec wins over other guidance | approved |
 | [github.com/frederikbeimgraben/spezi:000002](specs/.upstream/github.com/frederikbeimgraben/spezi/workflow/specs/process/000002_spec-first.md) | A change request starts as a spec | approved |
 | [github.com/frederikbeimgraben/spezi:000003](specs/.upstream/github.com/frederikbeimgraben/spezi/workflow/specs/process/000003_change-process.md) | A change goes through a pull request | approved |

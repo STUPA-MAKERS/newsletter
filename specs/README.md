@@ -284,6 +284,7 @@ The rules of different repositories that apply to this project (spec github.com/
 | [github.com/frederikbeimgraben/spezi:000043](.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000043_ask-each-detail.md) | An agent asks the user about each open detail | approved |
 | [github.com/frederikbeimgraben/spezi:000044](.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000044_follow-the-spec.md) | To follow a spec is not an assumption | approved |
 | [github.com/frederikbeimgraben/spezi:000345](.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000345_one-detail-per-question.md) | An agent asks about one detail in one question | approved |
+| [github.com/frederikbeimgraben/spezi:000419](.upstream/github.com/frederikbeimgraben/spezi/agents/work/start/000419_glossary-first.md) | An agent writes the glossary first in a new project | approved |
 | [github.com/frederikbeimgraben/spezi:000018](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000018_only-the-rule.md) | A spec contains only the rule | approved |
 | [github.com/frederikbeimgraben/spezi:000019](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000019_one-thing.md) | One rule controls one thing | approved |
 | [github.com/frederikbeimgraben/spezi:000020](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/content/000020_examinable.md) | A rule can be examined | approved |
@@ -342,6 +343,11 @@ The rules of different repositories that apply to this project (spec github.com/
 | [github.com/frederikbeimgraben/spezi:000200](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000200_no-way-back.md) | A replaced or removed spec stays out of force | approved |
 | [github.com/frederikbeimgraben/spezi:000201](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000201_comeback-new-spec.md) | A rule that comes back gets a new spec | approved |
 | [github.com/frederikbeimgraben/spezi:000405](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/format/000405_no-break-in-sentence.md) | A sentence in Markdown has no line break | approved |
+| [github.com/frederikbeimgraben/spezi:000414](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/glossaries/000414_whole-glossary.md) | A glossary spec has fixed sections | approved |
+| [github.com/frederikbeimgraben/spezi:000415](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/glossaries/000415_glossary-flowchart.md) | The glossary diagram is one Mermaid flowchart | approved |
+| [github.com/frederikbeimgraben/spezi:000416](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/glossaries/000416_arrow-label.md) | Each arrow of the glossary diagram has a label | approved |
+| [github.com/frederikbeimgraben/spezi:000417](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/glossaries/000417_terms-table.md) | The terms table names term specs with their titles | approved |
+| [github.com/frederikbeimgraben/spezi:000418](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/glossaries/000418_node-for-each-row.md) | Each node of the glossary diagram has a row | approved |
 | [github.com/frederikbeimgraben/spezi:000004](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000004_tree.md) | The tree sorts by kind, then by area and topic | approved |
 | [github.com/frederikbeimgraben/spezi:000005](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000005_folder-names.md) | Folder names are lower case kebab case | approved |
 | [github.com/frederikbeimgraben/spezi:000006](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/layout/000006_one-place.md) | A rule is written in one place | approved |
@@ -434,6 +440,12 @@ The rules of different repositories that apply to this project (spec github.com/
 | [github.com/frederikbeimgraben/spezi:000196](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000196_planned-structure.md) | A planned structure is a draft without implementation | approved |
 | [github.com/frederikbeimgraben/spezi:000197](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000197_no-empty-structures.md) | A spec without a structure has no key structures | approved |
 | [github.com/frederikbeimgraben/spezi:000198](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/structures/000198_structures-in-force.md) | Each entry of structures is in force | approved |
+| [github.com/frederikbeimgraben/spezi:000409](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/terms/000409_whole-term.md) | A term spec has fixed sections | approved |
+| [github.com/frederikbeimgraben/spezi:000410](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/terms/000410_one-term.md) | A term spec defines one word of the project | approved |
+| [github.com/frederikbeimgraben/spezi:000411](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/terms/000411_synonyms-list.md) | The synonyms are a list with one word in each item | approved |
+| [github.com/frederikbeimgraben/spezi:000412](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/terms/000412_term-in-glossary.md) | Each term is in a glossary | approved |
+| [github.com/frederikbeimgraben/spezi:000413](.upstream/github.com/frederikbeimgraben/spezi/conventions/specs/terms/000413_synonym-warning.md) | A synonym in a spec gives a warning | approved |
+| [github.com/frederikbeimgraben/spezi:000408](.upstream/github.com/frederikbeimgraben/spezi/structures/code/packages/000408_package-domains.md) | The package spezi has one subpackage for each domain | approved |
 | [github.com/frederikbeimgraben/spezi:000041](.upstream/github.com/frederikbeimgraben/spezi/structures/specs/lifecycle/000041_status-life-cycle.md) | The status of a spec moves from draft to approved, replaced or removed | approved |
 | [github.com/frederikbeimgraben/spezi:000040](.upstream/github.com/frederikbeimgraben/spezi/structures/specs/model/000040_spec-model.md) | A spec has a front matter, a body and links to other specs | approved |
 | [github.com/frederikbeimgraben/spezi:000001](.upstream/github.com/frederikbeimgraben/spezi/workflow/specs/process/000001_precedence.md) | A spec wins over other guidance | approved |
