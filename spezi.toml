@@ -15,7 +15,7 @@ ci = true
 skills = true
 
 [upstream."github.com/frederikbeimgraben/spezi"]
-ref = "af664762c6937c761d7a10589ebaedd4e74c779f"
+ref = "6d06c4c11954e05177cf544ed02d88d5a87775b6"
 
 [upstream."github.com/frederikbeimgraben/spezi-python"]
 ref = "main"
