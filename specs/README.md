@@ -231,7 +231,7 @@ specs/
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
 | [000175](terms/domain/core/000175_user.md) | User | approved |
 | [000176](terms/domain/core/000176_tenant.md) | Tenant | approved |
-| [000177](terms/domain/core/000177_role.md) | Role | draft |
+| [000177](terms/domain/core/000177_role.md) | Role | approved |
 | [000178](terms/domain/core/000178_permission.md) | Permission | draft |
 | [000179](terms/domain/core/000179_role-assignment.md) | Role assignment | draft |
 | [000180](terms/domain/core/000180_group-mapping.md) | Group mapping | draft |
