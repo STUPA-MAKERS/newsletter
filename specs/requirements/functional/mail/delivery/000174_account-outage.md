@@ -2,7 +2,7 @@
 id: "000174"
 title: A failed mail account pauses the campaigns
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-03
 implementation: null
