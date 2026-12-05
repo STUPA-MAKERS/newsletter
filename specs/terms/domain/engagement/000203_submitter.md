@@ -12,7 +12,7 @@ scope:
 
 # Submitter
 
-In this project, the term must mean a person who sends a submission. A submitter does not log in and is not a subscriber or a user (spec 000113).
+In this project, the term must mean a person who sends a submission without a login (spec 000113). A submission does not make the submitter a subscriber.
 
 ## Synonyms
 
