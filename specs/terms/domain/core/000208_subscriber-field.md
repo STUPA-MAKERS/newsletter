@@ -2,7 +2,7 @@
 id: "000208"
 title: Subscriber field
 kind: term
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-04
 implementation: null

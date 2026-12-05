@@ -250,7 +250,7 @@ specs/
 | [000193](terms/domain/core/000193_suppression.md) | Suppression | approved |
 | [000194](terms/domain/core/000194_ticket.md) | Ticket | approved |
 | [000195](terms/domain/core/000195_tag-rule.md) | Tag rule | approved |
-| [000208](terms/domain/core/000208_subscriber-field.md) | Subscriber field | draft |
+| [000208](terms/domain/core/000208_subscriber-field.md) | Subscriber field | approved |
 | [000209](terms/domain/core/000209_field-value.md) | Field value | draft |
 | [000210](terms/domain/core/000210_form-field.md) | Form field | draft |
 | [000196](terms/domain/engagement/000196_note.md) | Note | draft |
