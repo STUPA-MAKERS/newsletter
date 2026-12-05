@@ -254,7 +254,7 @@ specs/
 | [000209](terms/domain/core/000209_field-value.md) | Field value | approved |
 | [000210](terms/domain/core/000210_form-field.md) | Form field | approved |
 | [000196](terms/domain/engagement/000196_note.md) | Note | approved |
-| [000197](terms/domain/engagement/000197_canned-response.md) | Canned response | draft |
+| [000197](terms/domain/engagement/000197_canned-response.md) | Canned response | approved |
 | [000198](terms/domain/engagement/000198_automation.md) | Automation | draft |
 | [000199](terms/domain/engagement/000199_feed.md) | Feed | draft |
 | [000200](terms/domain/engagement/000200_automatic-newsletter.md) | Automatic newsletter | draft |
