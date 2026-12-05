@@ -2,7 +2,7 @@
 id: "000188"
 title: Segment
 kind: term
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-04
 implementation: null
