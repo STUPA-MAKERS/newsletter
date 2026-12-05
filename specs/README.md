@@ -266,7 +266,7 @@ specs/
 | [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
 | [000089](structures/domain/model/000089_platform-model.md) | The data model of the platform | approved |
 | [000130](structures/domain/model/000130_engagement-model.md) | The data model of the inbox, the automations, the feeds and the submissions | approved |
-| [000145](structures/domain/model/000145_subscriber-data.md) | The data of a subscriber | draft |
+| [000145](structures/domain/model/000145_subscriber-data.md) | The data of a subscriber | approved |
 
 ## Upstream
 
