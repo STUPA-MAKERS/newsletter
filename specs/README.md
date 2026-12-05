@@ -259,7 +259,7 @@ specs/
 | [000199](terms/domain/engagement/000199_feed.md) | Feed | approved |
 | [000200](terms/domain/engagement/000200_automatic-newsletter.md) | Automatic newsletter | approved |
 | [000201](terms/domain/engagement/000201_tracking-event.md) | Tracking event | approved |
-| [000202](terms/domain/engagement/000202_submission.md) | Submission | draft |
+| [000202](terms/domain/engagement/000202_submission.md) | Submission | approved |
 | [000203](terms/domain/engagement/000203_submitter.md) | Submitter | draft |
 | [000204](terms/domain/engagement/000204_newsletter-mail.md) | Newsletter mail | draft |
 | [000205](terms/domain/engagement/000205_system-mail.md) | System mail | draft |
