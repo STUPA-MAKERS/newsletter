@@ -12,7 +12,7 @@ scope:
 
 # Consent text
 
-In this project, the term must mean one version of the consent text of a tenant (spec 000070).
+In this project, the term must mean one version of the text of a tenant that a subscriber agrees to at the signup (spec 000070).
 
 ## Synonyms
 
