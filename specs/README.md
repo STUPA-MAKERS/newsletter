@@ -249,7 +249,7 @@ specs/
 | [000192](terms/domain/core/000192_mail-account.md) | Mail account | approved |
 | [000193](terms/domain/core/000193_suppression.md) | Suppression | approved |
 | [000194](terms/domain/core/000194_ticket.md) | Ticket | approved |
-| [000195](terms/domain/core/000195_tag-rule.md) | Tag rule | draft |
+| [000195](terms/domain/core/000195_tag-rule.md) | Tag rule | approved |
 | [000208](terms/domain/core/000208_subscriber-field.md) | Subscriber field | draft |
 | [000209](terms/domain/core/000209_field-value.md) | Field value | draft |
 | [000210](terms/domain/core/000210_form-field.md) | Form field | draft |
