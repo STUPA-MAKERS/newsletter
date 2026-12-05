@@ -243,7 +243,7 @@ specs/
 | [000186](terms/domain/core/000186_consent-text.md) | Consent text | approved |
 | [000187](terms/domain/core/000187_tag.md) | Tag | approved |
 | [000188](terms/domain/core/000188_segment.md) | Segment | approved |
-| [000189](terms/domain/core/000189_campaign.md) | Campaign | draft |
+| [000189](terms/domain/core/000189_campaign.md) | Campaign | approved |
 | [000190](terms/domain/core/000190_template.md) | Template | draft |
 | [000191](terms/domain/core/000191_release.md) | Release | draft |
 | [000192](terms/domain/core/000192_mail-account.md) | Mail account | draft |
