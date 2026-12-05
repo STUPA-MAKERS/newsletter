@@ -256,7 +256,7 @@ specs/
 | [000196](terms/domain/engagement/000196_note.md) | Note | approved |
 | [000197](terms/domain/engagement/000197_canned-response.md) | Canned response | approved |
 | [000198](terms/domain/engagement/000198_automation.md) | Automation | approved |
-| [000199](terms/domain/engagement/000199_feed.md) | Feed | draft |
+| [000199](terms/domain/engagement/000199_feed.md) | Feed | approved |
 | [000200](terms/domain/engagement/000200_automatic-newsletter.md) | Automatic newsletter | draft |
 | [000201](terms/domain/engagement/000201_tracking-event.md) | Tracking event | draft |
 | [000202](terms/domain/engagement/000202_submission.md) | Submission | draft |
