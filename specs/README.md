@@ -244,7 +244,7 @@ specs/
 | [000187](terms/domain/core/000187_tag.md) | Tag | approved |
 | [000188](terms/domain/core/000188_segment.md) | Segment | approved |
 | [000189](terms/domain/core/000189_campaign.md) | Campaign | approved |
-| [000190](terms/domain/core/000190_template.md) | Template | draft |
+| [000190](terms/domain/core/000190_template.md) | Template | approved |
 | [000191](terms/domain/core/000191_release.md) | Release | draft |
 | [000192](terms/domain/core/000192_mail-account.md) | Mail account | draft |
 | [000193](terms/domain/core/000193_suppression.md) | Suppression | draft |
