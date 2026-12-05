@@ -185,7 +185,7 @@ specs/
 | [000169](requirements/functional/notifications/kinds/000169_kinds.md) | Six events notify the users who can act | approved |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
-| [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
+| [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | approved |
 | [000088](requirements/functional/onboarding/subscriber/000088_preference-link.md) | A subscriber opens its preference page through a personal link | draft |
 | [000150](requirements/functional/onboarding/subscriber/000150_welcome-editor.md) | A user writes the welcome mail in the block editor | approved |
 | [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |

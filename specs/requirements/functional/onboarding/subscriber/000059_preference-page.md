@@ -2,7 +2,7 @@
 id: "000059"
 title: A subscriber chooses its lists on a preference page
 kind: functional
-status: draft
+status: approved
 owner: LuigiCaracho
 updated: 2026-12-04
 implementation: null
