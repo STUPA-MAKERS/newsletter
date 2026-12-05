@@ -241,7 +241,7 @@ specs/
 | [000184](terms/domain/core/000184_subscription.md) | Subscription | approved |
 | [000185](terms/domain/core/000185_consent.md) | Consent | approved |
 | [000186](terms/domain/core/000186_consent-text.md) | Consent text | approved |
-| [000187](terms/domain/core/000187_tag.md) | Tag | draft |
+| [000187](terms/domain/core/000187_tag.md) | Tag | approved |
 | [000188](terms/domain/core/000188_segment.md) | Segment | draft |
 | [000189](terms/domain/core/000189_campaign.md) | Campaign | draft |
 | [000190](terms/domain/core/000190_template.md) | Template | draft |
