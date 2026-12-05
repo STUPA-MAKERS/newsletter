@@ -258,7 +258,7 @@ specs/
 | [000198](terms/domain/engagement/000198_automation.md) | Automation | approved |
 | [000199](terms/domain/engagement/000199_feed.md) | Feed | approved |
 | [000200](terms/domain/engagement/000200_automatic-newsletter.md) | Automatic newsletter | approved |
-| [000201](terms/domain/engagement/000201_tracking-event.md) | Tracking event | draft |
+| [000201](terms/domain/engagement/000201_tracking-event.md) | Tracking event | approved |
 | [000202](terms/domain/engagement/000202_submission.md) | Submission | draft |
 | [000203](terms/domain/engagement/000203_submitter.md) | Submitter | draft |
 | [000204](terms/domain/engagement/000204_newsletter-mail.md) | Newsletter mail | draft |
