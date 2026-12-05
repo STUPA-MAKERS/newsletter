@@ -206,7 +206,7 @@ specs/
 | [000118](requirements/functional/submissions/images/000118_image-formats.md) | A submission accepts JPEG, PNG, WebP and HEIC | approved |
 | [000120](requirements/functional/submissions/review/000120_review.md) | A user accepts or rejects a submission | approved |
 | [000121](requirements/functional/submissions/review/000121_accepted-content.md) | An accepted submission is a content block | approved |
-| [000122](requirements/functional/submissions/review/000122_notify-submitter.md) | The submitter gets a mail about the decision | draft |
+| [000122](requirements/functional/submissions/review/000122_notify-submitter.md) | The submitter gets a mail about the decision | approved |
 | [000156](requirements/functional/tenants/imprint/000156_imprint-fields.md) | The imprint has fixed fields | approved |
 | [000008](requirements/functional/tenants/isolation/000008_subscriber-per-tenant.md) | A subscriber belongs to one tenant | draft |
 | [000009](requirements/functional/tenants/isolation/000009_no-cross-tenant-read.md) | A tenant permission reads only its own tenant | draft |
