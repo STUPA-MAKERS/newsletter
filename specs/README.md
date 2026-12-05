@@ -262,7 +262,7 @@ specs/
 | [000202](terms/domain/engagement/000202_submission.md) | Submission | approved |
 | [000203](terms/domain/engagement/000203_submitter.md) | Submitter | approved |
 | [000204](terms/domain/engagement/000204_newsletter-mail.md) | Newsletter mail | approved |
-| [000205](terms/domain/engagement/000205_system-mail.md) | System mail | draft |
+| [000205](terms/domain/engagement/000205_system-mail.md) | System mail | approved |
 | [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
 | [000089](structures/domain/model/000089_platform-model.md) | The data model of the platform | draft |
 | [000130](structures/domain/model/000130_engagement-model.md) | The data model of the inbox, the automations, the feeds and the submissions | draft |
