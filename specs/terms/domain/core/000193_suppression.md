@@ -2,7 +2,7 @@
 id: "000193"
 title: Suppression
 kind: term
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-04
 implementation: null

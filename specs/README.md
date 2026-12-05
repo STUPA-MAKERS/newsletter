@@ -247,7 +247,7 @@ specs/
 | [000190](terms/domain/core/000190_template.md) | Template | approved |
 | [000191](terms/domain/core/000191_release.md) | Release | approved |
 | [000192](terms/domain/core/000192_mail-account.md) | Mail account | approved |
-| [000193](terms/domain/core/000193_suppression.md) | Suppression | draft |
+| [000193](terms/domain/core/000193_suppression.md) | Suppression | approved |
 | [000194](terms/domain/core/000194_ticket.md) | Ticket | draft |
 | [000195](terms/domain/core/000195_tag-rule.md) | Tag rule | draft |
 | [000208](terms/domain/core/000208_subscriber-field.md) | Subscriber field | draft |
