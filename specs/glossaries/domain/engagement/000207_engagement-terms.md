@@ -2,7 +2,7 @@
 id: "000207"
 title: The terms of the inbox, the automations, the feeds and the submissions
 kind: glossary
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-04
 implementation: null

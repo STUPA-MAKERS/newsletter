@@ -219,7 +219,7 @@ specs/
 | [000111](requirements/functional/tracking/events/000111_anonymous-events.md) | A tracking event has no link to the subscriber | approved |
 | [000112](requirements/functional/tracking/statistics/000112_campaign-statistics.md) | A user reads the statistics of a campaign | approved |
 | [000206](glossaries/domain/core/000206_platform-terms.md) | The terms of the platform | approved |
-| [000207](glossaries/domain/engagement/000207_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | draft |
+| [000207](glossaries/domain/engagement/000207_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
 | [000086](requirements/non-functional/accessibility/ui/000086_wcag-aa.md) | The user interface meets WCAG 2.1 AA | draft |
 | [000084](requirements/non-functional/privacy/logs/000084_no-address-in-logs.md) | Logs and audit entries contain no mail address | draft |
 | [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
