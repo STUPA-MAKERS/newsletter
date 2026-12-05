@@ -4,7 +4,7 @@ title: The data of a subscriber
 kind: structure
 status: approved
 owner: frederikbeimgraben
-updated: 2026-12-02
+updated: 2026-12-04
 diagram: class
 implementation: null
 scope:
@@ -13,7 +13,7 @@ scope:
 
 # The data of a subscriber
 
-Each spec and the code must use the terms of this diagram as the table tells. This diagram adds terms to the glossary (spec 000089). The data model of the backend must agree with the diagram.
+The data model of the backend must agree with the diagram. Each element is a term of the glossary of the platform (spec 000206).
 
 ## Diagram
 
@@ -39,14 +39,14 @@ classDiagram
 
 | Element | Path | Meaning |
 | --- | --- | --- |
-| `Tenant` | - | As in the glossary (spec 000089). |
-| `Subscriber` | - | As in the glossary (spec 000089). It has a mail address, an optional name and a language (spec 000137). |
-| `List` | - | As in the glossary (spec 000089). |
-| `Segment` | - | As in the glossary (spec 000089). It filters by tags and by the values of select fields (spec 000022). |
-| `Field` | - | A subscriber field of a tenant: a text field or a select field with fixed values (spec 000138). |
-| `FieldValue` | - | The value of one field for one subscriber (spec 000141, 000142). |
-| `FormField` | - | One field in the signup form of one public list, required or optional (spec 000139). |
+| `Tenant` | - | The term (spec 000176). |
+| `Subscriber` | - | The term (spec 000182). It has a mail address, an optional name and a language (spec 000137). |
+| `List` | - | The term (spec 000183). |
+| `Segment` | - | The term (spec 000188). It filters by tags and by the values of select fields (spec 000022). |
+| `Field` | - | The term (spec 000208). |
+| `FieldValue` | - | The term (spec 000209). |
+| `FormField` | - | The term (spec 000210). |
 
-Reason: The subscriber fields need terms. The glossary has the maximum number of elements of one diagram.
+Reason: The subscriber fields need a data model. The term specs tell what each term means.
 
-Test: Review: each spec and each model of the backend uses only the terms of this table and of the glossary.
+Test: Review: each model of the backend agrees with the diagram.

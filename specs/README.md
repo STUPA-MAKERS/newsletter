@@ -8,6 +8,10 @@ A new spec starts with `spezi new <kind> <area>/<topic> <name> "<title>" --scope
 
 ```
 specs/
+  glossaries/
+    domain/  core, engagement
+  terms/
+    domain/  core, engagement
   requirements/
     functional/
       access/         assignment, login, permissions, roles
@@ -181,7 +185,7 @@ specs/
 | [000169](requirements/functional/notifications/kinds/000169_kinds.md) | Six events notify the users who can act | approved |
 | [000060](requirements/functional/onboarding/editor/000060_first-steps.md) | A new editor sees a list of first steps | draft |
 | [000058](requirements/functional/onboarding/subscriber/000058_welcome-mail.md) | A confirmed subscription gets the welcome mail of its list | draft |
-| [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | draft |
+| [000059](requirements/functional/onboarding/subscriber/000059_preference-page.md) | A subscriber chooses its lists on a preference page | approved |
 | [000088](requirements/functional/onboarding/subscriber/000088_preference-link.md) | A subscriber opens its preference page through a personal link | draft |
 | [000150](requirements/functional/onboarding/subscriber/000150_welcome-editor.md) | A user writes the welcome mail in the block editor | approved |
 | [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |
@@ -196,7 +200,7 @@ specs/
 | [000066](requirements/functional/privacy/subject-rights/000066_delete-keeps-suppression.md) | A deletion keeps the global suppression | draft |
 | [000113](requirements/functional/submissions/form/000113_submission-form.md) | Each tenant has a public submission form | approved |
 | [000114](requirements/functional/submissions/form/000114_captcha.md) | The submission form uses a self-hosted captcha | approved |
-| [000115](requirements/functional/submissions/form/000115_fields.md) | A submission has a title, a text, a link, a contact address and images | approved |
+| [000115](requirements/functional/submissions/form/000115_fields.md) | A submission has a title, a text, a link, a mail address and images | approved |
 | [000116](requirements/functional/submissions/images/000116_image-count.md) | The tenant sets the number of images of a submission | approved |
 | [000117](requirements/functional/submissions/images/000117_image-size.md) | An image of a submission is at most 10 MB | approved |
 | [000118](requirements/functional/submissions/images/000118_image-formats.md) | A submission accepts JPEG, PNG, WebP and HEIC | approved |
@@ -214,6 +218,8 @@ specs/
 | [000110](requirements/functional/tracking/events/000110_opens-and-clicks.md) | The platform counts the opens and the clicks of a campaign | approved |
 | [000111](requirements/functional/tracking/events/000111_anonymous-events.md) | A tracking event has no link to the subscriber | approved |
 | [000112](requirements/functional/tracking/statistics/000112_campaign-statistics.md) | A user reads the statistics of a campaign | approved |
+| [000206](glossaries/domain/core/000206_platform-terms.md) | The terms of the platform | approved |
+| [000207](glossaries/domain/engagement/000207_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
 | [000086](requirements/non-functional/accessibility/ui/000086_wcag-aa.md) | The user interface meets WCAG 2.1 AA | draft |
 | [000084](requirements/non-functional/privacy/logs/000084_no-address-in-logs.md) | Logs and audit entries contain no mail address | draft |
 | [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
@@ -223,9 +229,43 @@ specs/
 | [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | approved |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
+| [000175](terms/domain/core/000175_user.md) | User | approved |
+| [000176](terms/domain/core/000176_tenant.md) | Tenant | approved |
+| [000177](terms/domain/core/000177_role.md) | Role | approved |
+| [000178](terms/domain/core/000178_permission.md) | Permission | approved |
+| [000179](terms/domain/core/000179_role-assignment.md) | Role assignment | approved |
+| [000180](terms/domain/core/000180_group-mapping.md) | Group mapping | approved |
+| [000181](terms/domain/core/000181_agent-token.md) | Agent token | approved |
+| [000182](terms/domain/core/000182_subscriber.md) | Subscriber | approved |
+| [000183](terms/domain/core/000183_list.md) | List | approved |
+| [000184](terms/domain/core/000184_subscription.md) | Subscription | approved |
+| [000185](terms/domain/core/000185_consent.md) | Consent | approved |
+| [000186](terms/domain/core/000186_consent-text.md) | Consent text | approved |
+| [000187](terms/domain/core/000187_tag.md) | Tag | approved |
+| [000188](terms/domain/core/000188_segment.md) | Segment | approved |
+| [000189](terms/domain/core/000189_campaign.md) | Campaign | approved |
+| [000190](terms/domain/core/000190_template.md) | Template | approved |
+| [000191](terms/domain/core/000191_release.md) | Release | approved |
+| [000192](terms/domain/core/000192_mail-account.md) | Mail account | approved |
+| [000193](terms/domain/core/000193_suppression.md) | Suppression | approved |
+| [000194](terms/domain/core/000194_ticket.md) | Ticket | approved |
+| [000195](terms/domain/core/000195_tag-rule.md) | Tag rule | approved |
+| [000208](terms/domain/core/000208_subscriber-field.md) | Subscriber field | approved |
+| [000209](terms/domain/core/000209_field-value.md) | Field value | approved |
+| [000210](terms/domain/core/000210_form-field.md) | Form field | approved |
+| [000196](terms/domain/engagement/000196_note.md) | Note | approved |
+| [000197](terms/domain/engagement/000197_canned-response.md) | Canned response | approved |
+| [000198](terms/domain/engagement/000198_automation.md) | Automation | approved |
+| [000199](terms/domain/engagement/000199_feed.md) | Feed | approved |
+| [000200](terms/domain/engagement/000200_automatic-newsletter.md) | Automatic newsletter | approved |
+| [000201](terms/domain/engagement/000201_tracking-event.md) | Tracking event | approved |
+| [000202](terms/domain/engagement/000202_submission.md) | Submission | approved |
+| [000203](terms/domain/engagement/000203_submitter.md) | Submitter | approved |
+| [000204](terms/domain/engagement/000204_newsletter-mail.md) | Newsletter mail | approved |
+| [000205](terms/domain/engagement/000205_system-mail.md) | System mail | approved |
 | [000093](structures/campaigns/lifecycle/000093_campaign-states.md) | The states of a campaign | approved |
-| [000089](structures/domain/model/000089_glossary.md) | The terms of the platform | approved |
-| [000130](structures/domain/model/000130_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
+| [000089](structures/domain/model/000089_platform-model.md) | The data model of the platform | approved |
+| [000130](structures/domain/model/000130_engagement-model.md) | The data model of the inbox, the automations, the feeds and the submissions | approved |
 | [000145](structures/domain/model/000145_subscriber-data.md) | The data of a subscriber | approved |
 
 ## Upstream

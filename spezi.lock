@@ -1,10 +1,10 @@
 # Written by spezi init, install, update, add, remove and configure (000082). Do not edit.
 
 [upstream."github.com/frederikbeimgraben/spezi"]
-ref = "af664762c6937c761d7a10589ebaedd4e74c779f"
-commit = "af664762c6937c761d7a10589ebaedd4e74c779f"
+ref = "6d06c4c11954e05177cf544ed02d88d5a87775b6"
+commit = "6d06c4c11954e05177cf544ed02d88d5a87775b6"
 include = []
-hash = "sha256-FncjlnemB6Mzjo6xAwZs+/NrX4GknP6KqupFFeCtys8="
+hash = "sha256-K3BbTNa5yIO1FLvtW3HGX4GPgXVTYsyTszTU5/d+te8="
 
 [upstream."github.com/frederikbeimgraben/spezi-functional"]
 via = ["github.com/frederikbeimgraben/spezi-python"]

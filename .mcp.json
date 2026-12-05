@@ -4,7 +4,7 @@
       "command": "nix",
       "args": [
         "run",
-        "github:frederikbeimgraben/spezi/af664762c6937c761d7a10589ebaedd4e74c779f",
+        "github:frederikbeimgraben/spezi/6d06c4c11954e05177cf544ed02d88d5a87775b6",
         "--",
         "mcp"
       ]
