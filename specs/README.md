@@ -200,7 +200,7 @@ specs/
 | [000066](requirements/functional/privacy/subject-rights/000066_delete-keeps-suppression.md) | A deletion keeps the global suppression | draft |
 | [000113](requirements/functional/submissions/form/000113_submission-form.md) | Each tenant has a public submission form | approved |
 | [000114](requirements/functional/submissions/form/000114_captcha.md) | The submission form uses a self-hosted captcha | approved |
-| [000115](requirements/functional/submissions/form/000115_fields.md) | A submission has a title, a text, a link, a mail address and images | draft |
+| [000115](requirements/functional/submissions/form/000115_fields.md) | A submission has a title, a text, a link, a mail address and images | approved |
 | [000116](requirements/functional/submissions/images/000116_image-count.md) | The tenant sets the number of images of a submission | approved |
 | [000117](requirements/functional/submissions/images/000117_image-size.md) | An image of a submission is at most 10 MB | approved |
 | [000118](requirements/functional/submissions/images/000118_image-formats.md) | A submission accepts JPEG, PNG, WebP and HEIC | approved |
