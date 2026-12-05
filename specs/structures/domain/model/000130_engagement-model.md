@@ -2,7 +2,7 @@
 id: "000130"
 title: The data model of the inbox, the automations, the feeds and the submissions
 kind: structure
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-04
 diagram: class
