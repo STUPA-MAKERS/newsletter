@@ -252,7 +252,7 @@ specs/
 | [000195](terms/domain/core/000195_tag-rule.md) | Tag rule | approved |
 | [000208](terms/domain/core/000208_subscriber-field.md) | Subscriber field | approved |
 | [000209](terms/domain/core/000209_field-value.md) | Field value | approved |
-| [000210](terms/domain/core/000210_form-field.md) | Form field | draft |
+| [000210](terms/domain/core/000210_form-field.md) | Form field | approved |
 | [000196](terms/domain/engagement/000196_note.md) | Note | draft |
 | [000197](terms/domain/engagement/000197_canned-response.md) | Canned response | draft |
 | [000198](terms/domain/engagement/000198_automation.md) | Automation | draft |
