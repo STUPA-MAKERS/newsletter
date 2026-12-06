@@ -27,6 +27,7 @@ specs/
       mail/           accounts, delivery, kinds, sender
       notifications/  channels, kinds
       onboarding/     editor, subscriber, tenant
+      operations/     keys
       pretix/         connection
       privacy/        consent, records, retention, subject-rights
       submissions/    form, images, review
@@ -34,8 +35,9 @@ specs/
       tracking/       events, statistics
     non-functional/
       accessibility/  ui
+      operations/     backup, capacity, configuration, deployment, monitoring
       privacy/        logs
-      security/       access, credentials, inbox, submissions, templates
+      security/       access, credentials, inbox, submissions, templates, web
       usability/      ui
   structures/
     campaigns/  lifecycle
@@ -75,7 +77,7 @@ specs/
 | [000019](requirements/functional/access/assignment/000019_assignment-source.md) | Each role assignment shows its source | draft |
 | [000010](requirements/functional/access/login/000010_oidc-login.md) | A user logs in through OIDC | draft |
 | [000087](requirements/functional/access/login/000087_subscriber-no-login.md) | A subscriber does not log in | draft |
-| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | approved |
+| [000092](requirements/functional/access/permissions/000092_catalog.md) | The platform has a fixed set of permissions | draft |
 | [000011](requirements/functional/access/roles/000011_two-levels.md) | Roles are global roles or tenant roles | draft |
 | [000012](requirements/functional/access/roles/000012_admin-role.md) | The admin role has every global permission | draft |
 | [000013](requirements/functional/access/roles/000013_member-role.md) | Every user holds the member role | draft |
@@ -107,6 +109,7 @@ specs/
 | [000147](requirements/functional/audience/lists/000147_delete-blocked.md) | An active campaign blocks the deletion of its list | approved |
 | [000148](requirements/functional/audience/lists/000148_public-switch.md) | A list switches between public and non-public | approved |
 | [000149](requirements/functional/audience/lists/000149_list-texts.md) | A list has a name and a description in each language | approved |
+| [000225](requirements/functional/audience/lists/000225_thank-you-page.md) | A public list can have a thank-you page on the website of the tenant | draft |
 | [000164](requirements/functional/audience/manage/000164_add-by-hand.md) | A user adds a subscriber by hand | approved |
 | [000165](requirements/functional/audience/manage/000165_user-unsubscribe.md) | A user ends a subscription | approved |
 | [000166](requirements/functional/audience/manage/000166_user-delete.md) | A user deletes the data of a subscriber | approved |
@@ -190,6 +193,7 @@ specs/
 | [000150](requirements/functional/onboarding/subscriber/000150_welcome-editor.md) | A user writes the welcome mail in the block editor | approved |
 | [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |
 | [000057](requirements/functional/onboarding/tenant/000057_dns-check.md) | The setup shows SPF, DKIM and DMARC of the sender domain | draft |
+| [000217](requirements/functional/operations/keys/000217_key-rotation.md) | A command changes the key for the credentials | draft |
 | [000151](requirements/functional/pretix/connection/000151_connection.md) | A tenant stores one pretix connection | approved |
 | [000070](requirements/functional/privacy/consent/000070_consent-versions.md) | A consent text has versions | draft |
 | [000069](requirements/functional/privacy/records/000069_processing-record.md) | The platform exports the record of processing activities | draft |
@@ -221,13 +225,26 @@ specs/
 | [000206](glossaries/domain/core/000206_platform-terms.md) | The terms of the platform | approved |
 | [000207](glossaries/domain/engagement/000207_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
 | [000086](requirements/non-functional/accessibility/ui/000086_wcag-aa.md) | The user interface meets WCAG 2.1 AA | draft |
+| [000211](requirements/non-functional/operations/backup/000211_database-backup.md) | A backup of the database restores the whole platform | draft |
+| [000212](requirements/non-functional/operations/backup/000212_files-in-database.md) | Uploaded files are in the database | draft |
+| [000214](requirements/non-functional/operations/capacity/000214_small-installation.md) | One server serves a small installation | draft |
+| [000215](requirements/non-functional/operations/configuration/000215_environment-only.md) | All configuration comes from environment variables | draft |
+| [000218](requirements/non-functional/operations/deployment/000218_migrate-on-start.md) | The platform migrates the database at the start | draft |
+| [000213](requirements/non-functional/operations/monitoring/000213_health-endpoint.md) | A public health endpoint shows the state of the platform | draft |
 | [000084](requirements/non-functional/privacy/logs/000084_no-address-in-logs.md) | Logs and audit entries contain no mail address | draft |
 | [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
 | [000081](requirements/non-functional/security/credentials/000081_encrypted-credentials.md) | Mail passwords are encrypted in the database | draft |
 | [000152](requirements/non-functional/security/credentials/000152_pretix-token.md) | The pretix connection is protected like a mail account | approved |
+| [000216](requirements/non-functional/security/credentials/000216_key-from-environment.md) | The key for the credentials comes from an environment variable | draft |
+| [000223](requirements/non-functional/security/credentials/000223_token-hash.md) | The platform stores only a hash of an agent token | draft |
 | [000083](requirements/non-functional/security/inbox/000083_text-only.md) | The inbox shows a reply as text | draft |
 | [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | approved |
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
+| [000219](requirements/non-functional/security/web/000219_server-session.md) | A server session holds the login of a user | draft |
+| [000220](requirements/non-functional/security/web/000220_session-lifetime.md) | A session ends after a time without use and after a maximum time | draft |
+| [000221](requirements/non-functional/security/web/000221_csrf-origin-check.md) | A request that changes data must come from the platform | draft |
+| [000222](requirements/non-functional/security/web/000222_rate-limits.md) | Public forms and the API have rate limits | draft |
+| [000224](requirements/non-functional/security/web/000224_no-open-redirect.md) | The platform redirects only to known targets | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
 | [000175](terms/domain/core/000175_user.md) | User | approved |
 | [000176](terms/domain/core/000176_tenant.md) | Tenant | approved |
