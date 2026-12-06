@@ -2,7 +2,7 @@
 id: "000213"
 title: A public health endpoint shows the state of the platform
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null

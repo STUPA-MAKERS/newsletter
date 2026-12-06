@@ -230,7 +230,7 @@ specs/
 | [000214](requirements/non-functional/operations/capacity/000214_small-installation.md) | One server serves a small installation | draft |
 | [000215](requirements/non-functional/operations/configuration/000215_environment-only.md) | All configuration comes from environment variables | draft |
 | [000218](requirements/non-functional/operations/deployment/000218_migrate-on-start.md) | The platform migrates the database at the start | draft |
-| [000213](requirements/non-functional/operations/monitoring/000213_health-endpoint.md) | A public health endpoint shows the state of the platform | draft |
+| [000213](requirements/non-functional/operations/monitoring/000213_health-endpoint.md) | A public health endpoint shows the state of the platform | approved |
 | [000084](requirements/non-functional/privacy/logs/000084_no-address-in-logs.md) | Logs and audit entries contain no mail address | draft |
 | [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
 | [000081](requirements/non-functional/security/credentials/000081_encrypted-credentials.md) | Mail passwords are encrypted in the database | draft |
