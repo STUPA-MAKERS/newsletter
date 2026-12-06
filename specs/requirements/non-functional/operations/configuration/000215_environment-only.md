@@ -2,7 +2,7 @@
 id: "000215"
 title: All configuration comes from environment variables
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null
