@@ -2,7 +2,7 @@
 id: "000212"
 title: Uploaded files are in the database
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null
