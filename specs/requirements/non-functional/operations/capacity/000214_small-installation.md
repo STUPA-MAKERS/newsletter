@@ -2,7 +2,7 @@
 id: "000214"
 title: One server serves a small installation
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null

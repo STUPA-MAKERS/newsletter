@@ -227,7 +227,7 @@ specs/
 | [000086](requirements/non-functional/accessibility/ui/000086_wcag-aa.md) | The user interface meets WCAG 2.1 AA | draft |
 | [000211](requirements/non-functional/operations/backup/000211_database-backup.md) | A backup of the database restores the whole platform | approved |
 | [000212](requirements/non-functional/operations/backup/000212_files-in-database.md) | Uploaded files are in the database | approved |
-| [000214](requirements/non-functional/operations/capacity/000214_small-installation.md) | One server serves a small installation | draft |
+| [000214](requirements/non-functional/operations/capacity/000214_small-installation.md) | One server serves a small installation | approved |
 | [000215](requirements/non-functional/operations/configuration/000215_environment-only.md) | All configuration comes from environment variables | draft |
 | [000218](requirements/non-functional/operations/deployment/000218_migrate-on-start.md) | The platform migrates the database at the start | draft |
 | [000213](requirements/non-functional/operations/monitoring/000213_health-endpoint.md) | A public health endpoint shows the state of the platform | approved |
