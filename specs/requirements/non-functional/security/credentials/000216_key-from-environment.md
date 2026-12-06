@@ -2,7 +2,7 @@
 id: "000216"
 title: The key for the credentials comes from an environment variable
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null

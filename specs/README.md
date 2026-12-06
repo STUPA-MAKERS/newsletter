@@ -235,7 +235,7 @@ specs/
 | [000080](requirements/non-functional/security/access/000080_server-side-check.md) | The server checks each permission | draft |
 | [000081](requirements/non-functional/security/credentials/000081_encrypted-credentials.md) | Mail passwords are encrypted in the database | draft |
 | [000152](requirements/non-functional/security/credentials/000152_pretix-token.md) | The pretix connection is protected like a mail account | approved |
-| [000216](requirements/non-functional/security/credentials/000216_key-from-environment.md) | The key for the credentials comes from an environment variable | draft |
+| [000216](requirements/non-functional/security/credentials/000216_key-from-environment.md) | The key for the credentials comes from an environment variable | approved |
 | [000223](requirements/non-functional/security/credentials/000223_token-hash.md) | The platform stores only a hash of an agent token | draft |
 | [000083](requirements/non-functional/security/inbox/000083_text-only.md) | The inbox shows a reply as text | draft |
 | [000119](requirements/non-functional/security/submissions/000119_image-check.md) | The platform checks each image of a submission | approved |
