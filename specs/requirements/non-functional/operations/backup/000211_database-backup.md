@@ -2,7 +2,7 @@
 id: "000211"
 title: A backup of the database restores the whole platform
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null

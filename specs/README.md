@@ -225,7 +225,7 @@ specs/
 | [000206](glossaries/domain/core/000206_platform-terms.md) | The terms of the platform | approved |
 | [000207](glossaries/domain/engagement/000207_engagement-terms.md) | The terms of the inbox, the automations, the feeds and the submissions | approved |
 | [000086](requirements/non-functional/accessibility/ui/000086_wcag-aa.md) | The user interface meets WCAG 2.1 AA | draft |
-| [000211](requirements/non-functional/operations/backup/000211_database-backup.md) | A backup of the database restores the whole platform | draft |
+| [000211](requirements/non-functional/operations/backup/000211_database-backup.md) | A backup of the database restores the whole platform | approved |
 | [000212](requirements/non-functional/operations/backup/000212_files-in-database.md) | Uploaded files are in the database | draft |
 | [000214](requirements/non-functional/operations/capacity/000214_small-installation.md) | One server serves a small installation | draft |
 | [000215](requirements/non-functional/operations/configuration/000215_environment-only.md) | All configuration comes from environment variables | draft |
