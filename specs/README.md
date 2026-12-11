@@ -193,7 +193,7 @@ specs/
 | [000150](requirements/functional/onboarding/subscriber/000150_welcome-editor.md) | A user writes the welcome mail in the block editor | approved |
 | [000056](requirements/functional/onboarding/tenant/000056_setup-steps.md) | A new tenant completes the setup before the first send | draft |
 | [000057](requirements/functional/onboarding/tenant/000057_dns-check.md) | The setup shows SPF, DKIM and DMARC of the sender domain | draft |
-| [000217](requirements/functional/operations/keys/000217_key-rotation.md) | A command changes the key for the credentials | draft |
+| [000217](requirements/functional/operations/keys/000217_key-rotation.md) | A command changes the key for the credentials | approved |
 | [000151](requirements/functional/pretix/connection/000151_connection.md) | A tenant stores one pretix connection | approved |
 | [000070](requirements/functional/privacy/consent/000070_consent-versions.md) | A consent text has versions | draft |
 | [000069](requirements/functional/privacy/records/000069_processing-record.md) | The platform exports the record of processing activities | draft |

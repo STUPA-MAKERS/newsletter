@@ -2,7 +2,7 @@
 id: "000217"
 title: A command changes the key for the credentials
 kind: functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null
