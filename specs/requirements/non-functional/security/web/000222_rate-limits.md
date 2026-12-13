@@ -2,7 +2,7 @@
 id: "000222"
 title: Public forms and the API have rate limits
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null
