@@ -2,7 +2,7 @@
 id: "000218"
 title: The platform migrates the database at the start
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null
