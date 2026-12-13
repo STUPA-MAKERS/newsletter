@@ -2,7 +2,7 @@
 id: "000219"
 title: A server session holds the login of a user
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null
