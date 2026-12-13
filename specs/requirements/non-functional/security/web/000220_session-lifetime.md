@@ -2,7 +2,7 @@
 id: "000220"
 title: A session ends after a time without use and after a maximum time
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null
