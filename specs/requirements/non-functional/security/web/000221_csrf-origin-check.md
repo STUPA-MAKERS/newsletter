@@ -2,7 +2,7 @@
 id: "000221"
 title: A request that changes data must come from the platform
 kind: non-functional
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-06
 implementation: null

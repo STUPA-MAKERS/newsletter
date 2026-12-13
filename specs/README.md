@@ -242,7 +242,7 @@ specs/
 | [000082](requirements/non-functional/security/templates/000082_sandbox.md) | The template renderer cannot read files or run code | draft |
 | [000219](requirements/non-functional/security/web/000219_server-session.md) | A server session holds the login of a user | approved |
 | [000220](requirements/non-functional/security/web/000220_session-lifetime.md) | A session ends after a time without use and after a maximum time | approved |
-| [000221](requirements/non-functional/security/web/000221_csrf-origin-check.md) | A request that changes data must come from the platform | draft |
+| [000221](requirements/non-functional/security/web/000221_csrf-origin-check.md) | A request that changes data must come from the platform | approved |
 | [000222](requirements/non-functional/security/web/000222_rate-limits.md) | Public forms and the API have rate limits | draft |
 | [000224](requirements/non-functional/security/web/000224_no-open-redirect.md) | The platform redirects only to known targets | draft |
 | [000085](requirements/non-functional/usability/ui/000085_ui-kit.md) | The user interface uses the STUPA-MAKERS ui-kit | draft |
